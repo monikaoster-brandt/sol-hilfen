@@ -2312,13 +2312,13 @@
     },
     {
      "nr": 3,
-     "titel": "Säuren als Protonendonatoren – saure Lösungen",
+     "titel": "Bildung einer sauren Lösung – Säuren als Protonendonatoren",
      "url": "saeure-base/hilfen-3.html",
      "aufgaben": [
       {
        "code": "A1",
        "art": "Pflicht",
-       "titel": "Springbrunnenversuch auf Stoffebene",
+       "titel": "Versuche V1 – V3: Beobachtung und Schlussfolgerung",
        "anker": "a1"
       },
       {
@@ -2356,6 +2356,12 @@
        "art": "Wahl",
        "titel": "Gasunfall",
        "anker": "a7"
+      },
+      {
+       "code": "A8",
+       "art": "Wahl",
+       "titel": "Springbrunnenversuch (optional)",
+       "anker": "a8"
       }
      ]
     },
