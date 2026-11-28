@@ -79,8 +79,8 @@ footer{text-align:center;font-size:.8rem;color:var(--gray);padding:16px}
   <button class="sec" id="breset">Zurücksetzen</button>
  </div>
  <div class="controls" style="margin-top:8px">
-  <span class="chk"><input type="checkbox" id="ttx"> <label for="ttx">Gift TTX: spannungsgesteuerte Na⁺-Kanäle blockiert</label></span>
-  <span class="chk"><input type="checkbox" id="kblock"> <label for="kblock">spannungsgesteuerte K⁺-Kanäle blockiert</label></span>
+  <span class="chk"><input type="checkbox" id="ttx"> <label for="ttx">Gift TTX: spannungsabhängige Na⁺-Kanäle blockiert</label></span>
+  <span class="chk"><input type="checkbox" id="kblock"> <label for="kblock">spannungsabhängige K⁺-Kanäle blockiert</label></span>
   <span class="chk"><input type="checkbox" id="thr" checked> <label for="thr">Schwellenwert anzeigen</label></span>
  </div>
  <p class="note">Modell: vereinfachtes Hodgkin-Huxley-Modell, auf ein Ruhepotenzial von −70 mV verschoben. Die Werte sind Modellwerte und gelten nicht für jede Nervenzelle. Die Ionen in der Membranansicht sind stark vereinfacht (in Wirklichkeit fließt nur ein winziger Bruchteil der Ionen). Der anhaltende Reiz wird wie bei einer Sinneszelle in einzelne Erregungen umgesetzt.</p>
@@ -256,10 +256,10 @@ function drawOsc() {
 // ---------------- Phasenerkennung + Erklärung ----------------
 let lastV = -70;
 const TXT = {
-  "Ruhepotenzial": "Die spannungsgesteuerten Kanäle sind geschlossen. Durch die K⁺-Leckkanäle wandern K⁺-Ionen entlang ihres Konzentrationsgradienten nach außen, der Ladungsgradient zieht sie zurück. Die Natrium-Kalium-Ionenpumpe erhält die Konzentrationsgradienten.",
+  "Ruhepotenzial": "Die spannungsabhängigen Kanäle sind geschlossen. Durch die K⁺-Leckkanäle wandern K⁺-Ionen entlang ihres Konzentrationsgradienten nach außen, der Ladungsgradient zieht sie zurück. Die Natrium-Kalium-Ionenpumpe erhält die Konzentrationsgradienten.",
   "unterschwellige Depolarisation": "Der Reiz verringert die Spannung an der Membran. Der Schwellenwert wird nicht erreicht – die Spannung kehrt ohne Aktionspotenzial zum Ruhepotenzial zurück.",
-  "Depolarisation": "Am Schwellenwert öffnen sich die spannungsgesteuerten Na⁺-Kanäle. Na⁺-Ionen strömen entlang ihres Konzentrations- und Ladungsgradienten ein – die Innenseite wird positiv (Ladungsumkehr).",
-  "Repolarisation": "Die Na⁺-Kanäle sind inaktiviert. Die spannungsgesteuerten K⁺-Kanäle haben sich verzögert geöffnet: K⁺-Ionen strömen aus, die Innenseite wird wieder negativ.",
+  "Depolarisation": "Am Schwellenwert öffnen sich die spannungsabhängigen Na⁺-Kanäle. Na⁺-Ionen strömen entlang ihres Konzentrations- und Ladungsgradienten ein – die Innenseite wird positiv (Ladungsumkehr).",
+  "Repolarisation": "Die Na⁺-Kanäle sind inaktiviert. Die spannungsabhängigen K⁺-Kanäle haben sich verzögert geöffnet: K⁺-Ionen strömen aus, die Innenseite wird wieder negativ.",
   "Hyperpolarisation": "Die K⁺-Kanäle schließen sich nur langsam. Es strömen noch K⁺-Ionen aus: Das Membranpotenzial sinkt kurz unter das Ruhepotenzial. Die Na⁺-Kanäle werden in dieser Zeit wieder aktivierbar (Refraktärzeit)."
 };
 function phase(dv) {
