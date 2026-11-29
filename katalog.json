@@ -1,5 +1,5 @@
 {
- "stand": "2026-11-28",
+ "stand": "2026-11-29",
  "autorin": "M. Oster-Brandt, FOS BOS Würzburg (erstellt mit KI-Unterstützung)",
  "einheiten": [
   {
@@ -2754,6 +2754,64 @@
        "art": "★",
        "titel": "Schwefelsäure titrieren",
        "anker": "a5"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "vk-kennzeichen",
+   "fach": "Biologie",
+   "schulart": "FOS",
+   "jgst": "10",
+   "zweig": "Vorklasse",
+   "klasse": "Vorklasse (VK)",
+   "schuljahr": "2026/27",
+   "lehrplan": "Organisationsstufen des Lebens",
+   "thema": "Kennzeichen des Lebens",
+   "art": "Unterricht",
+   "titel": "Was ist Leben? – Die Kennzeichen des Lebens",
+   "module": [
+    {
+     "nr": 1,
+     "titel": "Was ist Leben? – Die Kennzeichen des Lebens",
+     "url": "vk-biologie/hilfen-kennzeichen.html",
+     "aufgaben": [
+      {
+       "code": "1",
+       "art": "Aufgabe",
+       "titel": "Beispiele den Kennzeichen zuordnen",
+       "anker": "a1"
+      },
+      {
+       "code": "2",
+       "art": "Aufgabe",
+       "titel": "Beispiele vom Menschen (Video)",
+       "anker": "a2"
+      },
+      {
+       "code": "3",
+       "art": "Aufgabe",
+       "titel": "Lebendig oder nicht? (Tabelle)",
+       "anker": "a3"
+      },
+      {
+       "code": "4",
+       "art": "Aufgabe",
+       "titel": "Kerzenflamme und Tulpe begründen",
+       "anker": "a4"
+      },
+      {
+       "code": "5",
+       "art": "Aufgabe",
+       "titel": "Das Samenkorn",
+       "anker": "a5"
+      },
+      {
+       "code": "6",
+       "art": "Aufgabe",
+       "titel": "Sind Viren Lebewesen?",
+       "anker": "a6"
       }
      ]
     }
