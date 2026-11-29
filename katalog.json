@@ -2816,6 +2816,396 @@
      ]
     }
    ]
+  },
+  {
+   "id": "chemie12-kw",
+   "fach": "Chemie",
+   "schulart": "FOS",
+   "jgst": "12",
+   "zweig": "Gesundheit",
+   "klasse": "FOS 12U",
+   "schuljahr": "2026/27",
+   "lehrplan": "LB 2 · Funktionelle Gruppen und Reaktionsmechanismen der organischen Chemie",
+   "thema": "Kohlenwasserstoffe",
+   "art": "Unterricht",
+   "titel": "Kohlenwasserstoffe und Reaktionsmechanismen (Arbeitsblätter)",
+   "module": [
+    {
+     "nr": 1,
+     "titel": "Alkane – homologe Reihe und Formelschreibweisen",
+     "url": "chemie12-kw/hilfen-1.html",
+     "aufgaben": [
+      {
+       "code": "A1",
+       "art": "Pflicht",
+       "titel": "Homologe Reihe",
+       "anker": "a1"
+      },
+      {
+       "code": "A2",
+       "art": "Pflicht",
+       "titel": "Allgemeine Summenformel",
+       "anker": "a2"
+      },
+      {
+       "code": "A3",
+       "art": "Pflicht",
+       "titel": "Summenformeln ergänzen",
+       "anker": "a3"
+      },
+      {
+       "code": "A4",
+       "art": "Pflicht",
+       "titel": "Pentan in drei Schreibweisen",
+       "anker": "a4"
+      },
+      {
+       "code": "A5",
+       "art": "Pflicht",
+       "titel": "Skelettformeln lesen",
+       "anker": "a5"
+      },
+      {
+       "code": "A6",
+       "art": "Pflicht",
+       "titel": "Zickzack-Kette erklären",
+       "anker": "a6"
+      },
+      {
+       "code": "A7",
+       "art": "Pflicht",
+       "titel": "Vollständige Verbrennung",
+       "anker": "a7"
+      },
+      {
+       "code": "A8",
+       "art": "Pflicht",
+       "titel": "Unvollständige Verbrennung",
+       "anker": "a8"
+      }
+     ]
+    },
+    {
+     "nr": 2,
+     "titel": "Konstitutionsisomerie und Benennung verzweigter Alkane",
+     "url": "chemie12-kw/hilfen-2.html",
+     "aufgaben": [
+      {
+       "code": "A1",
+       "art": "Pflicht",
+       "titel": "Isomere von C₅H₁₂",
+       "anker": "a1"
+      },
+      {
+       "code": "A2",
+       "art": "Pflicht",
+       "titel": "Moleküle benennen",
+       "anker": "a2"
+      },
+      {
+       "code": "A3",
+       "art": "Pflicht",
+       "titel": "Moleküle zeichnen",
+       "anker": "a3"
+      },
+      {
+       "code": "A4",
+       "art": "Pflicht",
+       "titel": "Fehler in Namen finden",
+       "anker": "a4"
+      }
+     ]
+    },
+    {
+     "nr": 3,
+     "titel": "Siedetemperatur und Löslichkeit",
+     "url": "chemie12-kw/hilfen-3.html",
+     "aufgaben": [
+      {
+       "code": "A1",
+       "art": "Pflicht",
+       "titel": "Kettenlänge und Siedetemperatur",
+       "anker": "a1"
+      },
+      {
+       "code": "A2",
+       "art": "Pflicht",
+       "titel": "Erklärung auf Teilchenebene",
+       "anker": "a2"
+      },
+      {
+       "code": "A3",
+       "art": "Pflicht",
+       "titel": "Isomere zuordnen",
+       "anker": "a3"
+      },
+      {
+       "code": "A4",
+       "art": "Pflicht",
+       "titel": "Hydrophil oder lipophil?",
+       "anker": "a4"
+      },
+      {
+       "code": "A5",
+       "art": "Pflicht",
+       "titel": "Heptan und Wasser",
+       "anker": "a5"
+      },
+      {
+       "code": "A6",
+       "art": "Pflicht",
+       "titel": "Wasser und Propan",
+       "anker": "a6"
+      }
+     ]
+    },
+    {
+     "nr": 4,
+     "titel": "Alkene und Alkine – Bau und Benennung",
+     "url": "chemie12-kw/hilfen-4.html",
+     "aufgaben": [
+      {
+       "code": "A1",
+       "art": "Pflicht",
+       "titel": "Tabelle ergänzen",
+       "anker": "a1"
+      },
+      {
+       "code": "A2",
+       "art": "Pflicht",
+       "titel": "Bau des Ethen-Moleküls",
+       "anker": "a2"
+      },
+      {
+       "code": "A3",
+       "art": "Pflicht",
+       "titel": "Alkene und Alkine benennen",
+       "anker": "a3"
+      },
+      {
+       "code": "A4",
+       "art": "Pflicht",
+       "titel": "Alkene und Alkine zeichnen",
+       "anker": "a4"
+      },
+      {
+       "code": "A5",
+       "art": "Pflicht",
+       "titel": "Isomere Alkene C₄H₈",
+       "anker": "a5"
+      }
+     ]
+    },
+    {
+     "nr": 5,
+     "titel": "E/Z-Isomerie",
+     "url": "chemie12-kw/hilfen-5.html",
+     "aufgaben": [
+      {
+       "code": "A1",
+       "art": "Pflicht",
+       "titel": "Zwei verschiedene Moleküle",
+       "anker": "a1"
+      },
+      {
+       "code": "A2",
+       "art": "Pflicht",
+       "titel": "But-1-en",
+       "anker": "a2"
+      },
+      {
+       "code": "A3",
+       "art": "Pflicht",
+       "titel": "(E)- und (Z)-Pent-2-en",
+       "anker": "a3"
+      },
+      {
+       "code": "A4",
+       "art": "Pflicht",
+       "titel": "E oder Z?",
+       "anker": "a4"
+      },
+      {
+       "code": "A5",
+       "art": "Pflicht",
+       "titel": "Isomere C₂H₂Cl₂",
+       "anker": "a5"
+      },
+      {
+       "code": "A6",
+       "art": "Pflicht",
+       "titel": "Siedetemperaturen",
+       "anker": "a6"
+      }
+     ]
+    },
+    {
+     "nr": 6,
+     "titel": "Radikalische Substitution",
+     "url": "chemie12-kw/hilfen-6.html",
+     "aufgaben": [
+      {
+       "code": "A1",
+       "art": "Pflicht",
+       "titel": "Schlussfolgerung",
+       "anker": "a1"
+      },
+      {
+       "code": "A2",
+       "art": "Pflicht",
+       "titel": "Gesamtgleichung",
+       "anker": "a2"
+      },
+      {
+       "code": "A3",
+       "art": "Pflicht",
+       "titel": "Homolyse und Heterolyse",
+       "anker": "a3"
+      },
+      {
+       "code": "A4",
+       "art": "Pflicht",
+       "titel": "Welche Bindung bricht?",
+       "anker": "a4"
+      },
+      {
+       "code": "A5",
+       "art": "Pflicht",
+       "titel": "Mechanismus",
+       "anker": "a5"
+      },
+      {
+       "code": "A6",
+       "art": "Pflicht",
+       "titel": "Kettenreaktion",
+       "anker": "a6"
+      },
+      {
+       "code": "A7",
+       "art": "Pflicht",
+       "titel": "Ethan und Chlor",
+       "anker": "a7"
+      }
+     ]
+    },
+    {
+     "nr": 7,
+     "titel": "Elektrophile Addition",
+     "url": "chemie12-kw/hilfen-7.html",
+     "aufgaben": [
+      {
+       "code": "A1",
+       "art": "Pflicht",
+       "titel": "Schlussfolgerung",
+       "anker": "a1"
+      },
+      {
+       "code": "A2",
+       "art": "Pflicht",
+       "titel": "Gesamtgleichung",
+       "anker": "a2"
+      },
+      {
+       "code": "A3",
+       "art": "Pflicht",
+       "titel": "Elektrophil oder Nukleophil?",
+       "anker": "a3"
+      },
+      {
+       "code": "A4",
+       "art": "Pflicht",
+       "titel": "Mechanismus",
+       "anker": "a4"
+      },
+      {
+       "code": "A5",
+       "art": "Pflicht",
+       "titel": "Propen und Brom",
+       "anker": "a5"
+      },
+      {
+       "code": "A6",
+       "art": "Pflicht",
+       "titel": "Warum ohne Licht?",
+       "anker": "a6"
+      }
+     ]
+    },
+    {
+     "nr": 8,
+     "titel": "Halogenkohlenwasserstoffe",
+     "url": "chemie12-kw/hilfen-8.html",
+     "aufgaben": [
+      {
+       "code": "A1",
+       "art": "Pflicht",
+       "titel": "Formeln angeben",
+       "anker": "a1"
+      },
+      {
+       "code": "A2",
+       "art": "Pflicht",
+       "titel": "FCKW und Ozon",
+       "anker": "a2"
+      },
+      {
+       "code": "A3",
+       "art": "Pflicht",
+       "titel": "Persistenz und Bioakkumulation",
+       "anker": "a3"
+      },
+      {
+       "code": "A4",
+       "art": "Pflicht",
+       "titel": "Bewerten",
+       "anker": "a4"
+      }
+     ]
+    },
+    {
+     "nr": 9,
+     "titel": "Übung: Kohlenwasserstoffe",
+     "url": "chemie12-kw/hilfen-9.html",
+     "aufgaben": [
+      {
+       "code": "A1",
+       "art": "Pflicht",
+       "titel": "Benennen",
+       "anker": "a1"
+      },
+      {
+       "code": "A2",
+       "art": "Pflicht",
+       "titel": "Zeichnen",
+       "anker": "a2"
+      },
+      {
+       "code": "A3",
+       "art": "Pflicht",
+       "titel": "Siedetemperaturen ordnen",
+       "anker": "a3"
+      },
+      {
+       "code": "A4",
+       "art": "Pflicht",
+       "titel": "Standzylinder A und B",
+       "anker": "a4"
+      },
+      {
+       "code": "A5",
+       "art": "Pflicht",
+       "titel": "Vergleich S<sub>R</sub> und A<sub>E</sub>",
+       "anker": "a5"
+      },
+      {
+       "code": "A6",
+       "art": "Pflicht",
+       "titel": "Hexan aus Propan",
+       "anker": "a6"
+      }
+     ]
+    }
+   ]
   }
  ]
 }
