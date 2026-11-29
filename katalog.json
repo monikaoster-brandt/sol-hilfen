@@ -3208,76 +3208,6 @@
    ]
   },
   {
-   "id": "vk-zelle",
-   "fach": "Biologie",
-   "schulart": "FOS",
-   "jgst": "10",
-   "zweig": "Vorklasse",
-   "klasse": "Vorklasse (VK)",
-   "schuljahr": "2026/27",
-   "lehrplan": "Organisationsstufen des Lebens",
-   "thema": "Zelle und Organellen",
-   "art": "Unterricht",
-   "titel": "Die Zelle und ihre Organellen",
-   "module": [
-    {
-     "nr": 1,
-     "titel": "Die Zelle und ihre Organellen",
-     "url": "vk-biologie/hilfen-zelle.html",
-     "aufgaben": [
-      {
-       "code": "1",
-       "art": "Aufgabe",
-       "titel": "Tierzelle und Pflanzenzelle beschriften",
-       "anker": "a1"
-      },
-      {
-       "code": "2",
-       "art": "Aufgabe",
-       "titel": "Die Zelle als Stadt",
-       "anker": "a2"
-      },
-      {
-       "code": "3",
-       "art": "Aufgabe",
-       "titel": "Tierzelle und Pflanzenzelle vergleichen",
-       "anker": "a3"
-      },
-      {
-       "code": "4",
-       "art": "Aufgabe",
-       "titel": "Zwiebelhaut und Wasserpest",
-       "anker": "a4"
-      },
-      {
-       "code": "5",
-       "art": "Aufgabe",
-       "titel": "Zellkern, Mitochondrium, Chloroplast beschriften",
-       "anker": "a5"
-      },
-      {
-       "code": "6",
-       "art": "Aufgabe",
-       "titel": "Mitochondrien in Muskelzellen",
-       "anker": "a6"
-      },
-      {
-       "code": "7",
-       "art": "Aufgabe",
-       "titel": "Fotosynthese und Zellatmung vergleichen",
-       "anker": "a7"
-      },
-      {
-       "code": "8",
-       "art": "Aufgabe",
-       "titel": "Warum Pflanzen Mitochondrien brauchen",
-       "anker": "a8"
-      }
-     ]
-    }
-   ]
-  },
-  {
    "id": "chemie12-fg",
    "fach": "Chemie",
    "schulart": "FOS",
@@ -3650,6 +3580,100 @@
        "art": "Pflicht",
        "titel": "Fettfleck",
        "anker": "a8"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "vk-zelle",
+   "fach": "Biologie",
+   "schulart": "FOS",
+   "jgst": "10",
+   "zweig": "Vorklasse",
+   "klasse": "Vorklasse (VK)",
+   "schuljahr": "2026/27",
+   "lehrplan": "Organisationsstufen des Lebens",
+   "thema": "Zelle und Organellen",
+   "art": "Unterricht",
+   "titel": "Die Zelle und ihre Organellen",
+   "module": [
+    {
+     "nr": 1,
+     "titel": "Die Zelle und ihre Organellen",
+     "url": "vk-biologie/hilfen-zelle.html",
+     "aufgaben": [
+      {
+       "code": "1",
+       "art": "Aufgabe",
+       "titel": "Organellen und ihre Aufgaben",
+       "anker": "a1"
+      },
+      {
+       "code": "2",
+       "art": "Aufgabe",
+       "titel": "Die Zelle AG",
+       "anker": "a2"
+      },
+      {
+       "code": "3",
+       "art": "Aufgabe",
+       "titel": "Tierzelle und Pflanzenzelle vergleichen",
+       "anker": "a3"
+      },
+      {
+       "code": "4",
+       "art": "Aufgabe",
+       "titel": "Zwiebelhaut und Wasserpest",
+       "anker": "a4"
+      },
+      {
+       "code": "5",
+       "art": "Aufgabe",
+       "titel": "Zellkern beschriften",
+       "anker": "a5"
+      },
+      {
+       "code": "6",
+       "art": "Aufgabe",
+       "titel": "Versuch mit der Schirmalge",
+       "anker": "a6"
+      },
+      {
+       "code": "7",
+       "art": "Aufgabe",
+       "titel": "Mitochondrium beschriften",
+       "anker": "a7"
+      },
+      {
+       "code": "8",
+       "art": "Aufgabe",
+       "titel": "Chloroplast beschriften",
+       "anker": "a8"
+      },
+      {
+       "code": "9",
+       "art": "Aufgabe",
+       "titel": "Viele Mitochondrien",
+       "anker": "a9"
+      },
+      {
+       "code": "10",
+       "art": "Aufgabe",
+       "titel": "Oberflächenvergrößerung",
+       "anker": "a10"
+      },
+      {
+       "code": "11",
+       "art": "Aufgabe",
+       "titel": "Mitochondrium und Chloroplast vergleichen",
+       "anker": "a11"
+      },
+      {
+       "code": "12",
+       "art": "Aufgabe",
+       "titel": "Warum Pflanzen Mitochondrien brauchen",
+       "anker": "a12"
       }
      ]
     }
