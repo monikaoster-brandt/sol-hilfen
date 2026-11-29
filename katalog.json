@@ -3276,6 +3276,384 @@
      ]
     }
    ]
+  },
+  {
+   "id": "chemie12-fg",
+   "fach": "Chemie",
+   "schulart": "FOS",
+   "jgst": "12",
+   "zweig": "Gesundheit",
+   "klasse": "FOS 12U",
+   "schuljahr": "2026/27",
+   "lehrplan": "LB 2 · Funktionelle Gruppen und Reaktionsmechanismen der organischen Chemie",
+   "thema": "Funktionelle Gruppen, Fette und Seifen",
+   "art": "Unterricht",
+   "titel": "Funktionelle Gruppen, Ester, Fette und Seifen (Arbeitsblätter)",
+   "module": [
+    {
+     "nr": 10,
+     "titel": "Funktionelle Gruppen – Überblick und Benennung",
+     "url": "chemie12-fg/hilfen-10.html",
+     "aufgaben": [
+      {
+       "code": "A1",
+       "art": "Pflicht",
+       "titel": "Funktionelle Gruppen erkennen und benennen",
+       "anker": "a1"
+      },
+      {
+       "code": "A2",
+       "art": "Pflicht",
+       "titel": "Moleküle zeichnen",
+       "anker": "a2"
+      },
+      {
+       "code": "A3",
+       "art": "Pflicht",
+       "titel": "Tabelle ergänzen",
+       "anker": "a3"
+      }
+     ]
+    },
+    {
+     "nr": 11,
+     "titel": "Alkohole – Ethanol und Methanol",
+     "url": "chemie12-fg/hilfen-11.html",
+     "aufgaben": [
+      {
+       "code": "A1",
+       "art": "Pflicht",
+       "titel": "Alkohole benennen und einordnen",
+       "anker": "a1"
+      },
+      {
+       "code": "A2",
+       "art": "Pflicht",
+       "titel": "Alkohole C₄H₁₀O",
+       "anker": "a2"
+      },
+      {
+       "code": "A3",
+       "art": "Pflicht",
+       "titel": "Verbrennung von Ethanol",
+       "anker": "a3"
+      },
+      {
+       "code": "A4",
+       "art": "Pflicht",
+       "titel": "Abbauprodukte benennen",
+       "anker": "a4"
+      },
+      {
+       "code": "A5",
+       "art": "Pflicht",
+       "titel": "Giftigkeit von Methanol",
+       "anker": "a5"
+      },
+      {
+       "code": "A6",
+       "art": "Pflicht",
+       "titel": "Ethanol als Gegenmittel",
+       "anker": "a6"
+      },
+      {
+       "code": "A7",
+       "art": "Pflicht",
+       "titel": "Blutalkohol berechnen",
+       "anker": "a7"
+      }
+     ]
+    },
+    {
+     "nr": 12,
+     "titel": "Siedetemperatur und Löslichkeit",
+     "url": "chemie12-fg/hilfen-12.html",
+     "aufgaben": [
+      {
+       "code": "A1",
+       "art": "Pflicht",
+       "titel": "Tabelle auswerten",
+       "anker": "a1"
+      },
+      {
+       "code": "A2",
+       "art": "Pflicht",
+       "titel": "Ethanol und Ethan",
+       "anker": "a2"
+      },
+      {
+       "code": "A3",
+       "art": "Pflicht",
+       "titel": "Annäherung der Siedetemperaturen",
+       "anker": "a3"
+      },
+      {
+       "code": "A4",
+       "art": "Pflicht",
+       "titel": "Vier Stoffe, eine Molekülmasse",
+       "anker": "a4"
+      },
+      {
+       "code": "A5",
+       "art": "Pflicht",
+       "titel": "Ethanol als Lösungsmittel",
+       "anker": "a5"
+      },
+      {
+       "code": "A6",
+       "art": "Pflicht",
+       "titel": "Karotten mit Öl",
+       "anker": "a6"
+      }
+     ]
+    },
+    {
+     "nr": 13,
+     "titel": "Esterkondensation",
+     "url": "chemie12-fg/hilfen-13.html",
+     "aufgaben": [
+      {
+       "code": "A1",
+       "art": "Pflicht",
+       "titel": "Schlussfolgerung",
+       "anker": "a1"
+      },
+      {
+       "code": "A2",
+       "art": "Pflicht",
+       "titel": "Reaktionsgleichung",
+       "anker": "a2"
+      },
+      {
+       "code": "A3",
+       "art": "Pflicht",
+       "titel": "Mechanismus",
+       "anker": "a3"
+      },
+      {
+       "code": "A4",
+       "art": "Pflicht",
+       "titel": "Nukleophiler Angriff",
+       "anker": "a4"
+      },
+      {
+       "code": "A5",
+       "art": "Pflicht",
+       "titel": "Propansäure und Methanol",
+       "anker": "a5"
+      }
+     ]
+    },
+    {
+     "nr": 14,
+     "titel": "Ester – Benennung und Eigenschaften",
+     "url": "chemie12-fg/hilfen-14.html",
+     "aufgaben": [
+      {
+       "code": "A1",
+       "art": "Pflicht",
+       "titel": "Ester benennen",
+       "anker": "a1"
+      },
+      {
+       "code": "A2",
+       "art": "Pflicht",
+       "titel": "Siedetemperaturen",
+       "anker": "a2"
+      },
+      {
+       "code": "A3",
+       "art": "Pflicht",
+       "titel": "Lückentext",
+       "anker": "a3"
+      },
+      {
+       "code": "A4",
+       "art": "Pflicht",
+       "titel": "Löseverhalten",
+       "anker": "a4"
+      }
+     ]
+    },
+    {
+     "nr": 15,
+     "titel": "Fette – Bau und Eigenschaften",
+     "url": "chemie12-fg/hilfen-15.html",
+     "aufgaben": [
+      {
+       "code": "A1",
+       "art": "Pflicht",
+       "titel": "Estergruppen im Fett-Molekül",
+       "anker": "a1"
+      },
+      {
+       "code": "A2",
+       "art": "Pflicht",
+       "titel": "Bildung eines Fett-Moleküls",
+       "anker": "a2"
+      },
+      {
+       "code": "A3",
+       "art": "Pflicht",
+       "titel": "Fettsäuren",
+       "anker": "a3"
+      },
+      {
+       "code": "A4",
+       "art": "Pflicht",
+       "titel": "Omega-3",
+       "anker": "a4"
+      },
+      {
+       "code": "A5",
+       "art": "Pflicht",
+       "titel": "Schmelzbereiche",
+       "anker": "a5"
+      },
+      {
+       "code": "A6",
+       "art": "Pflicht",
+       "titel": "Löslichkeit",
+       "anker": "a6"
+      }
+     ]
+    },
+    {
+     "nr": 16,
+     "titel": "Verseifung",
+     "url": "chemie12-fg/hilfen-16.html",
+     "aufgaben": [
+      {
+       "code": "A1",
+       "art": "Pflicht",
+       "titel": "Beobachtung und Schlussfolgerung",
+       "anker": "a1"
+      },
+      {
+       "code": "A2",
+       "art": "Pflicht",
+       "titel": "Reaktionsgleichung",
+       "anker": "a2"
+      },
+      {
+       "code": "A3",
+       "art": "Pflicht",
+       "titel": "Mechanismus",
+       "anker": "a3"
+      },
+      {
+       "code": "A4",
+       "art": "Pflicht",
+       "titel": "Kernseife und Schmierseife",
+       "anker": "a4"
+      },
+      {
+       "code": "A5",
+       "art": "Pflicht",
+       "titel": "Kaliumsalze benennen",
+       "anker": "a5"
+      }
+     ]
+    },
+    {
+     "nr": 17,
+     "titel": "Eigenschaften von Seifen",
+     "url": "chemie12-fg/hilfen-17.html",
+     "aufgaben": [
+      {
+       "code": "A1",
+       "art": "Pflicht",
+       "titel": "Schwimmende Büroklammer",
+       "anker": "a1"
+      },
+      {
+       "code": "A2",
+       "art": "Pflicht",
+       "titel": "Bau des Seifen-Anions",
+       "anker": "a2"
+      },
+      {
+       "code": "A3",
+       "art": "Pflicht",
+       "titel": "V1: Oberflächenspannung",
+       "anker": "a3"
+      },
+      {
+       "code": "A4",
+       "art": "Pflicht",
+       "titel": "V2: Emulgiervermögen",
+       "anker": "a4"
+      },
+      {
+       "code": "A5",
+       "art": "Pflicht",
+       "titel": "V3: Dispergiervermögen",
+       "anker": "a5"
+      },
+      {
+       "code": "A6",
+       "art": "Pflicht",
+       "titel": "Händewaschen",
+       "anker": "a6"
+      }
+     ]
+    },
+    {
+     "nr": 18,
+     "titel": "Übung: Funktionelle Gruppen, Ester, Fette, Seifen",
+     "url": "chemie12-fg/hilfen-18.html",
+     "aufgaben": [
+      {
+       "code": "A1",
+       "art": "Pflicht",
+       "titel": "Erkennen und benennen",
+       "anker": "a1"
+      },
+      {
+       "code": "A2",
+       "art": "Pflicht",
+       "titel": "C₃H₆O",
+       "anker": "a2"
+      },
+      {
+       "code": "A3",
+       "art": "Pflicht",
+       "titel": "Siedetemperaturen",
+       "anker": "a3"
+      },
+      {
+       "code": "A4",
+       "art": "Pflicht",
+       "titel": "Löslichkeit",
+       "anker": "a4"
+      },
+      {
+       "code": "A5",
+       "art": "Pflicht",
+       "titel": "Birnenaroma",
+       "anker": "a5"
+      },
+      {
+       "code": "A6",
+       "art": "Pflicht",
+       "titel": "Fest oder flüssig?",
+       "anker": "a6"
+      },
+      {
+       "code": "A7",
+       "art": "Pflicht",
+       "titel": "Verseifung",
+       "anker": "a7"
+      },
+      {
+       "code": "A8",
+       "art": "Pflicht",
+       "titel": "Fettfleck",
+       "anker": "a8"
+      }
+     ]
+    }
+   ]
   }
  ]
 }
