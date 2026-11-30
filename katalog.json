@@ -3678,6 +3678,94 @@
      ]
     }
    ]
+  },
+  {
+   "id": "vk-einzeller",
+   "fach": "Biologie",
+   "schulart": "FOS",
+   "jgst": "10",
+   "zweig": "Vorklasse",
+   "klasse": "Vorklasse (VK)",
+   "schuljahr": "2026/27",
+   "lehrplan": "Organisationsstufen des Lebens",
+   "thema": "Vielfalt der Zellen – Einzeller",
+   "art": "Unterricht",
+   "titel": "Vielfalt der Zellen – Einzeller",
+   "module": [
+    {
+     "nr": 1,
+     "titel": "Vielfalt der Zellen – Einzeller",
+     "url": "vk-biologie/hilfen-einzeller.html",
+     "aufgaben": [
+      {
+       "code": "1",
+       "art": "Aufgabe",
+       "titel": "Zellen nach Größe ordnen",
+       "anker": "a1"
+      },
+      {
+       "code": "2",
+       "art": "Aufgabe",
+       "titel": "Mit bloßem Auge sichtbar?",
+       "anker": "a2"
+      },
+      {
+       "code": "3",
+       "art": "Aufgabe",
+       "titel": "Einzeller mit und ohne Chloroplasten",
+       "anker": "a3"
+      },
+      {
+       "code": "4",
+       "art": "Aufgabe",
+       "titel": "Pantoffeltierchen als Lebewesen",
+       "anker": "a4"
+      },
+      {
+       "code": "5",
+       "art": "Aufgabe",
+       "titel": "Vermehrung der Amöbe",
+       "anker": "a5"
+      },
+      {
+       "code": "6",
+       "art": "Aufgabe",
+       "titel": "Amöbe – kein pflanzlicher Einzeller",
+       "anker": "a6"
+      },
+      {
+       "code": "7",
+       "art": "Aufgabe",
+       "titel": "Rechenaufgabe Amöben",
+       "anker": "a7"
+      },
+      {
+       "code": "8",
+       "art": "Aufgabe",
+       "titel": "Weg der Nahrung: Amöbe und Mensch",
+       "anker": "a8"
+      },
+      {
+       "code": "9",
+       "art": "Aufgabe",
+       "titel": "Euglena beschriften",
+       "anker": "a9"
+      },
+      {
+       "code": "10",
+       "art": "Aufgabe",
+       "titel": "Euglena – Tier oder Pflanze?",
+       "anker": "a10"
+      },
+      {
+       "code": "11",
+       "art": "Aufgabe",
+       "titel": "Zwei Ernährungsweisen",
+       "anker": "a11"
+      }
+     ]
+    }
+   ]
   }
  ]
 }
