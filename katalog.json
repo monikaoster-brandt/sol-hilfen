@@ -4912,6 +4912,70 @@
      ]
     }
    ]
+  },
+  {
+   "id": "vk-bio-5-5-fehlernaehrung",
+   "fach": "Biologie",
+   "schulart": "FOS",
+   "jgst": "10",
+   "zweig": "Vorklasse",
+   "klasse": "Vorklasse (VK)",
+   "schuljahr": "2026/27",
+   "lehrplan": "LB 5 Gesunde Lebensführung",
+   "thema": "Fehlernährung und Diäten",
+   "art": "Unterricht",
+   "titel": "Fehlernährung, Diäten und Essstörungen",
+   "module": [
+    {
+     "nr": 1,
+     "titel": "Fehlernährung, Diäten und Essstörungen",
+     "url": "vk-biologie/hilfen-fehlernaehrung.html",
+     "aufgaben": [
+      {
+       "code": "2",
+       "art": "Aufgabe",
+       "titel": "Diabetes-Kette",
+       "anker": "a2"
+      },
+      {
+       "code": "3",
+       "art": "Aufgabe",
+       "titel": "Übergewicht und Mangel",
+       "anker": "a3"
+      },
+      {
+       "code": "4",
+       "art": "Aufgabe",
+       "titel": "Leas Tag",
+       "anker": "a4"
+      },
+      {
+       "code": "5",
+       "art": "Aufgabe",
+       "titel": "Diät-Check",
+       "anker": "a5"
+      },
+      {
+       "code": "6",
+       "art": "Aufgabe",
+       "titel": "Jo-Jo-Effekt",
+       "anker": "a6"
+      },
+      {
+       "code": "7",
+       "art": "Aufgabe",
+       "titel": "Proteinshakes",
+       "anker": "a7"
+      },
+      {
+       "code": "8",
+       "art": "Aufgabe",
+       "titel": "Essstörung ansprechen",
+       "anker": "a8"
+      }
+     ]
+    }
+   ]
   }
  ]
 }
