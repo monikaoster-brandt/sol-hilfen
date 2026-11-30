@@ -4510,6 +4510,174 @@
      ]
     }
    ]
+  },
+  {
+   "id": "vk-bio-4-1-systematik",
+   "fach": "Biologie",
+   "schulart": "FOS",
+   "jgst": "10",
+   "zweig": "Vorklasse",
+   "klasse": "Vorklasse (VK)",
+   "schuljahr": "2026/27",
+   "lehrplan": "LB 4 Systematik der Lebewesen",
+   "thema": "Systematik der Lebewesen",
+   "art": "Unterricht",
+   "titel": "Ordnung in der Vielfalt – die Systematik",
+   "module": [
+    {
+     "nr": 1,
+     "titel": "Ordnung in der Vielfalt – die Systematik",
+     "url": "vk-biologie/hilfen-systematik.html",
+     "aufgaben": [
+      {
+       "code": "1",
+       "art": "Aufgabe",
+       "titel": "Gattung und Art",
+       "anker": "a1"
+      },
+      {
+       "code": "2",
+       "art": "Aufgabe",
+       "titel": "Pferd und Esel",
+       "anker": "a2"
+      },
+      {
+       "code": "3",
+       "art": "Aufgabe",
+       "titel": "Stufen des Menschen",
+       "anker": "a3"
+      },
+      {
+       "code": "4",
+       "art": "Aufgabe",
+       "titel": "Katze, Löwe, Wolf",
+       "anker": "a4"
+      },
+      {
+       "code": "5",
+       "art": "Aufgabe",
+       "titel": "Wal und Fisch",
+       "anker": "a5"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "vk-bio-4-2-reiche",
+   "fach": "Biologie",
+   "schulart": "FOS",
+   "jgst": "10",
+   "zweig": "Vorklasse",
+   "klasse": "Vorklasse (VK)",
+   "schuljahr": "2026/27",
+   "lehrplan": "LB 4 Systematik der Lebewesen",
+   "thema": "Domänen und Reiche",
+   "art": "Unterricht",
+   "titel": "Prokaryoten und Eukaryoten – Domänen und Reiche",
+   "module": [
+    {
+     "nr": 1,
+     "titel": "Prokaryoten und Eukaryoten – Domänen und Reiche",
+     "url": "vk-biologie/hilfen-domaenen-reiche.html",
+     "aufgaben": [
+      {
+       "code": "1",
+       "art": "Aufgabe",
+       "titel": "Pro- und Eukaryoten",
+       "anker": "a1"
+      },
+      {
+       "code": "2",
+       "art": "Aufgabe",
+       "titel": "kein Bakterium",
+       "anker": "a2"
+      },
+      {
+       "code": "3",
+       "art": "Aufgabe",
+       "titel": "drei Domänen",
+       "anker": "a3"
+      },
+      {
+       "code": "4",
+       "art": "Aufgabe",
+       "titel": "Archaeen",
+       "anker": "a4"
+      },
+      {
+       "code": "5",
+       "art": "Aufgabe",
+       "titel": "Zuordnung",
+       "anker": "a5"
+      },
+      {
+       "code": "6",
+       "art": "Aufgabe",
+       "titel": "Pilze",
+       "anker": "a6"
+      },
+      {
+       "code": "7",
+       "art": "Aufgabe",
+       "titel": "Euglena",
+       "anker": "a7"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "vk-bio-4-3-bestimmen",
+   "fach": "Biologie",
+   "schulart": "FOS",
+   "jgst": "10",
+   "zweig": "Vorklasse",
+   "klasse": "Vorklasse (VK)",
+   "schuljahr": "2026/27",
+   "lehrplan": "LB 4 Systematik der Lebewesen",
+   "thema": "Bestimmungsübungen",
+   "art": "Unterricht",
+   "titel": "Lebewesen bestimmen – Bestimmungsschlüssel",
+   "module": [
+    {
+     "nr": 1,
+     "titel": "Lebewesen bestimmen – Bestimmungsschlüssel",
+     "url": "vk-biologie/hilfen-bestimmen.html",
+     "aufgaben": [
+      {
+       "code": "1",
+       "art": "Aufgabe",
+       "titel": "Laubbäume",
+       "anker": "a1"
+      },
+      {
+       "code": "2",
+       "art": "Aufgabe",
+       "titel": "Fehler finden",
+       "anker": "a2"
+      },
+      {
+       "code": "3",
+       "art": "Aufgabe",
+       "titel": "wirbellose Tiere",
+       "anker": "a3"
+      },
+      {
+       "code": "4",
+       "art": "Aufgabe",
+       "titel": "Spinnen und Insekten",
+       "anker": "a4"
+      },
+      {
+       "code": "5",
+       "art": "Aufgabe",
+       "titel": "Nadelbaum-Schlüssel",
+       "anker": "a5"
+      }
+     ]
+    }
+   ]
   }
  ]
 }
