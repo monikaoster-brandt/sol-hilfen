@@ -1,5 +1,5 @@
 {
- "stand": "2026-11-28",
+ "stand": "2026-11-29",
  "autorin": "M. Oster-Brandt, FOS BOS Würzburg (erstellt mit KI-Unterstützung)",
  "einheiten": [
   {
@@ -2677,128 +2677,6 @@
    ]
   },
   {
-   "id": "vk-bio-3-3-dihybrid",
-   "fach": "Biologie",
-   "schulart": "FOS",
-   "jgst": "10",
-   "zweig": "Vorklasse",
-   "klasse": "Vorklasse (VK)",
-   "schuljahr": "2026/27",
-   "lehrplan": "LB 3 Weitergabe genetischer Information",
-   "thema": "Dihybrider Erbgang",
-   "art": "Unterricht",
-   "titel": "Der dihybride Erbgang – 3. Mendel’sche Regel",
-   "module": [
-    {
-     "nr": 1,
-     "titel": "Der dihybride Erbgang – 3. Mendel’sche Regel",
-     "url": "vk-biologie/hilfen-dihybrid.html",
-     "aufgaben": [
-      {
-       "code": "1",
-       "art": "Aufgabe",
-       "titel": "Keimzellen",
-       "anker": "a1"
-      },
-      {
-       "code": "2",
-       "art": "Aufgabe",
-       "titel": "Genotypen zuordnen",
-       "anker": "a2"
-      },
-      {
-       "code": "3",
-       "art": "Aufgabe",
-       "titel": "Mendels Zahlen",
-       "anker": "a3"
-      },
-      {
-       "code": "4",
-       "art": "Aufgabe",
-       "titel": "neue Kombinationen",
-       "anker": "a4"
-      },
-      {
-       "code": "5",
-       "art": "Aufgabe",
-       "titel": "P und F₁",
-       "anker": "a5"
-      },
-      {
-       "code": "6",
-       "art": "Aufgabe",
-       "titel": "Kombinationsquadrat F₂",
-       "anker": "a6"
-      },
-      {
-       "code": "7",
-       "art": "Aufgabe",
-       "titel": "Genotyp SSrr",
-       "anker": "a7"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "id": "vk-bio-3-4-blutgruppen",
-   "fach": "Biologie",
-   "schulart": "FOS",
-   "jgst": "10",
-   "zweig": "Vorklasse",
-   "klasse": "Vorklasse (VK)",
-   "schuljahr": "2026/27",
-   "lehrplan": "LB 3 Weitergabe genetischer Information",
-   "thema": "Vererbung der Blutgruppen",
-   "art": "Unterricht",
-   "titel": "Die Vererbung der Blutgruppen",
-   "module": [
-    {
-     "nr": 1,
-     "titel": "Die Vererbung der Blutgruppen",
-     "url": "vk-biologie/hilfen-blutgruppen.html",
-     "aufgaben": [
-      {
-       "code": "1",
-       "art": "Aufgabe",
-       "titel": "Genotypen",
-       "anker": "a1"
-      },
-      {
-       "code": "2",
-       "art": "Aufgabe",
-       "titel": "Vaterschaft",
-       "anker": "a2"
-      },
-      {
-       "code": "3",
-       "art": "Aufgabe",
-       "titel": "vertauschte Babys",
-       "anker": "a3"
-      },
-      {
-       "code": "4",
-       "art": "Aufgabe",
-       "titel": "Rh⁻-Kind",
-       "anker": "a4"
-      },
-      {
-       "code": "5",
-       "art": "Aufgabe",
-       "titel": "Vater ermitteln",
-       "anker": "a5"
-      },
-      {
-       "code": "6",
-       "art": "Aufgabe",
-       "titel": "Wahrscheinlichkeit",
-       "anker": "a6"
-      }
-     ]
-    }
-   ]
-  },
-  {
    "id": "chemie12-kw",
    "fach": "Chemie",
    "schulart": "FOS",
@@ -4488,6 +4366,146 @@
        "art": "★",
        "titel": "Glycerin",
        "anker": "a6"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "vk-bio-3-3-dihybrid",
+   "fach": "Biologie",
+   "schulart": "FOS",
+   "jgst": "10",
+   "zweig": "Vorklasse",
+   "klasse": "Vorklasse (VK)",
+   "schuljahr": "2026/27",
+   "lehrplan": "LB 3 Weitergabe genetischer Information",
+   "thema": "Dihybrider Erbgang",
+   "art": "Unterricht",
+   "titel": "Der dihybride Erbgang – 3. Mendel’sche Regel",
+   "module": [
+    {
+     "nr": 1,
+     "titel": "Der dihybride Erbgang – 3. Mendel’sche Regel",
+     "url": "vk-biologie/hilfen-dihybrid.html",
+     "aufgaben": [
+      {
+       "code": "1",
+       "art": "Aufgabe",
+       "titel": "Keimzellen",
+       "anker": "a1"
+      },
+      {
+       "code": "2",
+       "art": "Aufgabe",
+       "titel": "Genotypen zuordnen",
+       "anker": "a2"
+      },
+      {
+       "code": "3",
+       "art": "Aufgabe",
+       "titel": "Mendels Zahlen",
+       "anker": "a3"
+      },
+      {
+       "code": "4",
+       "art": "Aufgabe",
+       "titel": "neue Kombinationen",
+       "anker": "a4"
+      },
+      {
+       "code": "5",
+       "art": "Aufgabe",
+       "titel": "P und F₁",
+       "anker": "a5"
+      },
+      {
+       "code": "6",
+       "art": "Aufgabe",
+       "titel": "Kombinationsquadrat F₂",
+       "anker": "a6"
+      },
+      {
+       "code": "7",
+       "art": "Aufgabe",
+       "titel": "Genotyp SSrr",
+       "anker": "a7"
+      },
+      {
+       "code": "8",
+       "art": "Aufgabe",
+       "titel": "dihybride Rückkreuzung",
+       "anker": "a8"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "vk-bio-3-4-blutgruppen",
+   "fach": "Biologie",
+   "schulart": "FOS",
+   "jgst": "10",
+   "zweig": "Vorklasse",
+   "klasse": "Vorklasse (VK)",
+   "schuljahr": "2026/27",
+   "lehrplan": "LB 3 Weitergabe genetischer Information",
+   "thema": "Vererbung der Blutgruppen",
+   "art": "Unterricht",
+   "titel": "Die Vererbung der Blutgruppen",
+   "module": [
+    {
+     "nr": 1,
+     "titel": "Die Vererbung der Blutgruppen",
+     "url": "vk-biologie/hilfen-blutgruppen.html",
+     "aufgaben": [
+      {
+       "code": "1",
+       "art": "Aufgabe",
+       "titel": "Genotypen",
+       "anker": "a1"
+      },
+      {
+       "code": "2",
+       "art": "Aufgabe",
+       "titel": "Vaterschaft",
+       "anker": "a2"
+      },
+      {
+       "code": "3",
+       "art": "Aufgabe",
+       "titel": "vertauschte Babys",
+       "anker": "a3"
+      },
+      {
+       "code": "4",
+       "art": "Aufgabe",
+       "titel": "Rh⁻-Kind",
+       "anker": "a4"
+      },
+      {
+       "code": "5",
+       "art": "Aufgabe",
+       "titel": "Vater ermitteln",
+       "anker": "a5"
+      },
+      {
+       "code": "6",
+       "art": "Aufgabe",
+       "titel": "Wahrscheinlichkeit",
+       "anker": "a6"
+      },
+      {
+       "code": "7",
+       "art": "Aufgabe",
+       "titel": "Rhesusunverträglichkeit",
+       "anker": "a7"
+      },
+      {
+       "code": "8",
+       "art": "Aufgabe",
+       "titel": "Elternpaare prüfen",
+       "anker": "a8"
       }
      ]
     }
