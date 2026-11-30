@@ -4784,6 +4784,76 @@
      ]
     }
    ]
+  },
+  {
+   "id": "vk-bio-5-2-naehrstoffe",
+   "fach": "Biologie",
+   "schulart": "FOS",
+   "jgst": "10",
+   "zweig": "Vorklasse",
+   "klasse": "Vorklasse (VK)",
+   "schuljahr": "2026/27",
+   "lehrplan": "LB 5 Gesunde Lebensführung",
+   "thema": "Nährstoffe",
+   "art": "Unterricht",
+   "titel": "Was steckt in unserer Nahrung? – Kohlenhydrate, Fette und Proteine",
+   "module": [
+    {
+     "nr": 1,
+     "titel": "Was steckt in unserer Nahrung? – Kohlenhydrate, Fette und Proteine",
+     "url": "vk-biologie/hilfen-naehrstoffe.html",
+     "aufgaben": [
+      {
+       "code": "2",
+       "art": "Aufgabe",
+       "titel": "Nährstoffe zuordnen",
+       "anker": "a2"
+      },
+      {
+       "code": "4",
+       "art": "Aufgabe",
+       "titel": "Nudeln und Traubenzucker",
+       "anker": "a4"
+      },
+      {
+       "code": "6",
+       "art": "Aufgabe",
+       "titel": "Fettsäuren vergleichen",
+       "anker": "a6"
+      },
+      {
+       "code": "7",
+       "art": "Aufgabe",
+       "titel": "pflanzliche und tierische Fette",
+       "anker": "a7"
+      },
+      {
+       "code": "9",
+       "art": "Aufgabe",
+       "titel": "Eiweißquellen kombinieren",
+       "anker": "a9"
+      },
+      {
+       "code": "10",
+       "art": "Aufgabe",
+       "titel": "Nährstoffe vergleichen",
+       "anker": "a10"
+      },
+      {
+       "code": "11",
+       "art": "Aufgabe",
+       "titel": "Nachweise auswerten",
+       "anker": "a11"
+      },
+      {
+       "code": "12",
+       "art": "Aufgabe",
+       "titel": "Säureprobe",
+       "anker": "a12"
+      }
+     ]
+    }
+   ]
   }
  ]
 }
