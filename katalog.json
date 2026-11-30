@@ -5046,6 +5046,82 @@
      ]
     }
    ]
+  },
+  {
+   "id": "vk-bio-5-7-risikofaktoren",
+   "fach": "Biologie",
+   "schulart": "FOS",
+   "jgst": "10",
+   "zweig": "Vorklasse",
+   "klasse": "Vorklasse (VK)",
+   "schuljahr": "2026/27",
+   "lehrplan": "LB 5 Gesunde Lebensführung",
+   "thema": "Risikofaktoren",
+   "art": "Unterricht",
+   "titel": "Was uns krank machen kann – Stress, Drogen, Medienkonsum und Umweltgifte",
+   "module": [
+    {
+     "nr": 1,
+     "titel": "Was uns krank machen kann – Stress, Drogen, Medienkonsum und Umweltgifte",
+     "url": "vk-biologie/hilfen-risikofaktoren.html",
+     "aufgaben": [
+      {
+       "code": "2",
+       "art": "Aufgabe",
+       "titel": "Stressreaktion ergänzen",
+       "anker": "a2"
+      },
+      {
+       "code": "3",
+       "art": "Aufgabe",
+       "titel": "Stress früher und heute",
+       "anker": "a3"
+      },
+      {
+       "code": "4",
+       "art": "Aufgabe",
+       "titel": "Stressabbau",
+       "anker": "a4"
+      },
+      {
+       "code": "6",
+       "art": "Aufgabe",
+       "titel": "Entstehung einer Sucht",
+       "anker": "a6"
+      },
+      {
+       "code": "7",
+       "art": "Aufgabe",
+       "titel": "E-Zigaretten",
+       "anker": "a7"
+      },
+      {
+       "code": "8",
+       "art": "Aufgabe",
+       "titel": "Folgen von Bildschirmzeit",
+       "anker": "a8"
+      },
+      {
+       "code": "9",
+       "art": "Aufgabe",
+       "titel": "Handy-Regeln",
+       "anker": "a9"
+      },
+      {
+       "code": "11",
+       "art": "Aufgabe",
+       "titel": "Thunfisch und Hering",
+       "anker": "a11"
+      },
+      {
+       "code": "12",
+       "art": "Aufgabe",
+       "titel": "Sophies Lebensweise",
+       "anker": "a12"
+      }
+     ]
+    }
+   ]
   }
  ]
 }
