@@ -3818,6 +3818,64 @@
      ]
     }
    ]
+  },
+  {
+   "id": "vk-metamorphosen",
+   "fach": "Biologie",
+   "schulart": "FOS",
+   "jgst": "10",
+   "zweig": "Vorklasse",
+   "klasse": "Vorklasse (VK)",
+   "schuljahr": "2026/27",
+   "lehrplan": "Organisationsstufen des Lebens",
+   "thema": "Grundorgane und Metamorphosen",
+   "art": "Unterricht",
+   "titel": "Die Grundorgane der Pflanze und ihre Metamorphosen",
+   "module": [
+    {
+     "nr": 1,
+     "titel": "Die Grundorgane der Pflanze und ihre Metamorphosen",
+     "url": "vk-biologie/hilfen-metamorphosen.html",
+     "aufgaben": [
+      {
+       "code": "1",
+       "art": "Aufgabe",
+       "titel": "Grundbauplan beschriften",
+       "anker": "a1"
+      },
+      {
+       "code": "2",
+       "art": "Aufgabe",
+       "titel": "Welkende Blätter",
+       "anker": "a2"
+      },
+      {
+       "code": "3",
+       "art": "Aufgabe",
+       "titel": "Was ist eine Metamorphose?",
+       "anker": "a3"
+      },
+      {
+       "code": "4",
+       "art": "Aufgabe",
+       "titel": "Metamorphosen bestimmen",
+       "anker": "a4"
+      },
+      {
+       "code": "5",
+       "art": "Aufgabe",
+       "titel": "Die Kartoffel – eine Sprossknolle",
+       "anker": "a5"
+      },
+      {
+       "code": "6",
+       "art": "Aufgabe",
+       "titel": "Metamorphosen beim Kaktus",
+       "anker": "a6"
+      }
+     ]
+    }
+   ]
   }
  ]
 }
