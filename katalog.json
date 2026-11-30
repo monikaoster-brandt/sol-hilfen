@@ -1,5 +1,5 @@
 {
- "stand": "2026-11-29",
+ "stand": "2026-11-30",
  "autorin": "M. Oster-Brandt, FOS BOS Würzburg (erstellt mit KI-Unterstützung)",
  "einheiten": [
   {
@@ -4378,6 +4378,67 @@
        "art": "★",
        "titel": "Glycerin",
        "anker": "a6"
+      }
+     ]
+    },
+    {
+     "nr": 13,
+     "titel": "Reaktionsgleichungen aufstellen",
+     "url": "molekulare-stoffe/hilfen-13.html",
+     "aufgaben": [
+      {
+       "code": "A1",
+       "art": "Pflicht",
+       "titel": "Atome zählen und ergänzen",
+       "anker": "a1"
+      },
+      {
+       "code": "A2",
+       "art": "Pflicht",
+       "titel": "Summenformelgleichung zum Hindenburg-Unglück",
+       "anker": "a2"
+      },
+      {
+       "code": "A3",
+       "art": "Pflicht",
+       "titel": "Atombilanz",
+       "anker": "a3"
+      },
+      {
+       "code": "A4",
+       "art": "Pflicht",
+       "titel": "Elektrolyse von Wasser",
+       "anker": "a4"
+      },
+      {
+       "code": "A5",
+       "art": "Pflicht",
+       "titel": "Vergleich Bildung und Elektrolyse von Wasser",
+       "anker": "a5"
+      },
+      {
+       "code": "A6",
+       "art": "★",
+       "titel": "Doppelt so viel Gas am Minuspol",
+       "anker": "a6"
+      },
+      {
+       "code": "A7",
+       "art": "Pflicht",
+       "titel": "Methanisierung",
+       "anker": "a7"
+      },
+      {
+       "code": "A8",
+       "art": "Pflicht",
+       "titel": "Verbrennung von Methan",
+       "anker": "a8"
+      },
+      {
+       "code": "A9",
+       "art": "Pflicht",
+       "titel": "Weitere Summenformelgleichungen",
+       "anker": "a9"
       }
      ]
     }
