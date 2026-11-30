@@ -4696,6 +4696,82 @@
      ]
     }
    ]
+  },
+  {
+   "id": "vk-bio-5-1-energiebedarf",
+   "fach": "Biologie",
+   "schulart": "FOS",
+   "jgst": "10",
+   "zweig": "Vorklasse",
+   "klasse": "Vorklasse (VK)",
+   "schuljahr": "2026/27",
+   "lehrplan": "LB 5 Gesunde Lebensführung",
+   "thema": "Energiebedarf",
+   "art": "Unterricht",
+   "titel": "Nahrung liefert Energie – Energiebedarf und Energiebilanz",
+   "module": [
+    {
+     "nr": 1,
+     "titel": "Nahrung liefert Energie – Energiebedarf und Energiebilanz",
+     "url": "vk-biologie/hilfen-energiebedarf.html",
+     "aufgaben": [
+      {
+       "code": "3",
+       "art": "Aufgabe",
+       "titel": "kcal in kJ",
+       "anker": "a3"
+      },
+      {
+       "code": "4",
+       "art": "Aufgabe",
+       "titel": "Energie im Schlaf",
+       "anker": "a4"
+      },
+      {
+       "code": "6",
+       "art": "Aufgabe",
+       "titel": "Grundumsatz-Tabelle",
+       "anker": "a6"
+      },
+      {
+       "code": "7",
+       "art": "Aufgabe",
+       "titel": "Männer und Frauen",
+       "anker": "a7"
+      },
+      {
+       "code": "8",
+       "art": "Aufgabe",
+       "titel": "Faktor 5,1",
+       "anker": "a8"
+      },
+      {
+       "code": "9",
+       "art": "Aufgabe",
+       "titel": "Grundumsatz berechnen",
+       "anker": "a9"
+      },
+      {
+       "code": "10",
+       "art": "Aufgabe",
+       "titel": "Gehen",
+       "anker": "a10"
+      },
+      {
+       "code": "11",
+       "art": "Aufgabe",
+       "titel": "Energiebilanz Alex und Sam",
+       "anker": "a11"
+      },
+      {
+       "code": "12",
+       "art": "Aufgabe",
+       "titel": "Tageskost",
+       "anker": "a12"
+      }
+     ]
+    }
+   ]
   }
  ]
 }
