@@ -5122,6 +5122,58 @@
      ]
     }
    ]
+  },
+  {
+   "id": "vk-bio-6-1-primaten",
+   "fach": "Biologie",
+   "schulart": "FOS",
+   "jgst": "10",
+   "zweig": "Vorklasse",
+   "klasse": "Vorklasse (VK)",
+   "schuljahr": "2026/27",
+   "lehrplan": "LB 6 Stammesgeschichtliche Entwicklung des Menschen",
+   "thema": "6.1 Der Mensch als Primat",
+   "art": "Unterricht",
+   "titel": "Der Mensch – ein Primat",
+   "module": [
+    {
+     "nr": 1,
+     "titel": "Der Mensch – ein Primat",
+     "url": "vk-biologie/hilfen-primaten.html",
+     "aufgaben": [
+      {
+       "code": "2",
+       "art": "Aufgabe",
+       "titel": "Stammbaum ergänzen",
+       "anker": "a2"
+      },
+      {
+       "code": "3",
+       "art": "Aufgabe",
+       "titel": "Stellung nehmen",
+       "anker": "a3"
+      },
+      {
+       "code": "5",
+       "art": "Aufgabe",
+       "titel": "Angepasstheiten aufrechter Gang",
+       "anker": "a5"
+      },
+      {
+       "code": "6",
+       "art": "Aufgabe",
+       "titel": "Hinterhauptsloch",
+       "anker": "a6"
+      },
+      {
+       "code": "7",
+       "art": "Aufgabe",
+       "titel": "DNA-Übereinstimmung",
+       "anker": "a7"
+      }
+     ]
+    }
+   ]
   }
  ]
 }
