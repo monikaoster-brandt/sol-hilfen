@@ -1,5 +1,5 @@
 {
- "stand": "2026-11-29",
+ "stand": "2026-11-28",
  "autorin": "M. Oster-Brandt, FOS BOS Würzburg (erstellt mit KI-Unterstützung)",
  "einheiten": [
   {
@@ -2427,572 +2427,109 @@
    ]
   },
   {
-   "id": "molekulare-stoffe-11",
-   "fach": "Chemie",
+   "id": "vk-vielzeller",
+   "fach": "Biologie",
    "schulart": "FOS",
-   "jgst": "11",
-   "zweig": "Sozialwesen / Technik",
-   "klasse": "FOS 11S / 11T",
+   "jgst": "10",
+   "zweig": "Vorklasse",
+   "klasse": "Vorklasse (VK)",
    "schuljahr": "2026/27",
-   "lehrplan": "LB 4 · Molekulare Stoffe und Elektronenpaarbindung",
-   "thema": "Molekulare Stoffe",
+   "lehrplan": "Organisationsstufen des Lebens",
+   "thema": "Vom Einzeller zum Vielzeller",
    "art": "Unterricht",
-   "titel": "Molekulare Stoffe (Arbeitsblätter)",
+   "titel": "Vom Einzeller zum Vielzeller – die Organisationsstufen",
    "module": [
     {
      "nr": 1,
-     "titel": "Moleküle und die Atombindung",
-     "url": "molekulare-stoffe/hilfen-1.html",
+     "titel": "Vom Einzeller zum Vielzeller – die Organisationsstufen",
+     "url": "vk-biologie/hilfen-vielzeller.html",
      "aufgaben": [
       {
-       "code": "A1",
-       "art": "Pflicht",
-       "titel": "Drei Arten der chemischen Bindung",
+       "code": "1",
+       "art": "Aufgabe",
+       "titel": "Chlamydomonas, Gonium, Volvox vergleichen",
        "anker": "a1"
       },
       {
-       "code": "A2",
-       "art": "Pflicht",
-       "titel": "Begriffe definieren",
+       "code": "2",
+       "art": "Aufgabe",
+       "titel": "Vor- und Nachteile der Arbeitsteilung",
        "anker": "a2"
       },
       {
-       "code": "A3",
-       "art": "Pflicht",
-       "titel": "Die neun Elementmoleküle",
+       "code": "3",
+       "art": "Aufgabe",
+       "titel": "Organisationsstufen zuordnen",
        "anker": "a3"
       },
       {
-       "code": "A4",
-       "art": "Pflicht",
-       "titel": "Wie erreichen Chlor-Atome die Edelgaskonfiguration?",
+       "code": "4",
+       "art": "Aufgabe",
+       "titel": "Die Lunge – ein Organ",
        "anker": "a4"
       },
       {
-       "code": "A5",
-       "art": "Pflicht",
-       "titel": "Summenformel und Strukturformel vergleichen",
-       "anker": "a5"
-      },
-      {
-       "code": "A6",
-       "art": "Pflicht",
-       "titel": "Elementmoleküle H₂, F₂, O₂, N₂",
-       "anker": "a6"
-      },
-      {
-       "code": "A7",
-       "art": "★",
-       "titel": "Warum ist Stickstoff so reaktionsträge?",
-       "anker": "a7"
-      },
-      {
-       "code": "A8",
-       "art": "Pflicht",
-       "titel": "Beispiel Wasser-Molekül vervollständigen",
-       "anker": "a8"
-      },
-      {
-       "code": "A9",
-       "art": "Pflicht",
-       "titel": "Strukturformeln zeichnen",
-       "anker": "a9"
-      },
-      {
-       "code": "A10",
-       "art": "Pflicht",
-       "titel": "Welche Bindung liegt vor?",
-       "anker": "a10"
-      },
-      {
-       "code": "A11",
-       "art": "Pflicht",
-       "titel": "Fehlersuche",
-       "anker": "a11"
-      }
-     ]
-    },
-    {
-     "nr": 2,
-     "titel": "Benennung anorganischer Moleküle",
-     "url": "molekulare-stoffe/hilfen-2.html",
-     "aufgaben": [
-      {
-       "code": "A1",
-       "art": "Pflicht",
-       "titel": "Gefährliches Dihydrogenmonooxid?",
-       "anker": "a1"
-      },
-      {
-       "code": "A2",
-       "art": "Pflicht",
-       "titel": "Moleküle benennen",
-       "anker": "a2"
-      },
-      {
-       "code": "A3",
-       "art": "Pflicht",
-       "titel": "Summenformeln aus Namen",
-       "anker": "a3"
-      },
-      {
-       "code": "A4",
-       "art": "Pflicht",
-       "titel": "Namen überprüfen",
-       "anker": "a4"
-      },
-      {
-       "code": "A5",
-       "art": "★",
-       "titel": "Warum Zahlwörter?",
+       "code": "5",
+       "art": "Aufgabe",
+       "titel": "Gewebe und Zellkolonie",
        "anker": "a5"
       }
      ]
-    },
+    }
+   ]
+  },
+  {
+   "id": "vk-metamorphosen",
+   "fach": "Biologie",
+   "schulart": "FOS",
+   "jgst": "10",
+   "zweig": "Vorklasse",
+   "klasse": "Vorklasse (VK)",
+   "schuljahr": "2026/27",
+   "lehrplan": "Organisationsstufen des Lebens",
+   "thema": "Grundorgane und Metamorphosen",
+   "art": "Unterricht",
+   "titel": "Die Grundorgane der Pflanze und ihre Metamorphosen",
+   "module": [
     {
-     "nr": 3,
-     "titel": "Formalladung und Molekül-Ionen",
-     "url": "molekulare-stoffe/hilfen-3.html",
+     "nr": 1,
+     "titel": "Die Grundorgane der Pflanze und ihre Metamorphosen",
+     "url": "vk-biologie/hilfen-metamorphosen.html",
      "aufgaben": [
       {
-       "code": "A1",
-       "art": "Pflicht",
-       "titel": "Formalladungen im Ammonium-Ion",
+       "code": "1",
+       "art": "Aufgabe",
+       "titel": "Grundbauplan beschriften",
        "anker": "a1"
       },
       {
-       "code": "A2",
-       "art": "Pflicht",
-       "titel": "Strukturformeln mit Formalladungen",
+       "code": "2",
+       "art": "Aufgabe",
+       "titel": "Welkende Blätter",
        "anker": "a2"
       },
       {
-       "code": "A3",
-       "art": "Pflicht",
-       "titel": "Mesomere Grenzformeln des Nitrat-Ions",
+       "code": "3",
+       "art": "Aufgabe",
+       "titel": "Was ist eine Metamorphose?",
        "anker": "a3"
       },
       {
-       "code": "A4",
-       "art": "★",
-       "titel": "Mesomerie im Schwefeltrioxid-Molekül",
-       "anker": "a4"
-      }
-     ]
-    },
-    {
-     "nr": 4,
-     "titel": "Alkane – gesättigte Kohlenwasserstoffe",
-     "url": "molekulare-stoffe/hilfen-4.html",
-     "aufgaben": [
-      {
-       "code": "A1",
-       "art": "Pflicht",
-       "titel": "Homologe Reihe der Alkane",
-       "anker": "a1"
-      },
-      {
-       "code": "A2",
-       "art": "Pflicht",
-       "titel": "Allgemeine Summenformel",
-       "anker": "a2"
-      },
-      {
-       "code": "A3",
-       "art": "Pflicht",
-       "titel": "Indizes ergänzen",
-       "anker": "a3"
-      },
-      {
-       "code": "A4",
-       "art": "Pflicht",
-       "titel": "Verbrennung von Methan",
+       "code": "4",
+       "art": "Aufgabe",
+       "titel": "Metamorphosen bestimmen",
        "anker": "a4"
       },
       {
-       "code": "A5",
-       "art": "Pflicht",
-       "titel": "Energiediagramm",
+       "code": "5",
+       "art": "Aufgabe",
+       "titel": "Die Kartoffel – eine Sprossknolle",
        "anker": "a5"
       },
       {
-       "code": "A6",
-       "art": "Pflicht",
-       "titel": "Vollständige und unvollständige Verbrennung von Butan",
-       "anker": "a6"
-      },
-      {
-       "code": "A7",
-       "art": "★",
-       "titel": "Verbrennung von Octan",
-       "anker": "a7"
-      }
-     ]
-    },
-    {
-     "nr": 5,
-     "titel": "Alkene und Alkine",
-     "url": "molekulare-stoffe/hilfen-5.html",
-     "aufgaben": [
-      {
-       "code": "A1",
-       "art": "Pflicht",
-       "titel": "Allgemeine Summenformeln",
-       "anker": "a1"
-      },
-      {
-       "code": "A2",
-       "art": "Pflicht",
-       "titel": "gesättigt – ungesättigt",
-       "anker": "a2"
-      },
-      {
-       "code": "A3",
-       "art": "Pflicht",
-       "titel": "Strukturformeln zeichnen",
-       "anker": "a3"
-      },
-      {
-       "code": "A4",
-       "art": "Pflicht",
-       "titel": "Moleküle benennen",
-       "anker": "a4"
-      },
-      {
-       "code": "A5",
-       "art": "Pflicht",
-       "titel": "Namen überprüfen",
-       "anker": "a5"
-      },
-      {
-       "code": "A6",
-       "art": "Pflicht",
-       "titel": "Verbrennung von But-2-en",
-       "anker": "a6"
-      },
-      {
-       "code": "A7",
-       "art": "★",
-       "titel": "Verbrennung von Ethin",
-       "anker": "a7"
-      }
-     ]
-    },
-    {
-     "nr": 6,
-     "titel": "Alkohole (Alkanole)",
-     "url": "molekulare-stoffe/hilfen-6.html",
-     "aufgaben": [
-      {
-       "code": "A1",
-       "art": "Pflicht",
-       "titel": "Homologe Reihe der Alkanole",
-       "anker": "a1"
-      },
-      {
-       "code": "A2",
-       "art": "Pflicht",
-       "titel": "Alkanole benennen",
-       "anker": "a2"
-      },
-      {
-       "code": "A3",
-       "art": "Pflicht",
-       "titel": "Strukturformeln zeichnen",
-       "anker": "a3"
-      },
-      {
-       "code": "A4",
-       "art": "Pflicht",
-       "titel": "Fehler finden",
-       "anker": "a4"
-      },
-      {
-       "code": "A5",
-       "art": "Pflicht",
-       "titel": "Verbrennung von Ethanol",
-       "anker": "a5"
-      },
-      {
-       "code": "A6",
-       "art": "★",
-       "titel": "Verbrennung von Methanol",
-       "anker": "a6"
-      }
-     ]
-    },
-    {
-     "nr": 7,
-     "titel": "Raumformel und EPA-Modell",
-     "url": "molekulare-stoffe/hilfen-7.html",
-     "aufgaben": [
-      {
-       "code": "A1",
-       "art": "Pflicht",
-       "titel": "Strukturformeln und Elektronenpaare",
-       "anker": "a1"
-      },
-      {
-       "code": "A4",
-       "art": "Pflicht",
-       "titel": "Raumformeln (Keilstrichformeln)",
-       "anker": "a4"
-      },
-      {
-       "code": "A5",
-       "art": "Pflicht",
-       "titel": "Molekülgestalt und Bindungswinkel",
-       "anker": "a5"
-      },
-      {
-       "code": "A6",
-       "art": "Pflicht",
-       "titel": "Warum werden die Winkel kleiner?",
-       "anker": "a6"
-      },
-      {
-       "code": "A8",
-       "art": "Pflicht",
-       "titel": "CO₂ und Methanal",
-       "anker": "a8"
-      },
-      {
-       "code": "A9",
-       "art": "Pflicht",
-       "titel": "Ionen mit Formalladungen",
-       "anker": "a9"
-      },
-      {
-       "code": "A10",
-       "art": "Pflicht",
-       "titel": "H₃O⁺ und NH₃ vergleichen",
-       "anker": "a10"
-      }
-     ]
-    },
-    {
-     "nr": 8,
-     "titel": "Elektronegativität und polare Atombindung",
-     "url": "molekulare-stoffe/hilfen-8.html",
-     "aufgaben": [
-      {
-       "code": "A1",
-       "art": "Pflicht",
-       "titel": "Knallgasreaktion",
-       "anker": "a1"
-      },
-      {
-       "code": "A2",
-       "art": "Pflicht",
-       "titel": "Verlauf der Elektronegativität im PSE",
-       "anker": "a2"
-      },
-      {
-       "code": "A3",
-       "art": "Pflicht",
-       "titel": "Edelgase",
-       "anker": "a3"
-      },
-      {
-       "code": "A4",
-       "art": "Pflicht",
-       "titel": "Chlor – Wasserstoffchlorid – Natriumchlorid",
-       "anker": "a4"
-      },
-      {
-       "code": "A5",
-       "art": "Pflicht",
-       "titel": "ΔEN und Bindungsart",
-       "anker": "a5"
-      },
-      {
-       "code": "A6",
-       "art": "Pflicht",
-       "titel": "Strukturformeln mit Partialladungen",
-       "anker": "a6"
-      },
-      {
-       "code": "A7",
-       "art": "Pflicht",
-       "titel": "Bindungen nach Polarität ordnen",
-       "anker": "a7"
-      },
-      {
-       "code": "A8",
-       "art": "Pflicht",
-       "titel": "Warum reagieren Wasserstoff und Sauerstoff?",
-       "anker": "a8"
-      },
-      {
-       "code": "A9",
-       "art": "★",
-       "titel": "Ist HF ein Salz?",
-       "anker": "a9"
-      }
-     ]
-    },
-    {
-     "nr": 9,
-     "titel": "Dipolmoleküle",
-     "url": "molekulare-stoffe/hilfen-9.html",
-     "aufgaben": [
-      {
-       "code": "A1",
-       "art": "Pflicht",
-       "titel": "Prüfschema ordnen",
-       "anker": "a1"
-      },
-      {
-       "code": "A2",
-       "art": "Pflicht",
-       "titel": "Dipol oder kein Dipol?",
-       "anker": "a2"
-      },
-      {
-       "code": "A3",
-       "art": "Pflicht",
-       "titel": "Den Versuch erklären",
-       "anker": "a3"
-      },
-      {
-       "code": "A4",
-       "art": "★",
-       "titel": "Ist CO₂ ein Dipol?",
-       "anker": "a4"
-      }
-     ]
-    },
-    {
-     "nr": 10,
-     "titel": "Zwischenmolekulare Wechselwirkungen",
-     "url": "molekulare-stoffe/hilfen-10.html",
-     "aufgaben": [
-      {
-       "code": "A1",
-       "art": "Pflicht",
-       "titel": "Wasser flüssig – CO₂ gasförmig",
-       "anker": "a1"
-      },
-      {
-       "code": "A2",
-       "art": "Pflicht",
-       "titel": "Halogene",
-       "anker": "a2"
-      },
-      {
-       "code": "A3",
-       "art": "Pflicht",
-       "titel": "HCl und F₂",
-       "anker": "a3"
-      },
-      {
-       "code": "A4",
-       "art": "Pflicht",
-       "titel": "Ammoniak und Methan",
-       "anker": "a4"
-      },
-      {
-       "code": "A5",
-       "art": "Pflicht",
-       "titel": "Siedetemperaturen der Wasserstoffverbindungen",
-       "anker": "a5"
-      },
-      {
-       "code": "A6",
-       "art": "★",
-       "titel": "Siedetemperaturen zuordnen",
-       "anker": "a6"
-      }
-     ]
-    },
-    {
-     "nr": 11,
-     "titel": "Eigenschaften der Alkane",
-     "url": "molekulare-stoffe/hilfen-11.html",
-     "aufgaben": [
-      {
-       "code": "A1",
-       "art": "Pflicht",
-       "titel": "Diagramm zeichnen",
-       "anker": "a1"
-      },
-      {
-       "code": "A2",
-       "art": "Pflicht",
-       "titel": "Aggregatzustand bei 20 °C",
-       "anker": "a2"
-      },
-      {
-       "code": "A3",
-       "art": "Pflicht",
-       "titel": "Zusammenhang beschreiben",
-       "anker": "a3"
-      },
-      {
-       "code": "A4",
-       "art": "Pflicht",
-       "titel": "Lückentext",
-       "anker": "a4"
-      },
-      {
-       "code": "A5",
-       "art": "Pflicht",
-       "titel": "Viskosität",
-       "anker": "a5"
-      },
-      {
-       "code": "A6",
-       "art": "Pflicht",
-       "titel": "Diesel bei Frost",
-       "anker": "a6"
-      },
-      {
-       "code": "A7",
-       "art": "★",
-       "titel": "Öl in Wasser und Hexan",
-       "anker": "a7"
-      }
-     ]
-    },
-    {
-     "nr": 12,
-     "titel": "Eigenschaften der Alkohole",
-     "url": "molekulare-stoffe/hilfen-12.html",
-     "aufgaben": [
-      {
-       "code": "A1",
-       "art": "Pflicht",
-       "titel": "Ethanol löst sich in Wasser und Benzin",
-       "anker": "a1"
-      },
-      {
-       "code": "A2",
-       "art": "Pflicht",
-       "titel": "Kettenlänge und Löslichkeit",
-       "anker": "a2"
-      },
-      {
-       "code": "A3",
-       "art": "Pflicht",
-       "titel": "Petrischalen",
-       "anker": "a3"
-      },
-      {
-       "code": "A4",
-       "art": "Pflicht",
-       "titel": "Siedetemperaturen im Vergleich",
-       "anker": "a4"
-      },
-      {
-       "code": "A5",
-       "art": "Pflicht",
-       "titel": "Ethan-1,2-diol",
-       "anker": "a5"
-      },
-      {
-       "code": "A6",
-       "art": "★",
-       "titel": "Glycerin",
+       "code": "6",
+       "art": "Aufgabe",
+       "titel": "Metamorphosen beim Kaktus",
        "anker": "a6"
       }
      ]
@@ -3768,109 +3305,572 @@
    ]
   },
   {
-   "id": "vk-vielzeller",
-   "fach": "Biologie",
+   "id": "molekulare-stoffe-11",
+   "fach": "Chemie",
    "schulart": "FOS",
-   "jgst": "10",
-   "zweig": "Vorklasse",
-   "klasse": "Vorklasse (VK)",
+   "jgst": "11",
+   "zweig": "Sozialwesen / Technik",
+   "klasse": "FOS 11S / 11T",
    "schuljahr": "2026/27",
-   "lehrplan": "Organisationsstufen des Lebens",
-   "thema": "Vom Einzeller zum Vielzeller",
+   "lehrplan": "LB 4 · Molekulare Stoffe und Elektronenpaarbindung",
+   "thema": "Molekulare Stoffe",
    "art": "Unterricht",
-   "titel": "Vom Einzeller zum Vielzeller – die Organisationsstufen",
+   "titel": "Molekulare Stoffe (Arbeitsblätter)",
    "module": [
     {
      "nr": 1,
-     "titel": "Vom Einzeller zum Vielzeller – die Organisationsstufen",
-     "url": "vk-biologie/hilfen-vielzeller.html",
+     "titel": "Moleküle und die Atombindung",
+     "url": "molekulare-stoffe/hilfen-1.html",
      "aufgaben": [
       {
-       "code": "1",
-       "art": "Aufgabe",
-       "titel": "Chlamydomonas, Gonium, Volvox vergleichen",
+       "code": "A1",
+       "art": "Pflicht",
+       "titel": "Drei Arten der chemischen Bindung",
        "anker": "a1"
       },
       {
-       "code": "2",
-       "art": "Aufgabe",
-       "titel": "Vor- und Nachteile der Arbeitsteilung",
+       "code": "A2",
+       "art": "Pflicht",
+       "titel": "Begriffe definieren",
        "anker": "a2"
       },
       {
-       "code": "3",
-       "art": "Aufgabe",
-       "titel": "Organisationsstufen zuordnen",
+       "code": "A3",
+       "art": "Pflicht",
+       "titel": "Die neun Elementmoleküle",
        "anker": "a3"
       },
       {
-       "code": "4",
-       "art": "Aufgabe",
-       "titel": "Die Lunge – ein Organ",
+       "code": "A4",
+       "art": "Pflicht",
+       "titel": "Wie erreichen Chlor-Atome die Edelgaskonfiguration?",
        "anker": "a4"
       },
       {
-       "code": "5",
-       "art": "Aufgabe",
-       "titel": "Gewebe und Zellkolonie",
+       "code": "A5",
+       "art": "Pflicht",
+       "titel": "Summenformel und Strukturformel vergleichen",
+       "anker": "a5"
+      },
+      {
+       "code": "A6",
+       "art": "Pflicht",
+       "titel": "Elementmoleküle H₂, F₂, O₂, N₂",
+       "anker": "a6"
+      },
+      {
+       "code": "A7",
+       "art": "★",
+       "titel": "Warum ist Stickstoff so reaktionsträge?",
+       "anker": "a7"
+      },
+      {
+       "code": "A8",
+       "art": "Pflicht",
+       "titel": "Beispiel Wasser-Molekül vervollständigen",
+       "anker": "a8"
+      },
+      {
+       "code": "A9",
+       "art": "Pflicht",
+       "titel": "Strukturformeln zeichnen",
+       "anker": "a9"
+      },
+      {
+       "code": "A10",
+       "art": "Pflicht",
+       "titel": "Welche Bindung liegt vor?",
+       "anker": "a10"
+      },
+      {
+       "code": "A11",
+       "art": "Pflicht",
+       "titel": "Fehlersuche",
+       "anker": "a11"
+      }
+     ]
+    },
+    {
+     "nr": 2,
+     "titel": "Benennung anorganischer Moleküle",
+     "url": "molekulare-stoffe/hilfen-2.html",
+     "aufgaben": [
+      {
+       "code": "A1",
+       "art": "Pflicht",
+       "titel": "Gefährliches Dihydrogenmonooxid?",
+       "anker": "a1"
+      },
+      {
+       "code": "A2",
+       "art": "Pflicht",
+       "titel": "Moleküle benennen",
+       "anker": "a2"
+      },
+      {
+       "code": "A3",
+       "art": "Pflicht",
+       "titel": "Summenformeln aus Namen",
+       "anker": "a3"
+      },
+      {
+       "code": "A4",
+       "art": "Pflicht",
+       "titel": "Namen überprüfen",
+       "anker": "a4"
+      },
+      {
+       "code": "A5",
+       "art": "★",
+       "titel": "Warum Zahlwörter?",
        "anker": "a5"
       }
      ]
-    }
-   ]
-  },
-  {
-   "id": "vk-metamorphosen",
-   "fach": "Biologie",
-   "schulart": "FOS",
-   "jgst": "10",
-   "zweig": "Vorklasse",
-   "klasse": "Vorklasse (VK)",
-   "schuljahr": "2026/27",
-   "lehrplan": "Organisationsstufen des Lebens",
-   "thema": "Grundorgane und Metamorphosen",
-   "art": "Unterricht",
-   "titel": "Die Grundorgane der Pflanze und ihre Metamorphosen",
-   "module": [
+    },
     {
-     "nr": 1,
-     "titel": "Die Grundorgane der Pflanze und ihre Metamorphosen",
-     "url": "vk-biologie/hilfen-metamorphosen.html",
+     "nr": 3,
+     "titel": "Formalladung und Molekül-Ionen",
+     "url": "molekulare-stoffe/hilfen-3.html",
      "aufgaben": [
       {
-       "code": "1",
-       "art": "Aufgabe",
-       "titel": "Grundbauplan beschriften",
+       "code": "A1",
+       "art": "Pflicht",
+       "titel": "Formalladungen im Ammonium-Ion",
        "anker": "a1"
       },
       {
-       "code": "2",
-       "art": "Aufgabe",
-       "titel": "Welkende Blätter",
+       "code": "A2",
+       "art": "Pflicht",
+       "titel": "Strukturformeln mit Formalladungen",
        "anker": "a2"
       },
       {
-       "code": "3",
-       "art": "Aufgabe",
-       "titel": "Was ist eine Metamorphose?",
+       "code": "A3",
+       "art": "Pflicht",
+       "titel": "Mesomere Grenzformeln des Nitrat-Ions",
        "anker": "a3"
       },
       {
-       "code": "4",
-       "art": "Aufgabe",
-       "titel": "Metamorphosen bestimmen",
+       "code": "A4",
+       "art": "★",
+       "titel": "Mesomerie im Schwefeltrioxid-Molekül",
+       "anker": "a4"
+      }
+     ]
+    },
+    {
+     "nr": 4,
+     "titel": "Alkane – gesättigte Kohlenwasserstoffe",
+     "url": "molekulare-stoffe/hilfen-4.html",
+     "aufgaben": [
+      {
+       "code": "A1",
+       "art": "Pflicht",
+       "titel": "Homologe Reihe der Alkane",
+       "anker": "a1"
+      },
+      {
+       "code": "A2",
+       "art": "Pflicht",
+       "titel": "Allgemeine Summenformel",
+       "anker": "a2"
+      },
+      {
+       "code": "A3",
+       "art": "Pflicht",
+       "titel": "Indizes ergänzen",
+       "anker": "a3"
+      },
+      {
+       "code": "A4",
+       "art": "Pflicht",
+       "titel": "Verbrennung von Methan",
        "anker": "a4"
       },
       {
-       "code": "5",
-       "art": "Aufgabe",
-       "titel": "Die Kartoffel – eine Sprossknolle",
+       "code": "A5",
+       "art": "Pflicht",
+       "titel": "Energiediagramm",
        "anker": "a5"
       },
       {
-       "code": "6",
-       "art": "Aufgabe",
-       "titel": "Metamorphosen beim Kaktus",
+       "code": "A6",
+       "art": "Pflicht",
+       "titel": "Vollständige und unvollständige Verbrennung von Butan",
+       "anker": "a6"
+      },
+      {
+       "code": "A7",
+       "art": "★",
+       "titel": "Verbrennung von Octan",
+       "anker": "a7"
+      }
+     ]
+    },
+    {
+     "nr": 5,
+     "titel": "Alkene und Alkine",
+     "url": "molekulare-stoffe/hilfen-5.html",
+     "aufgaben": [
+      {
+       "code": "A1",
+       "art": "Pflicht",
+       "titel": "Allgemeine Summenformeln",
+       "anker": "a1"
+      },
+      {
+       "code": "A2",
+       "art": "Pflicht",
+       "titel": "gesättigt – ungesättigt",
+       "anker": "a2"
+      },
+      {
+       "code": "A3",
+       "art": "Pflicht",
+       "titel": "Strukturformeln zeichnen",
+       "anker": "a3"
+      },
+      {
+       "code": "A4",
+       "art": "Pflicht",
+       "titel": "Moleküle benennen",
+       "anker": "a4"
+      },
+      {
+       "code": "A5",
+       "art": "Pflicht",
+       "titel": "Namen überprüfen",
+       "anker": "a5"
+      },
+      {
+       "code": "A6",
+       "art": "Pflicht",
+       "titel": "Verbrennung von But-2-en",
+       "anker": "a6"
+      },
+      {
+       "code": "A7",
+       "art": "★",
+       "titel": "Verbrennung von Ethin",
+       "anker": "a7"
+      }
+     ]
+    },
+    {
+     "nr": 6,
+     "titel": "Alkohole (Alkanole)",
+     "url": "molekulare-stoffe/hilfen-6.html",
+     "aufgaben": [
+      {
+       "code": "A1",
+       "art": "Pflicht",
+       "titel": "Homologe Reihe der Alkanole",
+       "anker": "a1"
+      },
+      {
+       "code": "A2",
+       "art": "Pflicht",
+       "titel": "Alkanole benennen",
+       "anker": "a2"
+      },
+      {
+       "code": "A3",
+       "art": "Pflicht",
+       "titel": "Strukturformeln zeichnen",
+       "anker": "a3"
+      },
+      {
+       "code": "A4",
+       "art": "Pflicht",
+       "titel": "Fehler finden",
+       "anker": "a4"
+      },
+      {
+       "code": "A5",
+       "art": "Pflicht",
+       "titel": "Verbrennung von Ethanol",
+       "anker": "a5"
+      },
+      {
+       "code": "A6",
+       "art": "★",
+       "titel": "Verbrennung von Methanol",
+       "anker": "a6"
+      }
+     ]
+    },
+    {
+     "nr": 7,
+     "titel": "Raumformel und EPA-Modell",
+     "url": "molekulare-stoffe/hilfen-7.html",
+     "aufgaben": [
+      {
+       "code": "A1",
+       "art": "Pflicht",
+       "titel": "Strukturformeln und Elektronenpaare",
+       "anker": "a1"
+      },
+      {
+       "code": "A4",
+       "art": "Pflicht",
+       "titel": "Raumformeln (Keilstrichformeln)",
+       "anker": "a4"
+      },
+      {
+       "code": "A5",
+       "art": "Pflicht",
+       "titel": "Molekülgestalt und Bindungswinkel",
+       "anker": "a5"
+      },
+      {
+       "code": "A6",
+       "art": "Pflicht",
+       "titel": "Warum werden die Winkel kleiner?",
+       "anker": "a6"
+      },
+      {
+       "code": "A8",
+       "art": "Pflicht",
+       "titel": "CO₂ und Methanal",
+       "anker": "a8"
+      },
+      {
+       "code": "A9",
+       "art": "Pflicht",
+       "titel": "Ionen mit Formalladungen",
+       "anker": "a9"
+      },
+      {
+       "code": "A10",
+       "art": "Pflicht",
+       "titel": "H₃O⁺ und NH₃ vergleichen",
+       "anker": "a10"
+      }
+     ]
+    },
+    {
+     "nr": 8,
+     "titel": "Elektronegativität und polare Atombindung",
+     "url": "molekulare-stoffe/hilfen-8.html",
+     "aufgaben": [
+      {
+       "code": "A1",
+       "art": "Pflicht",
+       "titel": "Knallgasreaktion",
+       "anker": "a1"
+      },
+      {
+       "code": "A2",
+       "art": "Pflicht",
+       "titel": "Verlauf der Elektronegativität im PSE",
+       "anker": "a2"
+      },
+      {
+       "code": "A3",
+       "art": "Pflicht",
+       "titel": "Edelgase",
+       "anker": "a3"
+      },
+      {
+       "code": "A4",
+       "art": "Pflicht",
+       "titel": "Chlor – Wasserstoffchlorid – Natriumchlorid",
+       "anker": "a4"
+      },
+      {
+       "code": "A5",
+       "art": "Pflicht",
+       "titel": "ΔEN und Bindungsart",
+       "anker": "a5"
+      },
+      {
+       "code": "A6",
+       "art": "Pflicht",
+       "titel": "Strukturformeln mit Partialladungen",
+       "anker": "a6"
+      },
+      {
+       "code": "A7",
+       "art": "Pflicht",
+       "titel": "Bindungen nach Polarität ordnen",
+       "anker": "a7"
+      },
+      {
+       "code": "A8",
+       "art": "Pflicht",
+       "titel": "Warum reagieren Wasserstoff und Sauerstoff?",
+       "anker": "a8"
+      },
+      {
+       "code": "A9",
+       "art": "★",
+       "titel": "Ist HF ein Salz?",
+       "anker": "a9"
+      }
+     ]
+    },
+    {
+     "nr": 9,
+     "titel": "Dipolmoleküle",
+     "url": "molekulare-stoffe/hilfen-9.html",
+     "aufgaben": [
+      {
+       "code": "A1",
+       "art": "Pflicht",
+       "titel": "Prüfschema ordnen",
+       "anker": "a1"
+      },
+      {
+       "code": "A2",
+       "art": "Pflicht",
+       "titel": "Dipol oder kein Dipol?",
+       "anker": "a2"
+      },
+      {
+       "code": "A3",
+       "art": "Pflicht",
+       "titel": "Den Versuch erklären",
+       "anker": "a3"
+      },
+      {
+       "code": "A4",
+       "art": "★",
+       "titel": "Ist CO₂ ein Dipol?",
+       "anker": "a4"
+      }
+     ]
+    },
+    {
+     "nr": 10,
+     "titel": "Zwischenmolekulare Wechselwirkungen",
+     "url": "molekulare-stoffe/hilfen-10.html",
+     "aufgaben": [
+      {
+       "code": "A1",
+       "art": "Pflicht",
+       "titel": "Wasser flüssig – CO₂ gasförmig",
+       "anker": "a1"
+      },
+      {
+       "code": "A2",
+       "art": "Pflicht",
+       "titel": "Halogene",
+       "anker": "a2"
+      },
+      {
+       "code": "A3",
+       "art": "Pflicht",
+       "titel": "HCl und F₂",
+       "anker": "a3"
+      },
+      {
+       "code": "A4",
+       "art": "Pflicht",
+       "titel": "Ammoniak und Methan",
+       "anker": "a4"
+      },
+      {
+       "code": "A5",
+       "art": "Pflicht",
+       "titel": "Siedetemperaturen der Wasserstoffverbindungen",
+       "anker": "a5"
+      },
+      {
+       "code": "A6",
+       "art": "★",
+       "titel": "Siedetemperaturen zuordnen",
+       "anker": "a6"
+      }
+     ]
+    },
+    {
+     "nr": 11,
+     "titel": "Eigenschaften der Alkane",
+     "url": "molekulare-stoffe/hilfen-11.html",
+     "aufgaben": [
+      {
+       "code": "A1",
+       "art": "Pflicht",
+       "titel": "Diagramm zeichnen",
+       "anker": "a1"
+      },
+      {
+       "code": "A2",
+       "art": "Pflicht",
+       "titel": "Aggregatzustand bei 20 °C",
+       "anker": "a2"
+      },
+      {
+       "code": "A3",
+       "art": "Pflicht",
+       "titel": "Zusammenhang beschreiben",
+       "anker": "a3"
+      },
+      {
+       "code": "A4",
+       "art": "Pflicht",
+       "titel": "Lückentext",
+       "anker": "a4"
+      },
+      {
+       "code": "A5",
+       "art": "Pflicht",
+       "titel": "Viskosität",
+       "anker": "a5"
+      },
+      {
+       "code": "A6",
+       "art": "Pflicht",
+       "titel": "Diesel bei Frost",
+       "anker": "a6"
+      },
+      {
+       "code": "A7",
+       "art": "★",
+       "titel": "Öl in Wasser und Hexan",
+       "anker": "a7"
+      }
+     ]
+    },
+    {
+     "nr": 12,
+     "titel": "Eigenschaften der Alkohole",
+     "url": "molekulare-stoffe/hilfen-12.html",
+     "aufgaben": [
+      {
+       "code": "A1",
+       "art": "Pflicht",
+       "titel": "Ethanol löst sich in Wasser und Benzin",
+       "anker": "a1"
+      },
+      {
+       "code": "A2",
+       "art": "Pflicht",
+       "titel": "Kettenlänge und Löslichkeit",
+       "anker": "a2"
+      },
+      {
+       "code": "A3",
+       "art": "Pflicht",
+       "titel": "Petrischalen",
+       "anker": "a3"
+      },
+      {
+       "code": "A4",
+       "art": "Pflicht",
+       "titel": "Siedetemperaturen im Vergleich",
+       "anker": "a4"
+      },
+      {
+       "code": "A5",
+       "art": "Pflicht",
+       "titel": "Ethan-1,2-diol",
+       "anker": "a5"
+      },
+      {
+       "code": "A6",
+       "art": "★",
+       "titel": "Glycerin",
        "anker": "a6"
       }
      ]
