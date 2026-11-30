@@ -5232,6 +5232,64 @@
      ]
     }
    ]
+  },
+  {
+   "id": "vk-bio-6-3-ausbreitung",
+   "fach": "Biologie",
+   "schulart": "FOS",
+   "jgst": "10",
+   "zweig": "Vorklasse",
+   "klasse": "Vorklasse (VK)",
+   "schuljahr": "2026/27",
+   "lehrplan": "LB 6 Stammesgeschichtliche Entwicklung des Menschen",
+   "thema": "6.3 Ausbreitung des modernen Menschen",
+   "art": "Unterricht",
+   "titel": "Ausbreitung des Menschen – Hautfarbe und Laktosetoleranz",
+   "module": [
+    {
+     "nr": 1,
+     "titel": "Ausbreitung des Menschen – Hautfarbe und Laktosetoleranz",
+     "url": "vk-biologie/hilfen-ausbreitung.html",
+     "aufgaben": [
+      {
+       "code": "3",
+       "art": "Aufgabe",
+       "titel": "Weg nach Amerika",
+       "anker": "a3"
+      },
+      {
+       "code": "4",
+       "art": "Aufgabe",
+       "titel": "Belege Out of Africa",
+       "anker": "a4"
+      },
+      {
+       "code": "6",
+       "art": "Aufgabe",
+       "titel": "Helle Haut",
+       "anker": "a6"
+      },
+      {
+       "code": "7",
+       "art": "Aufgabe",
+       "titel": "Hautfarbe und Verwandtschaft",
+       "anker": "a7"
+      },
+      {
+       "code": "9",
+       "art": "Aufgabe",
+       "titel": "Laktosetoleranz",
+       "anker": "a9"
+      },
+      {
+       "code": "10",
+       "art": "Aufgabe",
+       "titel": "Laktoseintoleranz",
+       "anker": "a10"
+      }
+     ]
+    }
+   ]
   }
  ]
 }
