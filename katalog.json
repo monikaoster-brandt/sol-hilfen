@@ -5174,6 +5174,64 @@
      ]
     }
    ]
+  },
+  {
+   "id": "vk-bio-6-2-vorfahren",
+   "fach": "Biologie",
+   "schulart": "FOS",
+   "jgst": "10",
+   "zweig": "Vorklasse",
+   "klasse": "Vorklasse (VK)",
+   "schuljahr": "2026/27",
+   "lehrplan": "LB 6 Stammesgeschichtliche Entwicklung des Menschen",
+   "thema": "6.2 Fossilien und Vorfahren",
+   "art": "Unterricht",
+   "titel": "Fossilien und die Vorfahren des Menschen",
+   "module": [
+    {
+     "nr": 1,
+     "titel": "Fossilien und die Vorfahren des Menschen",
+     "url": "vk-biologie/hilfen-vorfahren.html",
+     "aufgaben": [
+      {
+       "code": "2",
+       "art": "Aufgabe",
+       "titel": "Fossilien nach Alter ordnen",
+       "anker": "a2"
+      },
+      {
+       "code": "3",
+       "art": "Aufgabe",
+       "titel": "Rekonstruktion",
+       "anker": "a3"
+      },
+      {
+       "code": "4",
+       "art": "Aufgabe",
+       "titel": "Lucys Fortbewegung",
+       "anker": "a4"
+      },
+      {
+       "code": "7",
+       "art": "Aufgabe",
+       "titel": "Feuer",
+       "anker": "a7"
+      },
+      {
+       "code": "8",
+       "art": "Aufgabe",
+       "titel": "Gleichzeitig lebende Arten",
+       "anker": "a8"
+      },
+      {
+       "code": "9",
+       "art": "Aufgabe",
+       "titel": "Neandertaler",
+       "anker": "a9"
+      }
+     ]
+    }
+   ]
   }
  ]
 }
