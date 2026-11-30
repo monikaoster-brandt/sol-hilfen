@@ -4674,6 +4674,24 @@
        "art": "Aufgabe",
        "titel": "Nadelbaum-Schlüssel",
        "anker": "a5"
+      },
+      {
+       "code": "6",
+       "art": "Aufgabe",
+       "titel": "Insekten-Schlüssel",
+       "anker": "a6"
+      },
+      {
+       "code": "7",
+       "art": "Aufgabe",
+       "titel": "Insekten bestimmen",
+       "anker": "a7"
+      },
+      {
+       "code": "8",
+       "art": "Aufgabe",
+       "titel": "Schwebfliege",
+       "anker": "a8"
       }
      ]
     }
