@@ -4854,6 +4854,64 @@
      ]
     }
    ]
+  },
+  {
+   "id": "vk-bio-5-4-wirkstoffe",
+   "fach": "Biologie",
+   "schulart": "FOS",
+   "jgst": "10",
+   "zweig": "Vorklasse",
+   "klasse": "Vorklasse (VK)",
+   "schuljahr": "2026/27",
+   "lehrplan": "LB 5 Gesunde Lebensführung",
+   "thema": "Wirk- und Begleitstoffe",
+   "art": "Unterricht",
+   "titel": "Klein, aber lebenswichtig – Vitamine, Mineralstoffe, Ballaststoffe und Wasser",
+   "module": [
+    {
+     "nr": 1,
+     "titel": "Klein, aber lebenswichtig – Vitamine, Mineralstoffe, Ballaststoffe und Wasser",
+     "url": "vk-biologie/hilfen-wirkstoffe.html",
+     "aufgaben": [
+      {
+       "code": "2",
+       "art": "Aufgabe",
+       "titel": "Öl im Karottensalat",
+       "anker": "a2"
+      },
+      {
+       "code": "3",
+       "art": "Aufgabe",
+       "titel": "Skorbut",
+       "anker": "a3"
+      },
+      {
+       "code": "5",
+       "art": "Aufgabe",
+       "titel": "Kropf und Iodsalz",
+       "anker": "a5"
+      },
+      {
+       "code": "7",
+       "art": "Aufgabe",
+       "titel": "Wasserbilanz",
+       "anker": "a7"
+      },
+      {
+       "code": "8",
+       "art": "Aufgabe",
+       "titel": "Saft oder Orange",
+       "anker": "a8"
+      },
+      {
+       "code": "9",
+       "art": "Aufgabe",
+       "titel": "Fallbeispiele",
+       "anker": "a9"
+      }
+     ]
+    }
+   ]
   }
  ]
 }
