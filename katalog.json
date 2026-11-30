@@ -4976,6 +4976,76 @@
      ]
     }
    ]
+  },
+  {
+   "id": "vk-bio-5-6-biorhythmen",
+   "fach": "Biologie",
+   "schulart": "FOS",
+   "jgst": "10",
+   "zweig": "Vorklasse",
+   "klasse": "Vorklasse (VK)",
+   "schuljahr": "2026/27",
+   "lehrplan": "LB 5 Gesunde Lebensführung",
+   "thema": "Biorhythmen",
+   "art": "Unterricht",
+   "titel": "Im Takt der inneren Uhr – Biorhythmen, Schlaf und Menstruationszyklus",
+   "module": [
+    {
+     "nr": 1,
+     "titel": "Im Takt der inneren Uhr – Biorhythmen, Schlaf und Menstruationszyklus",
+     "url": "vk-biologie/hilfen-biorhythmen.html",
+     "aufgaben": [
+      {
+       "code": "2",
+       "art": "Aufgabe",
+       "titel": "Prüfungstermin",
+       "anker": "a2"
+      },
+      {
+       "code": "3",
+       "art": "Aufgabe",
+       "titel": "Handy im Bett",
+       "anker": "a3"
+      },
+      {
+       "code": "5",
+       "art": "Aufgabe",
+       "titel": "Durchlernen",
+       "anker": "a5"
+      },
+      {
+       "code": "6",
+       "art": "Aufgabe",
+       "titel": "Jetlag",
+       "anker": "a6"
+      },
+      {
+       "code": "7",
+       "art": "Aufgabe",
+       "titel": "Schichtarbeit",
+       "anker": "a7"
+      },
+      {
+       "code": "8",
+       "art": "Aufgabe",
+       "titel": "Energydrink und Bier",
+       "anker": "a8"
+      },
+      {
+       "code": "10",
+       "art": "Aufgabe",
+       "titel": "Hormonverlauf",
+       "anker": "a10"
+      },
+      {
+       "code": "11",
+       "art": "Aufgabe",
+       "titel": "Eisprung nicht immer Tag 14",
+       "anker": "a11"
+      }
+     ]
+    }
+   ]
   }
  ]
 }
