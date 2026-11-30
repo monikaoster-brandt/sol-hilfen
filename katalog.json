@@ -1,5 +1,5 @@
 {
- "stand": "2026-11-28",
+ "stand": "2026-11-29",
  "autorin": "M. Oster-Brandt, FOS BOS Würzburg (erstellt mit KI-Unterstützung)",
  "einheiten": [
   {
@@ -3762,6 +3762,58 @@
        "art": "Pflicht",
        "titel": "Fettfleck",
        "anker": "a8"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "vk-vielzeller",
+   "fach": "Biologie",
+   "schulart": "FOS",
+   "jgst": "10",
+   "zweig": "Vorklasse",
+   "klasse": "Vorklasse (VK)",
+   "schuljahr": "2026/27",
+   "lehrplan": "Organisationsstufen des Lebens",
+   "thema": "Vom Einzeller zum Vielzeller",
+   "art": "Unterricht",
+   "titel": "Vom Einzeller zum Vielzeller – die Organisationsstufen",
+   "module": [
+    {
+     "nr": 1,
+     "titel": "Vom Einzeller zum Vielzeller – die Organisationsstufen",
+     "url": "vk-biologie/hilfen-vielzeller.html",
+     "aufgaben": [
+      {
+       "code": "1",
+       "art": "Aufgabe",
+       "titel": "Chlamydomonas, Gonium, Volvox vergleichen",
+       "anker": "a1"
+      },
+      {
+       "code": "2",
+       "art": "Aufgabe",
+       "titel": "Vor- und Nachteile der Arbeitsteilung",
+       "anker": "a2"
+      },
+      {
+       "code": "3",
+       "art": "Aufgabe",
+       "titel": "Organisationsstufen zuordnen",
+       "anker": "a3"
+      },
+      {
+       "code": "4",
+       "art": "Aufgabe",
+       "titel": "Die Lunge – ein Organ",
+       "anker": "a4"
+      },
+      {
+       "code": "5",
+       "art": "Aufgabe",
+       "titel": "Gewebe und Zellkolonie",
+       "anker": "a5"
       }
      ]
     }
