@@ -5412,7 +5412,7 @@
    "lehrplan": "LB 1 · Wie Chemiker denken und arbeiten (Profil)",
    "thema": "Einführung ins Labor",
    "art": "Unterricht",
-   "titel": "Einführung ins Labor (Profil 11T)",
+   "titel": "Einführung ins Labor und Schülerversuche (Profil 11T)",
    "module": [
     {
      "nr": 1,
@@ -5448,6 +5448,49 @@
        "art": "Pflicht",
        "titel": "Warum leuchtet die Flamme?",
        "anker": "a5"
+      }
+     ]
+    },
+    {
+     "nr": 2,
+     "titel": "Elektrolyse von Wasser",
+     "url": "chemie11-einfuehrung/hilfen-elektrolyse.html",
+     "aufgaben": [
+      {
+       "code": "A1",
+       "art": "Pflicht",
+       "titel": "Vermutung",
+       "anker": "a1"
+      },
+      {
+       "code": "A2",
+       "art": "Pflicht",
+       "titel": "Beobachtungen notieren",
+       "anker": "a2"
+      },
+      {
+       "code": "A3",
+       "art": "Pflicht",
+       "titel": "Volumenverhältnis",
+       "anker": "a3"
+      },
+      {
+       "code": "A4",
+       "art": "Pflicht",
+       "titel": "Schlussfolgerung",
+       "anker": "a4"
+      },
+      {
+       "code": "A5",
+       "art": "Pflicht",
+       "titel": "Summenformelgleichung der Elektrolyse",
+       "anker": "a5"
+      },
+      {
+       "code": "A6",
+       "art": "Pflicht",
+       "titel": "Gleichung und Beobachtung verbinden",
+       "anker": "a6"
       }
      ]
     }
