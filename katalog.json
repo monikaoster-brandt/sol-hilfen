@@ -5400,6 +5400,58 @@
      ]
     }
    ]
+  },
+  {
+   "id": "einfuehrung-11t",
+   "fach": "Chemie",
+   "schulart": "FOS",
+   "jgst": "11",
+   "zweig": "Technik",
+   "klasse": "FOS 11T",
+   "schuljahr": "2026/27",
+   "lehrplan": "LB 1 · Wie Chemiker denken und arbeiten (Profil)",
+   "thema": "Einführung ins Labor",
+   "art": "Unterricht",
+   "titel": "Einführung ins Labor (Profil 11T)",
+   "module": [
+    {
+     "nr": 1,
+     "titel": "Der Bunsenbrenner",
+     "url": "chemie11-einfuehrung/hilfen-bunsenbrenner.html",
+     "aufgaben": [
+      {
+       "code": "A1",
+       "art": "Pflicht",
+       "titel": "Bauteile des Bunsenbrenners",
+       "anker": "a1"
+      },
+      {
+       "code": "A2",
+       "art": "Pflicht",
+       "titel": "Den Brenner richtig abschalten",
+       "anker": "a2"
+      },
+      {
+       "code": "A3",
+       "art": "Pflicht",
+       "titel": "Vier Flammentypen",
+       "anker": "a3"
+      },
+      {
+       "code": "A4",
+       "art": "Pflicht",
+       "titel": "Wo ist die Flamme am heißesten?",
+       "anker": "a4"
+      },
+      {
+       "code": "A5",
+       "art": "Pflicht",
+       "titel": "Warum leuchtet die Flamme?",
+       "anker": "a5"
+      }
+     ]
+    }
+   ]
   }
  ]
 }
