@@ -789,6 +789,12 @@
        "anker": "a2"
       },
       {
+       "code": "PS1",
+       "art": "Pflicht (zu zweit)",
+       "titel": "Begriffe-Tabu zur Toleranzkurve",
+       "anker": "ps1"
+      },
+      {
        "code": "A3",
        "art": "Pflicht",
        "titel": "Bachforelle und Karpfen",
@@ -929,6 +935,12 @@
        "anker": "a3"
       },
       {
+       "code": "PS2",
+       "art": "Pflicht (zu zweit)",
+       "titel": "Räuber und Beute – stimmt das?",
+       "anker": "ps2"
+      },
+      {
        "code": "S",
        "art": "Pflicht",
        "titel": "Sichern: Fachsprache und Denkfallen",
@@ -1049,6 +1061,12 @@
        "art": "Pflicht",
        "titel": "Dichteabhängig oder dichteunabhängig?",
        "anker": "a3"
+      },
+      {
+       "code": "PS3",
+       "art": "Pflicht (zu zweit)",
+       "titel": "Sortier-Gespräch: dichteabhängig oder nicht?",
+       "anker": "ps3"
       },
       {
        "code": "A4",
@@ -1201,6 +1219,12 @@
        "art": "Pflicht",
        "titel": "Eutrophierung – ein See kippt um",
        "anker": "a3"
+      },
+      {
+       "code": "PS4",
+       "art": "Pflicht (zu zweit)",
+       "titel": "Erklär-Kette: Ein See kippt um",
+       "anker": "ps4"
       },
       {
        "code": "A4",
