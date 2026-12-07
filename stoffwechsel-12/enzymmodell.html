@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Interaktives Enzymmodell – Schlüssel-Schloss-Modell und Hemmung</title>
+<style>
+  :root { --navy:#183643; --teal:#2a7f83; --orange:#c05a1a; --red:#b3232f; --bg:#f4f8f8; --enz:#f6d9b4; --enzline:#8a5a2b; }
+  * { box-sizing: border-box; }
+  body { margin:0; font-family: "Segoe UI", Calibri, Arial, sans-serif; background: var(--bg); color: var(--navy); }
+  header { background: var(--teal); color:#fff; padding: 12px 18px; }
+  header h1 { margin:0; font-size: 1.25rem; }
+  header p { margin: 4px 0 0; font-size: .9rem; opacity:.9; }
+  main { max-width: 980px; margin: 0 auto; padding: 12px; }
+  .tabs { display:flex; gap:6px; flex-wrap: wrap; margin-bottom: 8px; }
+  .tabs button { border: 2px solid var(--teal); background:#fff; color: var(--teal); border-radius: 8px; padding: 8px 12px; font-size: .95rem; cursor:pointer; font-weight:600; }
+  .tabs button.on { background: var(--teal); color:#fff; }
+  .card { background:#fff; border-radius: 10px; box-shadow: 0 1px 4px rgba(0,0,0,.12); padding: 10px; }
+  svg { width:100%; height:auto; touch-action: none; user-select:none; display:block; }
+  .stages { display:flex; gap:4px; margin: 8px 0; flex-wrap: wrap; }
+  .stage { flex:1 1 150px; text-align:center; padding:6px 4px; border-radius: 6px; background:#e8eef0; font-size:.85rem; color:#56666b; }
+  .stage.on { background: var(--orange); color:#fff; font-weight:700; }
+  .row { display:flex; gap:8px; flex-wrap: wrap; align-items:center; margin: 8px 0; }
+  .row button { background: var(--navy); color:#fff; border:none; border-radius: 8px; padding: 9px 14px; font-size: .95rem; cursor:pointer; }
+  .row button:disabled { background:#9aa7ad; cursor: default; }
+  #msg { min-height: 3.2em; padding: 8px 10px; border-left: 4px solid var(--teal); background:#e4f1f0; border-radius: 4px; font-size: .98rem; line-height:1.35; }
+  #msg.warn { border-color: var(--red); background:#fbe9ea; }
+  .tasks { margin-top: 10px; }
+  .tasks h2 { font-size: 1rem; margin: 6px 0; }
+  .tasks ol { margin: 4px 0 0 18px; padding:0; font-size:.95rem; line-height:1.4; }
+  .legend { font-size:.85rem; color:#56666b; margin-top: 6px; }
+  footer { font-size:.75rem; color:#6b7b80; text-align:center; padding: 14px; }
+  .counter { margin-left:auto; font-weight:700; }
+</style>
+</head>
+<body>
+<header>
+  <h1>Interaktives Enzymmodell</h1>
+  <p>Schlüssel-Schloss-Modell · katalytischer Zyklus · kompetitive und nicht-kompetitive (allosterische) Hemmung</p>
+</header>
+<main>
+  <div class="tabs" role="tablist">
+    <button id="t1" class="on" onclick="setMode(1)">1 Katalytischer Zyklus</button>
+    <button id="t2" onclick="setMode(2)">2 Kompetitive Hemmung</button>
+    <button id="t3" onclick="setMode(3)">3 Nicht-kompetitive (allosterische) Hemmung</button>
+  </div>
+  <div class="card">
+    <div class="stages">
+      <div class="stage" id="s1">① Enzym + Substrat</div>
+      <div class="stage" id="s2">② Enzym-Substrat-Komplex</div>
+      <div class="stage" id="s3">③ Enzym-Produkt-Komplex</div>
+      <div class="stage" id="s4">④ Enzym + Produkte</div>
+    </div>
+    <svg id="svg" viewBox="0 0 900 470" aria-label="Enzymmodell zum Ziehen">
+      <rect x="0" y="0" width="200" height="470" fill="#eef4f5"/>
+      <text x="100" y="26" text-anchor="middle" font-size="15" font-weight="700" fill="#183643">Moleküle</text>
+      <text x="100" y="44" text-anchor="middle" font-size="12" fill="#56666b">zum Enzym ziehen</text>
+      <rect x="720" y="0" width="180" height="470" fill="#f7f2ea"/>
+      <text x="810" y="26" text-anchor="middle" font-size="15" font-weight="700" fill="#183643">Produkte</text>
+      <g id="enzyme"></g>
+      <g id="labels"></g>
+      <g id="tray"></g>
+      <g id="pieces"></g>
+      <g id="prods"></g>
+    </svg>
+    <div class="row">
+      <button id="bReact" onclick="react()">Reaktion ablaufen lassen</button>
+      <button id="bRelease" onclick="release()">Produkte ablösen</button>
+      <button onclick="reset()">Neu starten</button>
+      <label style="font-size:.9rem"><input type="checkbox" id="cbLab" checked onchange="drawLabels()"> Beschriftung zeigen</label>
+      <span class="counter" id="count">umgesetzt: 0</span>
+    </div>
+    <div id="msg"></div>
+    <div class="legend">Tipp: Am Handy die Moleküle mit dem Finger ziehen. Gebundene Moleküle kann man wieder herausziehen.</div>
+  </div>
+  <div class="card tasks" id="tasks"></div>
+</main>
+<footer>Modell (eigene Darstellung) · M. Oster-Brandt, FOS BOS Würzburg (erstellt mit KI-Unterstützung) · Modelle vereinfachen: Echte Enzyme sind bewegliche Proteinmoleküle.</footer>
+<script>
+const NS = "http://www.w3.org/2000/svg";
+const svg = document.getElementById("svg");
+const E = { x: 460, y: 300 };           // Enzym-Mittelpunkt
+const SITE = { x: E.x, y: E.y - 70 };   // Spitze der Kerbe (aktives Zentrum)
+const ALLO = { x: E.x + 140, y: E.y + 10 }; // allosterisches Zentrum
+let mode = 1, bound = null, alloBound = null, stage = 1, count = 0, dragging = null;
+
+function el(tag, attrs, parent) { const e = document.createElementNS(NS, tag); for (const k in attrs) e.setAttribute(k, attrs[k]); if (parent) parent.appendChild(e); return e; }
+
+// ---------- Formen ----------
+// Substrat/Inhibitor passen mit einer V-Spitze in die Kerbe. (0,0) = Spitze unten.
+const SHAPES = {
+  substrat: { fill: "#9ccf6b", stroke: "#4d7a2a", path: "M0,0 L-45,-55 L-45,-95 L45,-95 L45,-55 Z", name: "Substrat" },
+  komp:     { fill: "#f0a35e", stroke: "#a35214", path: "M0,0 L-45,-55 L-45,-80 L-20,-80 L-20,-100 L20,-100 L20,-80 L45,-80 L45,-55 Z", name: "kompetitiver Inhibitor" },
+  fremd:    { fill: "#7fb7e0", stroke: "#2b5f86", path: "M-40,0 L40,0 L40,-80 L-40,-80 Z", name: "anderes Molekül" },
+  allo:     { fill: "#b79ad8", stroke: "#5e3d87", path: "M0,-32 A32,32 0 1,1 0,32 A32,32 0 1,1 0,-32 Z", name: "allosterischer Inhibitor" },
+  prodL:    { fill: "#7fb7e0", stroke: "#2b5f86", path: "M-3,-4 L-45,-55 L-45,-95 L-3,-95 Z", name: "Produkt" },
+  prodR:    { fill: "#7fb7e0", stroke: "#2b5f86", path: "M3,-4 L45,-55 L45,-95 L3,-95 Z", name: "Produkt" },
+};
+
+function enzymePath(deformed) {
+  // Enzymkörper mit Kerbe (aktives Zentrum) oben und halbrunder Bucht (allosterisches Zentrum) rechts
+  const x0 = E.x - 170, x1 = E.x + 170, y0 = E.y - 125, y1 = E.y + 110;
+  const kL = deformed ? -30 : -45, kR = deformed ? 60 : 45, kD = deformed ? 40 : 55;   // verformte Kerbe
+  return `M${x0 + 30},${y0} L${SITE.x + kL},${y0} L${SITE.x + (deformed ? 15 : 0)},${y0 + kD} L${SITE.x + kR},${y0} L${x1 - 30},${y0}
+          Q${x1},${y0} ${x1},${y0 + 30} L${x1},${ALLO.y - 34} A34,34 0 0,0 ${x1},${ALLO.y + 34} L${x1},${y1 - 30}
+          Q${x1},${y1} ${x1 - 30},${y1} L${x0 + 30},${y1} Q${x0},${y1} ${x0},${y1 - 30} L${x0},${y0 + 30} Q${x0},${y0} ${x0 + 30},${y0} Z`;
+}
+
+function drawEnzyme() {
+  const g = document.getElementById("enzyme"); g.innerHTML = "";
+  el("path", { d: enzymePath(!!alloBound), fill: "#f6d9b4", stroke: "#8a5a2b", "stroke-width": 3, "stroke-linejoin": "round" }, g);
+  const t = el("text", { x: E.x, y: E.y + 60, "text-anchor": "middle", "font-size": 20, "font-weight": 700, fill: "#8a5a2b" }, g); t.textContent = "Enzym";
+  drawLabels();
+}
+
+function drawLabels() {
+  const g = document.getElementById("labels"); g.innerHTML = "";
+  if (!document.getElementById("cbLab").checked) return;
+  const lab = (x, y, tx, ty, s, anchor) => {
+    el("line", { x1: x, y1: y, x2: tx, y2: ty, stroke: "#6b7b80", "stroke-width": 1.2, "stroke-dasharray": "4 3" }, g);
+    const t = el("text", { x: tx, y: ty - 4, "text-anchor": anchor || "middle", "font-size": 14, fill: "#183643", "font-weight": 600 }, g); t.textContent = s;
+  };
+  lab(SITE.x - 30, SITE.y - 25, SITE.x - 150, SITE.y - 95, "aktives Zentrum");
+  if (mode === 3) lab(ALLO.x + 10, ALLO.y, ALLO.x + 70, ALLO.y + 120, "allosterisches Zentrum", "end");
+}
+
+// ---------- Ablage ----------
+function trayItems() { return mode === 1 ? ["substrat", "fremd"] : mode === 2 ? ["substrat", "komp"] : ["substrat", "allo"]; }
+function drawTray() {
+  const g = document.getElementById("tray"); g.innerHTML = "";
+  trayItems().forEach((k, i) => {
+    const y = 175 + i * 185;
+    const p = makePiece(k, 100, y, g, true);
+    const t = el("text", { x: 100, y: y + (k === "allo" ? 55 : 25), "text-anchor": "middle", "font-size": 13, fill: "#183643" }, g); t.textContent = SHAPES[k].name;
+  });
+}
+
+function makePiece(kind, x, y, parent, isTray) {
+  const s = SHAPES[kind];
+  const g = el("g", { transform: `translate(${x},${y})`, style: "cursor:grab" }, parent);
+  el("path", { d: s.path, fill: s.fill, stroke: s.stroke, "stroke-width": 2.5, "stroke-linejoin": "round" }, g);
+  g.dataset.kind = kind; g.dataset.x = x; g.dataset.y = y; g.dataset.tray = isTray ? "1" : "";
+  g.addEventListener("pointerdown", startDrag);
+  return g;
+}
+
+// ---------- Ziehen ----------
+function svgPoint(evt) { const pt = svg.createSVGPoint(); pt.x = evt.clientX; pt.y = evt.clientY; return pt.matrixTransform(svg.getScreenCTM().inverse()); }
+function startDrag(evt) {
+  evt.preventDefault();
+  let g = evt.currentTarget;
+  if (g.dataset.tray) { // aus der Ablage: Kopie erzeugen
+    g = makePiece(g.dataset.kind, +g.dataset.x, +g.dataset.y, document.getElementById("pieces"), false);
+  } else {
+    if (g === bound?.g) { if (stage === 3) return; bound = null; setStage(1); say("Das Molekül hat sich wieder vom aktiven Zentrum gelöst."); }
+    if (g === alloBound?.g) { alloBound = null; drawEnzyme(); say("Der allosterische Inhibitor hat sich gelöst – das aktive Zentrum hat wieder seine ursprüngliche Form."); }
+  }
+  const p = svgPoint(evt);
+  dragging = { g, dx: p.x - +g.dataset.x, dy: p.y - +g.dataset.y };
+  g.style.cursor = "grabbing"; g.parentNode.appendChild(g);
+  svg.setPointerCapture(evt.pointerId);
+}
+svg.addEventListener("pointermove", (evt) => {
+  if (!dragging) return;
+  const p = svgPoint(evt), g = dragging.g;
+  g.dataset.x = p.x - dragging.dx; g.dataset.y = p.y - dragging.dy;
+  g.setAttribute("transform", `translate(${g.dataset.x},${g.dataset.y})`);
+});
+svg.addEventListener("pointerup", () => { if (!dragging) return; drop(dragging.g); dragging = null; });
+
+function moveTo(g, x, y) { g.dataset.x = x; g.dataset.y = y; g.setAttribute("transform", `translate(${x},${y})`); }
+function remove(g, msg, warn) { g.remove(); if (msg) say(msg, warn); }
+
+function drop(g) {
+  const k = g.dataset.kind, x = +g.dataset.x, y = +g.dataset.y;
+  const nearSite = Math.hypot(x - SITE.x, y - SITE.y) < 75;
+  const nearAllo = Math.hypot(x - ALLO.x, y - ALLO.y) < 70;
+  if (k === "allo") {
+    if (nearAllo && !alloBound) { moveTo(g, ALLO.x + 4, ALLO.y); alloBound = { g }; drawEnzyme();
+      if (bound) say("Der Inhibitor bindet am <b>allosterischen Zentrum</b>. Die Raumstruktur des Enzyms verändert sich – das gebundene Substrat kann nicht mehr umgesetzt werden.");
+      else say("Der Inhibitor bindet am <b>allosterischen Zentrum</b> – also <b>nicht</b> im aktiven Zentrum. Dadurch verändert sich die Raumstruktur des Enzyms und damit die Form des aktiven Zentrums. Versuchen Sie jetzt, ein Substrat zu binden!");
+      return; }
+    if (nearSite) return remove(g, "Der allosterische Inhibitor passt nicht ins aktive Zentrum. Er hat eine eigene Bindungsstelle – suchen Sie sie!", true);
+    return remove(g);
+  }
+  if (!nearSite) return remove(g);
+  if (bound) return remove(g, "Das aktive Zentrum ist schon besetzt. Ein Enzymmolekül setzt immer nur ein Substratmolekül gleichzeitig um.", true);
+  if (k === "fremd") return remove(g, "Dieses Molekül passt <b>nicht</b> in das aktive Zentrum – es wird nicht gebunden. Das Enzym ist <b>substratspezifisch</b> (Schlüssel-Schloss-Modell).", true);
+  if (alloBound) return remove(g, "Das Molekül passt nicht mehr: Durch den allosterischen Inhibitor hat das aktive Zentrum eine andere Form. Auch <b>mehr Substrat</b> hilft hier nicht – die Hemmung wird dadurch nicht aufgehoben.", true);
+  moveTo(g, SITE.x, SITE.y);
+  bound = { g, kind: k };
+  if (k === "substrat") { setStage(2); say("Das Substrat passt genau in das aktive Zentrum wie ein Schlüssel ins Schloss: Es entsteht der <b>Enzym-Substrat-Komplex</b>. Jetzt kann die Reaktion ablaufen."); }
+  else { setStage(1); say("Der <b>kompetitive Inhibitor</b> ähnelt dem Substrat und bindet ebenfalls im aktiven Zentrum. Probieren Sie, ob er umgesetzt wird – und ob jetzt noch ein Substrat binden kann."); }
+}
+
+// ---------- Reaktion ----------
+function react() {
+  if (!bound) return say("Es ist noch kein Molekül im aktiven Zentrum gebunden.", true);
+  if (bound.kind === "komp") return say("Der kompetitive Inhibitor wird <b>nicht umgesetzt</b>. Solange er gebunden ist, ist das aktive Zentrum blockiert. Ziehen Sie ihn heraus (die Bindung ist umkehrbar) – oder stellen Sie sich vor, sehr viele Substratmoleküle sind da: Dann verdrängen sie den Inhibitor immer öfter.", true);
+  if (alloBound) return say("Durch den allosterischen Inhibitor ist das Enzym verändert – die Reaktion läuft nicht ab.", true);
+  if (stage !== 2) return;
+  bound.g.remove();
+  const g = document.getElementById("pieces");
+  const pl = makePiece("prodL", SITE.x, SITE.y, g, false), pr = makePiece("prodR", SITE.x, SITE.y, g, false);
+  bound = { g: pl, g2: pr, kind: "prod" };
+  setStage(3);
+  say("Im aktiven Zentrum wurde das Substrat umgesetzt (hier: gespalten). Die Produkte sind noch gebunden: <b>Enzym-Produkt-Komplex</b>.");
+}
+function release() {
+  if (!bound || bound.kind !== "prod") return say("Es liegen keine gebundenen Produkte vor.", true);
+  const { g, g2 } = bound; bound = null; count++;
+  const ty = 60 + ((count - 1) % 4) * 105;
+  animate(g, 770, ty + 95); animate(g2, 830, ty + 95);
+  setStage(4);
+  document.getElementById("count").textContent = "umgesetzt: " + count;
+  say("Die Produkte lösen sich ab. Das Enzym liegt <b>unverändert</b> vor und kann sofort das nächste Substrat binden – der <b>katalytische Zyklus</b> beginnt von vorn.");
+  setTimeout(() => { if (stage === 4) setStage(1); }, 1800);
+}
+function animate(g, tx, ty) {
+  const sx = +g.dataset.x, sy = +g.dataset.y, t0 = performance.now();
+  g.style.pointerEvents = "none";
+  (function step(t) { const f = Math.min(1, (t - t0) / 700); moveTo(g, sx + (tx - sx) * f, sy + (ty - sy) * f); g.setAttribute("transform", `translate(${g.dataset.x},${g.dataset.y}) scale(${1 - 0.45 * f})`); if (f < 1) requestAnimationFrame(step); })(t0);
+}
+
+function setStage(n) { stage = n; for (let i = 1; i <= 4; i++) document.getElementById("s" + i).classList.toggle("on", i === n);
+  document.getElementById("bReact").disabled = !(bound && (stage === 2 || bound.kind === "komp"));
+  document.getElementById("bRelease").disabled = stage !== 3; }
+function say(html, warn) { const m = document.getElementById("msg"); m.innerHTML = html; m.classList.toggle("warn", !!warn); }
+
+const TASKS = {
+  1: ["Ziehen Sie das Substrat (grün) zum aktiven Zentrum und lassen Sie die Reaktion ablaufen. Verfolgen Sie dabei die vier Stadien in der Leiste oben!",
+      "Versuchen Sie, das blaue Molekül zu binden. Erklären Sie Ihre Beobachtung mit dem Schlüssel-Schloss-Modell!",
+      "Lassen Sie mehrere Substratmoleküle nacheinander umsetzen. Was fällt Ihnen am Enzym auf?",
+      "Skizzieren Sie die vier Stadien des katalytischen Zyklus und beschriften Sie: Enzym, Substrat, aktives Zentrum, Enzym-Substrat-Komplex, Enzym-Produkt-Komplex, Produkte!"],
+  2: ["Binden Sie den kompetitiven Inhibitor (orange) im aktiven Zentrum und lassen Sie die Reaktion ablaufen. Beschreiben Sie Ihre Beobachtung!",
+      "Versuchen Sie nun, zusätzlich ein Substrat zu binden. Erklären Sie, warum man von „kompetitiv“ (konkurrierend) spricht!",
+      "Begründen Sie, warum eine hohe Substratkonzentration die Hemmung aufheben kann!",
+      "Skizzieren Sie den Mechanismus der kompetitiven Hemmung und beschriften Sie: Enzym, aktives Zentrum, Substrat, Inhibitor!"],
+  3: ["Binden Sie den allosterischen Inhibitor (lila). Wo bindet er? Beschreiben Sie, was mit dem aktiven Zentrum passiert!",
+      "Versuchen Sie jetzt, ein Substrat zu binden. Erklären Sie Ihre Beobachtung!",
+      "Begründen Sie, warum mehr Substrat diese Hemmung nicht aufheben kann!",
+      "Skizzieren Sie den Mechanismus der nicht-kompetitiven (allosterischen) Hemmung und beschriften Sie: Enzym, aktives Zentrum, allosterisches Zentrum, Substrat, Inhibitor!"]
+};
+function setMode(m) {
+  mode = m; [1, 2, 3].forEach(i => document.getElementById("t" + i).classList.toggle("on", i === m));
+  reset();
+  const t = document.getElementById("tasks");
+  t.innerHTML = "<h2>Arbeitsaufträge</h2><ol>" + TASKS[m].map(s => "<li>" + s.replace(/^(\S+ \S+)/, "<b>$1</b>") + "</li>").join("") + "</ol>";
+}
+function reset() {
+  bound = null; alloBound = null; count = 0;
+  document.getElementById("pieces").innerHTML = ""; document.getElementById("count").textContent = "umgesetzt: 0";
+  drawEnzyme(); drawTray(); setStage(1);
+  say(mode === 1 ? "Ziehen Sie ein Molekül aus der Ablage links zum <b>aktiven Zentrum</b> des Enzyms."
+     : mode === 2 ? "Kompetitive Hemmung: Der Inhibitor (orange) ist dem Substrat ähnlich gebaut. Probieren Sie aus, was passiert."
+     : "Nicht-kompetitive (allosterische) Hemmung: Der Inhibitor (lila) hat eine eigene Bindungsstelle am Enzym.");
+}
+setMode(1);
+</script>
+</body>
+</html>

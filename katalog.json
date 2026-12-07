@@ -5565,56 +5565,62 @@
       {
        "code": "5",
        "art": "Aufgabe",
-       "titel": "Der katalytische Zyklus",
+       "titel": "Modellarbeit: Ein Enzym bei der Arbeit",
        "anker": "a5"
       },
       {
        "code": "6",
        "art": "Aufgabe",
-       "titel": "Lückentext: Wirkungsweise von Enzymen",
+       "titel": "Der katalytische Zyklus",
        "anker": "a6"
       },
       {
        "code": "7",
        "art": "Aufgabe",
-       "titel": "Erklär-Duo: Ein Enzym arbeitet",
+       "titel": "Lückentext: Wirkungsweise von Enzymen",
        "anker": "a7"
       },
       {
        "code": "8",
        "art": "Aufgabe",
-       "titel": "Modellskizze: Urease",
+       "titel": "Erklär-Duo: Ein Enzym arbeitet",
        "anker": "a8"
       },
       {
        "code": "9",
        "art": "Aufgabe",
-       "titel": "Was leistet das Bild von Schloss und Schlüssel?",
+       "titel": "Modellskizze: Urease",
        "anker": "a9"
       },
       {
        "code": "10",
        "art": "Aufgabe",
-       "titel": "Zwei Arten von Spezifität",
+       "titel": "Was leistet das Bild von Schloss und Schlüssel?",
        "anker": "a10"
       },
       {
        "code": "11",
        "art": "Aufgabe",
-       "titel": "Harnstoff und Thioharnstoff",
+       "titel": "Zwei Arten von Spezifität",
        "anker": "a11"
       },
       {
        "code": "12",
        "art": "Aufgabe",
-       "titel": "Fehlerdetektiv",
+       "titel": "Harnstoff und Thioharnstoff",
        "anker": "a12"
       },
       {
        "code": "13",
        "art": "Aufgabe",
-       "titel": "Lactose-Intoleranz",
+       "titel": "Fehlerdetektiv",
        "anker": "a13"
+      },
+      {
+       "code": "14",
+       "art": "Aufgabe",
+       "titel": "Lactose-Intoleranz",
+       "anker": "a14"
       }
      ]
     },
@@ -5668,7 +5674,7 @@
       {
        "code": "8",
        "art": "Aufgabe",
-       "titel": "Zwei Arten der Hemmung",
+       "titel": "Modellarbeit: Zwei Arten der Hemmung",
        "anker": "a8"
       },
       {
@@ -5890,6 +5896,12 @@
        "anker": "a12"
       }
      ]
+    }
+   ],
+   "interaktiv": [
+    {
+     "titel": "Interaktives Enzymmodell (Schlüssel-Schloss-Modell, Hemmung)",
+     "url": "stoffwechsel-12/enzymmodell.html"
     }
    ]
   }
