@@ -471,20 +471,14 @@
             {
               "code": "W2",
               "art": "Wahl",
-              "titel": "Mitose im Mikroskop",
+              "titel": "Fehler im Text",
               "anker": "aw2"
             },
             {
               "code": "W3",
               "art": "Wahl",
-              "titel": "Fehler im Text",
-              "anker": "aw3"
-            },
-            {
-              "code": "W4",
-              "art": "Wahl",
               "titel": "Zytostatika in der Krebstherapie",
-              "anker": "aw4"
+              "anker": "aw3"
             }
           ]
         },
@@ -532,14 +526,8 @@
             {
               "code": "W2",
               "art": "Wahl",
-              "titel": "Meiose bei polyploiden Zellen",
-              "anker": "aw2"
-            },
-            {
-              "code": "W3",
-              "art": "Wahl",
               "titel": "Von der Urspermienzelle zum Spermium: die DNA-Masse",
-              "anker": "aw3"
+              "anker": "aw2"
             }
           ]
         },
@@ -577,18 +565,6 @@
               "art": "Wahl",
               "titel": "Kombinationen und Weltbevölkerung",
               "anker": "aw1"
-            },
-            {
-              "code": "W2",
-              "art": "Wahl",
-              "titel": "Das Meiose-Spiel",
-              "anker": "aw2"
-            },
-            {
-              "code": "W3",
-              "art": "Wahl",
-              "titel": "Honigbienen: besonders ähnliche Schwestern",
-              "anker": "aw3"
             }
           ]
         },
@@ -636,44 +612,20 @@
             {
               "code": "W1",
               "art": "Wahl",
-              "titel": "Triple-X-Syndrom",
+              "titel": "Turner- und Klinefelter-Syndrom",
               "anker": "aw1"
             },
             {
               "code": "W2",
               "art": "Wahl",
-              "titel": "Turner-Syndrom",
+              "titel": "Leben mit Down-Syndrom und die Debatte um den Bluttest",
               "anker": "aw2"
             },
             {
               "code": "W3",
               "art": "Wahl",
-              "titel": "Polyploidie bei Pflanzen",
+              "titel": "Woher stammt das zusätzliche Chromosom?",
               "anker": "aw3"
-            },
-            {
-              "code": "W4",
-              "art": "Wahl",
-              "titel": "Leben mit Down-Syndrom",
-              "anker": "aw4"
-            },
-            {
-              "code": "W5",
-              "art": "Wahl",
-              "titel": "Polkörperdiagnostik",
-              "anker": "aw5"
-            },
-            {
-              "code": "W6",
-              "art": "Wahl",
-              "titel": "Down-Syndrom in mehreren Generationen",
-              "anker": "aw6"
-            },
-            {
-              "code": "W7",
-              "art": "Wahl",
-              "titel": "Woher stammt das zusätzliche Chromosom 21?",
-              "anker": "aw7"
             }
           ]
         }
