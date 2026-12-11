@@ -526,8 +526,14 @@
             {
               "code": "W2",
               "art": "Wahl",
-              "titel": "Von der Urspermienzelle zum Spermium: die DNA-Masse",
+              "titel": "Das Maultier – kräftig, aber unfruchtbar",
               "anker": "aw2"
+            },
+            {
+              "code": "W3",
+              "art": "Wahl",
+              "titel": "Fehler im Meiose-Schema",
+              "anker": "aw3"
             }
           ]
         },
