@@ -6117,6 +6117,121 @@
        "anker": "a12"
       }
      ]
+    },
+    {
+     "nr": 3,
+     "titel": "Stammesgeschichte",
+     "url": "evolution-12/hilfen-evolution-v3.html",
+     "aufgaben": [
+      {
+       "code": "1",
+       "art": "Aufgabe",
+       "titel": "Die Erdgeschichte an einem Tag",
+       "anker": "a1"
+      },
+      {
+       "code": "2",
+       "art": "Aufgabe",
+       "titel": "Das Experiment von Miller",
+       "anker": "a2"
+      },
+      {
+       "code": "3",
+       "art": "Aufgabe",
+       "titel": "Grenzen und neue Hypothesen",
+       "anker": "a3"
+      },
+      {
+       "code": "4",
+       "art": "Aufgabe",
+       "titel": "Der Sauerstoff kommt",
+       "anker": "a4"
+      },
+      {
+       "code": "5",
+       "art": "Aufgabe",
+       "titel": "Gärung, Fotosynthese, Zellatmung",
+       "anker": "a5"
+      },
+      {
+       "code": "6",
+       "art": "Aufgabe",
+       "titel": "Gefahr aus der Urzeit",
+       "anker": "a6"
+      },
+      {
+       "code": "7",
+       "art": "Aufgabe",
+       "titel": "Ablauf der Endosymbiose",
+       "anker": "a7"
+      },
+      {
+       "code": "8",
+       "art": "Aufgabe",
+       "titel": "Indizien für die Endosymbiontentheorie",
+       "anker": "a8"
+      },
+      {
+       "code": "9",
+       "art": "Aufgabe",
+       "titel": "Antibiotika und Mitochondrien",
+       "anker": "a9"
+      },
+      {
+       "code": "10",
+       "art": "Aufgabe",
+       "titel": "Vier Membranen",
+       "anker": "a10"
+      },
+      {
+       "code": "11",
+       "art": "Aufgabe",
+       "titel": "Zurück zum Einstieg",
+       "anker": "a11"
+      },
+      {
+       "code": "12",
+       "art": "Aufgabe",
+       "titel": "Kolonie oder Vielzeller?",
+       "anker": "a12"
+      },
+      {
+       "code": "13",
+       "art": "Aufgabe",
+       "titel": "Die Kambrische Explosion",
+       "anker": "a13"
+      },
+      {
+       "code": "14",
+       "art": "Aufgabe",
+       "titel": "Probleme an Land",
+       "anker": "a14"
+      },
+      {
+       "code": "15",
+       "art": "Aufgabe",
+       "titel": "Tiktaalik – ein Fisch mit Ellenbogen",
+       "anker": "a15"
+      },
+      {
+       "code": "16",
+       "art": "Aufgabe",
+       "titel": "Die großen Fünf",
+       "anker": "a16"
+      },
+      {
+       "code": "17",
+       "art": "Aufgabe",
+       "titel": "Neue Chancen",
+       "anker": "a17"
+      },
+      {
+       "code": "18",
+       "art": "Aufgabe",
+       "titel": "Das sechste Massenaussterben?",
+       "anker": "a18"
+      }
+     ]
     }
    ]
   },
