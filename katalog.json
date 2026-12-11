@@ -6230,6 +6230,36 @@
        "art": "Aufgabe",
        "titel": "Das sechste Massenaussterben?",
        "anker": "a18"
+      },
+      {
+       "code": "19",
+       "art": "Aufgabe",
+       "titel": "Gefährliche Viren",
+       "anker": "a19"
+      },
+      {
+       "code": "20",
+       "art": "Aufgabe",
+       "titel": "Guppys und ihre Räuber",
+       "anker": "a20"
+      },
+      {
+       "code": "21",
+       "art": "Aufgabe",
+       "titel": "Drei Maulwürfe, die keine Verwandten sind",
+       "anker": "a21"
+      },
+      {
+       "code": "22",
+       "art": "Aufgabe",
+       "titel": "Der Drill im Tierpark Hellabrunn",
+       "anker": "a22"
+      },
+      {
+       "code": "23",
+       "art": "Aufgabe",
+       "titel": "Delfine im Amazonas",
+       "anker": "a23"
       }
      ]
     }
