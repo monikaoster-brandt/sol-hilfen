@@ -6119,6 +6119,284 @@
      ]
     }
    ]
+  },
+  {
+   "id": "atombau-pse-11",
+   "fach": "Chemie",
+   "schulart": "FOS",
+   "jgst": "11",
+   "zweig": "Sozialwesen, Gesundheit, Technik",
+   "klasse": "FOS 11S / 11U / 11T",
+   "schuljahr": "2026/27",
+   "lehrplan": "LB 2 · Aufbau des Periodensystems",
+   "thema": "Atombau und Periodensystem",
+   "art": "Arbeitsblätter",
+   "titel": "Atombau und Periodensystem (Arbeitsblätter)",
+   "module": [
+    {
+     "nr": 1,
+     "titel": "Atomkern, Elementarteilchen und Isotope",
+     "url": "atombau/hilfen-1.html",
+     "aufgaben": [
+      {
+       "code": "A1",
+       "art": "Aufgabe",
+       "titel": "Stoff oder Teilchen?",
+       "anker": "a1"
+      },
+      {
+       "code": "A2",
+       "art": "Aufgabe",
+       "titel": "Die Elementarteilchen",
+       "anker": "a2"
+      },
+      {
+       "code": "A3",
+       "art": "Aufgabe",
+       "titel": "Warum ist ein Atom neutral?",
+       "anker": "a3"
+      },
+      {
+       "code": "A4",
+       "art": "Aufgabe",
+       "titel": "Masse im Atomkern",
+       "anker": "a4"
+      },
+      {
+       "code": "A5",
+       "art": "Aufgabe",
+       "titel": "Teilchenzahlen bestimmen",
+       "anker": "a5"
+      },
+      {
+       "code": "A6",
+       "art": "Aufgabe",
+       "titel": "¹²C und ¹⁴C vergleichen",
+       "anker": "a6"
+      },
+      {
+       "code": "A7",
+       "art": "Aufgabe",
+       "titel": "Mittlere Atommasse von Chlor",
+       "anker": "a7"
+      },
+      {
+       "code": "A8",
+       "art": "Aufgabe",
+       "titel": "Radiocarbonmethode ★★★",
+       "anker": "a8"
+      },
+      {
+       "code": "A9",
+       "art": "Aufgabe",
+       "titel": "Wie alt ist Ötzi? ★★★",
+       "anker": "a9"
+      }
+     ]
+    },
+    {
+     "nr": 2,
+     "titel": "Das Energiestufenmodell",
+     "url": "atombau/hilfen-2.html",
+     "aufgaben": [
+      {
+       "code": "A1",
+       "art": "Aufgabe",
+       "titel": "Verlauf beschreiben",
+       "anker": "a1"
+      },
+      {
+       "code": "A2",
+       "art": "Aufgabe",
+       "titel": "Warum steigt die Energie?",
+       "anker": "a2"
+      },
+      {
+       "code": "A3",
+       "art": "Aufgabe",
+       "titel": "Die Sprünge deuten ★★",
+       "anker": "a3"
+      },
+      {
+       "code": "A4",
+       "art": "Aufgabe",
+       "titel": "Energiestufenmodelle zeichnen",
+       "anker": "a4"
+      },
+      {
+       "code": "A5",
+       "art": "Aufgabe",
+       "titel": "Phosphor und Calcium",
+       "anker": "a5"
+      },
+      {
+       "code": "A6",
+       "art": "Aufgabe",
+       "titel": "Unbekanntes Atom ★★",
+       "anker": "a6"
+      },
+      {
+       "code": "A7",
+       "art": "Aufgabe",
+       "titel": "Erste Ionisierungsenergie ★★★",
+       "anker": "a7"
+      }
+     ]
+    },
+    {
+     "nr": 3,
+     "titel": "Edelgaskonfiguration und Atom-Ionen",
+     "url": "atombau/hilfen-3.html",
+     "aufgaben": [
+      {
+       "code": "A1",
+       "art": "Aufgabe",
+       "titel": "Edelgas-Atome vergleichen",
+       "anker": "a1"
+      },
+      {
+       "code": "A2",
+       "art": "Aufgabe",
+       "titel": "Bildung des Na⁺-Ions",
+       "anker": "a2"
+      },
+      {
+       "code": "A3",
+       "art": "Aufgabe",
+       "titel": "Ladung des Chlorid-Ions",
+       "anker": "a3"
+      },
+      {
+       "code": "A4",
+       "art": "Aufgabe",
+       "titel": "Ionenbildung in der Tabelle",
+       "anker": "a4"
+      },
+      {
+       "code": "A5",
+       "art": "Aufgabe",
+       "titel": "Mg²⁺ und O²⁻ zeichnen",
+       "anker": "a5"
+      },
+      {
+       "code": "A6",
+       "art": "Aufgabe",
+       "titel": "Atome und Ionen ★★",
+       "anker": "a6"
+      },
+      {
+       "code": "A7",
+       "art": "Aufgabe",
+       "titel": "Teilchen A, B und C ★★",
+       "anker": "a7"
+      },
+      {
+       "code": "A8",
+       "art": "Aufgabe",
+       "titel": "Warum kein Na²⁺? ★★★",
+       "anker": "a8"
+      }
+     ]
+    },
+    {
+     "nr": 4,
+     "titel": "Das Orbitalmodell",
+     "url": "atombau/hilfen-4.html",
+     "aufgaben": [
+      {
+       "code": "A1",
+       "art": "Aufgabe",
+       "titel": "Orbitale und Elektronenzahl",
+       "anker": "a1"
+      },
+      {
+       "code": "A2",
+       "art": "Aufgabe",
+       "titel": "Regeln am C-Atom",
+       "anker": "a2"
+      },
+      {
+       "code": "A3",
+       "art": "Aufgabe",
+       "titel": "Kästchenschemata zeichnen",
+       "anker": "a3"
+      },
+      {
+       "code": "A4",
+       "art": "Aufgabe",
+       "titel": "Fehler finden ★★",
+       "anker": "a4"
+      },
+      {
+       "code": "A5",
+       "art": "Aufgabe",
+       "titel": "Das Kalium-Rätsel ★★",
+       "anker": "a5"
+      },
+      {
+       "code": "A6",
+       "art": "Aufgabe",
+       "titel": "Na⁺, F⁻ und Ne ★★",
+       "anker": "a6"
+      },
+      {
+       "code": "A7",
+       "art": "Aufgabe",
+       "titel": "Brom ★★★",
+       "anker": "a7"
+      }
+     ]
+    },
+    {
+     "nr": 5,
+     "titel": "Übung Atombau und Periodensystem",
+     "url": "atombau/hilfen-5.html",
+     "aufgaben": [
+      {
+       "code": "A1",
+       "art": "Aufgabe",
+       "titel": "Aussagen beurteilen",
+       "anker": "a1"
+      },
+      {
+       "code": "A2",
+       "art": "Aufgabe",
+       "titel": "Energiestufenmodelle",
+       "anker": "a2"
+      },
+      {
+       "code": "A3",
+       "art": "Aufgabe",
+       "titel": "Unbekanntes Atom",
+       "anker": "a3"
+      },
+      {
+       "code": "A4",
+       "art": "Aufgabe",
+       "titel": "Chlor und Calcium",
+       "anker": "a4"
+      },
+      {
+       "code": "A5",
+       "art": "Aufgabe",
+       "titel": "Mittlere Atommasse Lithium ★★",
+       "anker": "a5"
+      },
+      {
+       "code": "A6",
+       "art": "Aufgabe",
+       "titel": "Atom X ★★★",
+       "anker": "a6"
+      }
+     ]
+    },
+    {
+     "nr": 6,
+     "titel": "Interaktive Übungen (Atom-Baukasten, Energiestufen, Ionen, Ionisierungsenergie-Detektiv, Kästchenschema-Trainer)",
+     "url": "atombau/atom-baukasten.html",
+     "aufgaben": []
+    }
+   ]
   }
  ]
 }

@@ -1,0 +1,40 @@
+<!DOCTYPE html><html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex"><title>Kästchenschema-Trainer</title>
+<style>:root{--purp:#3b2f7a;--purp-l:#eeebf8;--teal:#1f6f8b;--teal-l:#e6f2f6;--p:#d1495b;--n:#9aa5b1;--e:#2e75b6;--new:#e07a1f;--ok:#1f7a4a;--bad:#c00000}
+*{box-sizing:border-box}body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:#f7f7fb;color:#222;line-height:1.45}
+header{background:var(--purp);color:#fff;padding:12px 16px}header h1{margin:0;font-size:1.15rem}header p{margin:2px 0 0;font-size:.82rem;opacity:.9}
+main{max-width:900px;margin:0 auto;padding:14px}.card{background:#fff;border-radius:12px;box-shadow:0 1px 4px rgba(0,0,0,.08);padding:14px;margin-bottom:14px}
+.card h2{font-size:1.02rem;margin:0 0 8px;color:var(--purp)}button{font:inherit;border:0;border-radius:10px;padding:10px 14px;min-height:44px;cursor:pointer;background:var(--teal-l);color:var(--teal);font-weight:700}
+button.main{background:var(--purp);color:#fff}button:disabled{opacity:.4}.row{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.fb{border-radius:10px;padding:10px 12px;margin-top:10px;font-size:.95rem}.fb.ok{background:#e8f4ec;border-left:5px solid var(--ok)}.fb.bad{background:#fdecea;border-left:5px solid var(--bad)}.fb.hint{background:#fdf1e3;border-left:5px solid var(--new)}
+.task{background:var(--purp-l);border-radius:10px;padding:10px 12px;font-weight:600}nav.mods{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:12px}nav.mods a{padding:6px 11px;border-radius:16px;background:var(--purp-l);color:var(--purp);text-decoration:none;font-weight:600;font-size:.88rem}nav.mods a.on{background:var(--purp);color:#fff}
+.small{font-size:.85rem;color:#555}svg{max-width:100%;height:auto;display:block;margin:0 auto}footer{font-size:.75rem;color:#666;text-align:center;padding:16px}.score{font-weight:700;color:var(--purp)}
+</style></head><body><header><h1>Kästchenschema-Trainer</h1><p>Chemie 11S / 11T · Atombau und Periodensystem · Interaktive Übung</p></header><main>
+<nav class="mods"><a href="atom-baukasten.html" class="">Atom-Baukasten</a><a href="energiestufen.html" class="">Energiestufen &amp; Ionen</a><a href="ie-detektiv.html" class="">Ionisierungsenergie-Detektiv</a><a href="kaestchen.html" class="on">Kästchenschema-Trainer</a><a href="hilfen-1.html">Gestufte Hilfen</a></nav><div class="card"><div class="task" id="task"></div><p class="small">Tippen Sie auf ein Kästchen, um nacheinander ↑, ↑↓, ↓ … einzutragen (mehrmals tippen). Wählen Sie die Elektronen so, dass Energieprinzip, Pauli-Prinzip und Hund’sche Regel erfüllt sind.</p>
+<svg id="ks" viewBox="0 0 440 400" width="440"></svg><div class="row" style="justify-content:center"><button id="reset">Leeren</button><button id="pruef" class="main">Prüfen</button><button id="neu">Neues Element</button></div><div id="fb"></div></div></main><footer>M. Oster-Brandt, FOS BOS Würzburg · erstellt mit KI-Unterstützung · alle Abbildungen: eigene Darstellung</footer><script>const EL=[null,["H","Wasserstoff",1],["He","Helium",4],["Li","Lithium",7],["Be","Beryllium",9],["B","Bor",11],["C","Kohlenstoff",12],["N","Stickstoff",14],["O","Sauerstoff",16],["F","Fluor",19],["Ne","Neon",20],["Na","Natrium",23],["Mg","Magnesium",24],["Al","Aluminium",27],["Si","Silicium",28],["P","Phosphor",31],["S","Schwefel",32],["Cl","Chlor",35],["Ar","Argon",40],["K","Kalium",39],["Ca","Calcium",40]];
+const HG=[0,1,8,1,2,3,4,5,6,7,8,1,2,3,4,5,6,7,8,1,2];
+const SUP={"0":"⁰","1":"¹","2":"²","3":"³","4":"⁴","5":"⁵","6":"⁶","7":"⁷","8":"⁸","9":"⁹","+":"⁺","-":"⁻"};const SUB={"0":"₀","1":"₁","2":"₂","3":"₃","4":"₄","5":"₅","6":"₆","7":"₇","8":"₈","9":"₉"};
+const sup=s=>String(s).split("").map(c=>SUP[c]||c).join(""),sub=s=>String(s).split("").map(c=>SUB[c]||c).join("");
+const chargeStr=q=>q===0?"":(Math.abs(q)===1?"":Math.abs(q))+(q>0?"+":"-");
+function conf(z){const c=[];let r=z;for(const cap of [2,8,8,2]){const x=Math.min(cap,r);c.push(x);r-=x;if(r<=0)break}return c}
+const ION_NAME={1:"Hydrid",7:"Nitrid",8:"Oxid",9:"Fluorid",15:"Phosphid",16:"Sulfid",17:"Chlorid"};
+const rnd=a=>a[Math.floor(Math.random()*a.length)];
+function eCircle(x,y,r,col){return `<circle cx="${x}" cy="${y}" r="${r}" fill="${col}" stroke="#123" stroke-width=".7"/><line x1="${x-r*.5}" y1="${y}" x2="${x+r*.5}" y2="${y}" stroke="#fff" stroke-width="${r*.28}"/>`}
+const ORB=[["1s",1,350,70],["2s",1,270,70],["2p",3,245,135],["3s",1,180,70],["3p",3,158,135],["4s",1,112,70],["3d",5,98,250]];
+const ST=["","↑","↑↓","↓","↑↑","↓↓"];let Z=6,B={},right=0,total=0;
+function reset(){B={};ORB.forEach(([o,k])=>B[o]=Array(k).fill(0))}
+function cnt(s){return [0,1,2,1,2,2][s]}
+function draw(){let s=`<defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10" fill="none" stroke="#222" stroke-width="1.6"/></marker></defs><line x1="34" y1="390" x2="34" y2="70" stroke="#222" stroke-width="1.6" marker-end="url(#ah)"/><text x="22" y="230" font-size="15" text-anchor="middle" transform="rotate(-90 22 230)">Energie</text>`;
+ ORB.forEach(([o,k,y,x])=>{for(let i=0;i<k;i++){const st=B[o][i];s+=`<g data-o="${o}" data-i="${i}" style="cursor:pointer"><rect x="${x+i*34}" y="${y}" width="34" height="34" fill="#fff" stroke="#222" stroke-width="1.6"/><text x="${x+i*34+17}" y="${y+26}" font-size="22" text-anchor="middle" fill="var(--e)" font-weight="700">${ST[st]}</text></g>`}s+=`<text x="${x+k*34+6}" y="${y+23}" font-size="15">${o}</text>`});
+ const svg=document.getElementById("ks");svg.innerHTML=s;svg.querySelectorAll("g[data-o]").forEach(g=>g.onclick=()=>{const o=g.dataset.o,i=+g.dataset.i;B[o][i]=(B[o][i]+1)%6;draw()})}
+function neu(){Z=rnd([3,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20]);reset();document.getElementById("task").innerHTML=`Zeichnen Sie das Kästchenschema eines <b>${EL[Z][1]}-Atoms</b> (${Z} Elektronen)!`;document.getElementById("fb").innerHTML="";draw()}
+function confStr(){return ORB.map(([o])=>{const e=B[o].reduce((a,s)=>a+cnt(s),0);return e?o+sup(e):""}).filter(Boolean).join(" ")}
+document.getElementById("pruef").onclick=()=>{let m=[];total++;const tot=ORB.reduce((a,[o])=>a+B[o].reduce((b,s)=>b+cnt(s),0),0);
+ ORB.forEach(([o])=>B[o].forEach(s=>{if(s>=4)m.push(`<b>Pauli-Prinzip</b> verletzt (${o}): Zwei Elektronen in einem Kästchen müssen entgegengesetzten Spin haben (↑↓).`)}));
+ for(let a=0;a<ORB.length;a++){const [o,k]=ORB[a],full=B[o].reduce((x,s)=>x+cnt(s),0)==2*k;if(!full&&ORB.slice(a+1).some(([p])=>B[p].some(s=>s>0))){m.push(`<b>Energieprinzip</b> verletzt: Das ${o}-Orbital ist noch nicht voll, aber ein energiereicheres Orbital ist schon besetzt.`);break}}
+ ORB.forEach(([o,k])=>{if(k>1){const e=B[o].map(cnt),hasPair=e.some(x=>x==2),hasEmpty=e.some(x=>x==0),singles=B[o].filter(s=>s==1||s==3);
+  if(hasPair&&hasEmpty)m.push(`<b>Hund’sche Regel</b> verletzt (${o}): Erst jedes ${o}-Kästchen einzeln besetzen, dann auffüllen.`);
+  else if(singles.length>1&&new Set(singles).size>1)m.push(`<b>Hund’sche Regel</b> (${o}): Einzelne Elektronen in energiegleichen Orbitalen haben den <b>gleichen Spin</b>.`)}});
+ if(tot!=Z)m.push(`Anzahl prüfen: Das ${EL[Z][1]}-Atom hat <b>${Z} Elektronen</b>, Sie haben ${tot} eingetragen.`);
+ m=[...new Set(m)];const fb=document.getElementById("fb");
+ if(!m.length){right++;fb.innerHTML=`<div class="fb ok">✓ Richtig! Elektronenkonfiguration: <b>${confStr()}</b> <span class="score">${right} von ${total}</span></div>`}else fb.innerHTML=`<div class="fb bad">✗ ${m.join("<br>")}</div>`};
+document.getElementById("reset").onclick=()=>{reset();draw();document.getElementById("fb").innerHTML=""};document.getElementById("neu").onclick=neu;neu();</script></body></html>

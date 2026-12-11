@@ -1,0 +1,60 @@
+<!DOCTYPE html><html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex"><title>Energiestufen besetzen und Ionen bilden</title>
+<style>:root{--purp:#3b2f7a;--purp-l:#eeebf8;--teal:#1f6f8b;--teal-l:#e6f2f6;--p:#d1495b;--n:#9aa5b1;--e:#2e75b6;--new:#e07a1f;--ok:#1f7a4a;--bad:#c00000}
+*{box-sizing:border-box}body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:#f7f7fb;color:#222;line-height:1.45}
+header{background:var(--purp);color:#fff;padding:12px 16px}header h1{margin:0;font-size:1.15rem}header p{margin:2px 0 0;font-size:.82rem;opacity:.9}
+main{max-width:900px;margin:0 auto;padding:14px}.card{background:#fff;border-radius:12px;box-shadow:0 1px 4px rgba(0,0,0,.08);padding:14px;margin-bottom:14px}
+.card h2{font-size:1.02rem;margin:0 0 8px;color:var(--purp)}button{font:inherit;border:0;border-radius:10px;padding:10px 14px;min-height:44px;cursor:pointer;background:var(--teal-l);color:var(--teal);font-weight:700}
+button.main{background:var(--purp);color:#fff}button:disabled{opacity:.4}.row{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.fb{border-radius:10px;padding:10px 12px;margin-top:10px;font-size:.95rem}.fb.ok{background:#e8f4ec;border-left:5px solid var(--ok)}.fb.bad{background:#fdecea;border-left:5px solid var(--bad)}.fb.hint{background:#fdf1e3;border-left:5px solid var(--new)}
+.task{background:var(--purp-l);border-radius:10px;padding:10px 12px;font-weight:600}nav.mods{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:12px}nav.mods a{padding:6px 11px;border-radius:16px;background:var(--purp-l);color:var(--purp);text-decoration:none;font-weight:600;font-size:.88rem}nav.mods a.on{background:var(--purp);color:#fff}
+.small{font-size:.85rem;color:#555}svg{max-width:100%;height:auto;display:block;margin:0 auto}footer{font-size:.75rem;color:#666;text-align:center;padding:16px}.score{font-weight:700;color:var(--purp)}
+</style></head><body><header><h1>Energiestufen besetzen und Ionen bilden</h1><p>Chemie 11S / 11T · Atombau und Periodensystem · Interaktive Übung</p></header><main>
+<nav class="mods"><a href="atom-baukasten.html" class="">Atom-Baukasten</a><a href="energiestufen.html" class="on">Energiestufen &amp; Ionen</a><a href="ie-detektiv.html" class="">Ionisierungsenergie-Detektiv</a><a href="kaestchen.html" class="">Kästchenschema-Trainer</a><a href="hilfen-1.html">Gestufte Hilfen</a></nav><div class="card"><div class="row"><button id="matom" class="main">Atome: Elektronen verteilen</button><button id="mion">Ionen bilden</button></div>
+<div id="task" class="task" style="margin-top:10px"></div><p class="small" id="hilfe"></p></div>
+<div class="card"><svg id="esm" viewBox="0 0 420 380" width="420"></svg><div class="row" id="ionbtn" style="display:none;justify-content:center"><button id="ab">Elektron abgeben</button><button id="auf">Elektron aufnehmen</button></div>
+<div class="row" style="justify-content:center;margin-top:8px"><button id="reset">Zurücksetzen</button><button id="pruef" class="main">Prüfen</button><button id="neu">Neues Element</button></div><div id="fb"></div></div></main><footer>M. Oster-Brandt, FOS BOS Würzburg · erstellt mit KI-Unterstützung · alle Abbildungen: eigene Darstellung</footer><script>const EL=[null,["H","Wasserstoff",1],["He","Helium",4],["Li","Lithium",7],["Be","Beryllium",9],["B","Bor",11],["C","Kohlenstoff",12],["N","Stickstoff",14],["O","Sauerstoff",16],["F","Fluor",19],["Ne","Neon",20],["Na","Natrium",23],["Mg","Magnesium",24],["Al","Aluminium",27],["Si","Silicium",28],["P","Phosphor",31],["S","Schwefel",32],["Cl","Chlor",35],["Ar","Argon",40],["K","Kalium",39],["Ca","Calcium",40]];
+const HG=[0,1,8,1,2,3,4,5,6,7,8,1,2,3,4,5,6,7,8,1,2];
+const SUP={"0":"⁰","1":"¹","2":"²","3":"³","4":"⁴","5":"⁵","6":"⁶","7":"⁷","8":"⁸","9":"⁹","+":"⁺","-":"⁻"};const SUB={"0":"₀","1":"₁","2":"₂","3":"₃","4":"₄","5":"₅","6":"₆","7":"₇","8":"₈","9":"₉"};
+const sup=s=>String(s).split("").map(c=>SUP[c]||c).join(""),sub=s=>String(s).split("").map(c=>SUB[c]||c).join("");
+const chargeStr=q=>q===0?"":(Math.abs(q)===1?"":Math.abs(q))+(q>0?"+":"-");
+function conf(z){const c=[];let r=z;for(const cap of [2,8,8,2]){const x=Math.min(cap,r);c.push(x);r-=x;if(r<=0)break}return c}
+const ION_NAME={1:"Hydrid",7:"Nitrid",8:"Oxid",9:"Fluorid",15:"Phosphid",16:"Sulfid",17:"Chlorid"};
+const rnd=a=>a[Math.floor(Math.random()*a.length)];
+function eCircle(x,y,r,col){return `<circle cx="${x}" cy="${y}" r="${r}" fill="${col}" stroke="#123" stroke-width=".7"/><line x1="${x-r*.5}" y1="${y}" x2="${x+r*.5}" y2="${y}" stroke="#fff" stroke-width="${r*.28}"/>`}
+let mode=location.hash=="#ionen"?"ion":"atom",Z=8,occ=[0,0,0,0],sel=null,right=0,total=0;
+const YS=[300,222,170,132],CAP=[2,8,8,2];
+function neu(){const pool=mode=="atom"?[3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20]:[3,4,7,8,9,11,12,13,15,16,17,19,20];Z=rnd(pool);
+ occ=mode=="atom"?[0,0,0,0]:conf(Z).concat([0,0,0,0]).slice(0,4);document.getElementById("fb").innerHTML="";
+ document.getElementById("task").innerHTML=mode=="atom"?`Verteilen Sie die Elektronen eines <b>${EL[Z][1]}-Atoms</b> (${EL[Z][0]}) auf die Energiestufen!`:`Lassen Sie das <b>${EL[Z][1]}-Atom</b> Elektronen abgeben oder aufnehmen, bis ein Ion mit <b>Edelgaskonfiguration</b> entsteht!`;
+ document.getElementById("hilfe").innerHTML=mode=="atom"?"Tippen Sie auf eine Energiestufe, um dort ein Elektron hinzuzufügen. Tippen Sie auf ein Elektron, um es wieder zu entfernen. Wie viele Elektronen hat das Atom? (PSE: Ordnungszahl)":"Metall-Atome geben Elektronen ab, Nichtmetall-Atome nehmen Elektronen auf. Neue Elektronen erscheinen orange.";draw()}
+let added=0;
+function draw(){const nl=Math.max(conf(Z).length,occ.findLastIndex(x=>x>0)+1,mode=="atom"?4:1);let s=`<defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10" fill="none" stroke="#222" stroke-width="1.6"/></marker></defs>`;
+ s+=`<line x1="34" y1="350" x2="34" y2="40" stroke="#222" stroke-width="1.6" marker-end="url(#ah)"/><text x="22" y="200" font-size="15" text-anchor="middle" transform="rotate(-90 22 200)">Energie</text>`;
+ s+=`<circle cx="190" cy="345" r="24" fill="rgba(209,73,91,.18)" stroke="var(--p)" stroke-width="1.5"/><text x="190" y="350" font-size="14" text-anchor="middle" font-weight="700" fill="#8a1c2b">${Z} p⁺</text>`;
+ for(let i=0;i<nl;i++){const y=YS[i];s+=`<rect x="60" y="${y-24}" width="300" height="30" fill="transparent" data-lv="${i}" style="cursor:pointer"/><line x1="60" y1="${y}" x2="340" y2="${y}" stroke="#333" stroke-width="2.5" data-lv="${i}" style="cursor:pointer"/><text x="348" y="${y+5}" font-size="15">n = ${i+1}</text>`;
+  const k=occ[i];for(let j=0;j<k;j++){const pi=Math.floor(j/2),pairs=Math.max(4,Math.ceil(k/2)),off=(k%2==1&&j==k-1)?0:(j%2?8:-8);const x=80+(pi+.5)*260/pairs+off;
+   const isNew=mode=="ion"&&i==lastLv&&j>=k-added;s+=`<g data-e="${i}" style="cursor:pointer">${eCircle(x,y-10,7.5,isNew?"var(--new)":"var(--e)")}</g>`}}
+ const svg=document.getElementById("esm");svg.innerHTML=s;
+ if(mode=="atom"){svg.querySelectorAll("[data-lv]").forEach(el=>el.onclick=()=>{occ[+el.dataset.lv]++;draw()});svg.querySelectorAll("[data-e]").forEach(el=>el.onclick=ev=>{ev.stopPropagation();occ[+el.dataset.e]--;draw()})}
+ const q=Z-occ.reduce((a,b)=>a+b,0);if(mode=="ion")document.getElementById("task").innerHTML+=``;}
+let lastLv=0;
+function outer(){return occ.findLastIndex(x=>x>0)}
+document.getElementById("ab").onclick=()=>{const o=outer();if(o<0)return;if(added>0){occ[o]--;added--;draw();return}occ[o]--;draw()};
+document.getElementById("auf").onclick=()=>{let o=outer();if(o<0)o=0;occ[o]++;lastLv=o;added++;draw()};
+document.getElementById("reset").onclick=()=>{occ=mode=="atom"?[0,0,0,0]:conf(Z).concat([0,0,0,0]).slice(0,4);added=0;draw();document.getElementById("fb").innerHTML=""};
+document.getElementById("neu").onclick=()=>{added=0;neu()};
+function setMode(m){mode=m;added=0;document.getElementById("matom").className=m=="atom"?"main":"";document.getElementById("mion").className=m=="ion"?"main":"";document.getElementById("ionbtn").style.display=m=="ion"?"flex":"none";neu()}
+document.getElementById("matom").onclick=()=>setMode("atom");document.getElementById("mion").onclick=()=>setMode("ion");
+document.getElementById("pruef").onclick=()=>{const fb=document.getElementById("fb"),tot=occ.reduce((a,b)=>a+b,0),want=conf(Z);let m=[];total++;
+ if(mode=="atom"){if(tot!=Z)m.push(`Das ${EL[Z][1]}-Atom hat ${Z} Protonen und damit <b>${Z} Elektronen</b> – Sie haben ${tot} gesetzt.`);
+  for(let i=0;i<4;i++)if(occ[i]>CAP[i])m.push(`Die Stufe n = ${i+1} ist überbesetzt: höchstens <b>${CAP[i]}</b> Elektronen${i==2?" (bei den Elementen bis Calcium)":""}.`);
+  for(let i=0;i<3;i++)if(occ[i]<CAP[i]&&occ.slice(i+1).some(x=>x>0))m.push(`Auf n = ${i+1} ist noch Platz, aber eine höhere Stufe ist schon besetzt. Füllen Sie die Stufen <b>von unten nach oben</b> auf.`);
+  if(!m.length&&want.join()!=occ.slice(0,want.length).join())m.push("Die Stufe n = 3 nimmt bei den Elementen bis Calcium zunächst nur 8 Elektronen auf – danach wird n = 4 besetzt.");}
+ else{const q=Z-tot,o=outer(),full=o>=0&&occ[o]==(o==0?2:8);const hg=HG[Z];
+  if(!full)m.push(`Die äußerste besetzte Stufe hat ${o>=0?occ[o]:0} Elektronen – für die Edelgaskonfiguration braucht sie <b>${o==0?2:8}</b>.`);
+  else if(hg<=3&&q<=0)m.push(`${EL[Z][1]} ist ein Metall (${hg}. Hauptgruppe): Es ist viel einfacher, ${hg} Elektron${hg>1?"en":""} <b>abzugeben</b>, als ${8-hg} aufzunehmen.`);
+  else if(hg>=5&&q>=0)m.push(`${EL[Z][1]} ist ein Nichtmetall (${hg}. Hauptgruppe): Es <b>nimmt ${8-hg} Elektron${8-hg>1?"en":""} auf</b> – ${hg} abzugeben wäre viel zu aufwendig.`);
+  if(!m.length){const nm=q>0?EL[Z][1]+"-Ion":(ION_NAME[Z]||EL[Z][1])+"-Ion";right++;fb.innerHTML=`<div class="fb ok">✓ Richtig! Es entsteht das <b>${nm} ${EL[Z][0]}${sup(chargeStr(q))}</b>: ${Z} Protonen, ${tot} Elektronen → Ladung ${q>0?"+":""}${q}. <span class="score">${right} von ${total}</span></div>`;return}}
+ if(!m.length){right++;fb.innerHTML=`<div class="fb ok">✓ Richtig! ${EL[Z][1]}: ${want.join(", ")} – ${want[want.length-1]} Valenzelektron${want[want.length-1]>1?"en":""}. <span class="score">${right} von ${total}</span></div>`}
+ else fb.innerHTML=`<div class="fb bad">✗ ${m.join("<br>")}</div>`};
+setMode(mode);</script></body></html>
