@@ -6542,6 +6542,124 @@
      "aufgaben": []
     }
    ]
+  },
+  {
+   "id": "zelle-bos12",
+   "fach": "Biologie",
+   "schulart": "BOS",
+   "jgst": "12",
+   "zweig": "Gesundheit",
+   "klasse": "BOS 12U",
+   "schuljahr": "2026/27",
+   "lehrplan": "LB 2 · Zellbiologische Grundlagen",
+   "thema": "Zelle",
+   "art": "Unterricht",
+   "titel": "Grundwissen Zelle",
+   "module": [
+    {
+     "nr": 1,
+     "titel": "Grundwissen Zelle",
+     "url": "zelle-12/hilfen-zelle-z0.html",
+     "aufgaben": [
+      {
+       "code": "1",
+       "art": "Aufgabe",
+       "titel": "Leben auf Briegel 9?",
+       "anker": "a1"
+      },
+      {
+       "code": "2",
+       "art": "Aufgabe",
+       "titel": "Ein Merkmal reicht nicht",
+       "anker": "a2"
+      },
+      {
+       "code": "3",
+       "art": "Aufgabe",
+       "titel": "Lebt ein Virus?",
+       "anker": "a3"
+      },
+      {
+       "code": "4",
+       "art": "Aufgabe",
+       "titel": "Procyte und Eucyte im Vergleich",
+       "anker": "a4"
+      },
+      {
+       "code": "5",
+       "art": "Aufgabe",
+       "titel": "Wie klein ist ein Bakterium?",
+       "anker": "a5"
+      },
+      {
+       "code": "6",
+       "art": "Aufgabe",
+       "titel": "Warum Antibiotika nicht gegen Viren helfen",
+       "anker": "a6"
+      },
+      {
+       "code": "7",
+       "art": "Aufgabe",
+       "titel": "Organellen und ihre Aufgaben",
+       "anker": "a7"
+      },
+      {
+       "code": "8",
+       "art": "Aufgabe",
+       "titel": "Die Zelle als Fabrik",
+       "anker": "a8"
+      },
+      {
+       "code": "9",
+       "art": "Aufgabe",
+       "titel": "Tier oder Pflanze?",
+       "anker": "a9"
+      },
+      {
+       "code": "10",
+       "art": "Aufgabe",
+       "titel": "Der Zellkern steuert",
+       "anker": "a10"
+      },
+      {
+       "code": "11",
+       "art": "Aufgabe",
+       "titel": "Das Mitochondrium",
+       "anker": "a11"
+      },
+      {
+       "code": "12",
+       "art": "Aufgabe",
+       "titel": "Kompartimente im Vergleich",
+       "anker": "a12"
+      },
+      {
+       "code": "13",
+       "art": "Aufgabe",
+       "titel": "Aufbau der Biomembran",
+       "anker": "a13"
+      },
+      {
+       "code": "14",
+       "art": "Aufgabe",
+       "titel": "Infusion im Krankenhaus",
+       "anker": "a14"
+      },
+      {
+       "code": "15",
+       "art": "Aufgabe",
+       "titel": "Passiv oder aktiv?",
+       "anker": "a15"
+      },
+      {
+       "code": "16",
+       "art": "Aufgabe",
+       "titel": "Osmose in der Küche",
+       "anker": "a16"
+      }
+     ]
+    }
+   ]
   }
  ]
 }
