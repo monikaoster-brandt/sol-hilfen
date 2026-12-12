@@ -6743,6 +6743,73 @@
        "anker": "a12"
       }
      ]
+    },
+    {
+     "nr": 2,
+     "titel": "Ionenbindung und Verhältnisformel",
+     "url": "salze/hilfen-2.html",
+     "aufgaben": [
+      {
+       "code": "A1",
+       "art": "Pflicht",
+       "titel": "Warum sind Kochsalzkristalle würfelförmig?",
+       "anker": "a1"
+      },
+      {
+       "code": "A2",
+       "art": "Pflicht",
+       "titel": "Koordinationszahl",
+       "anker": "a2"
+      },
+      {
+       "code": "A3",
+       "art": "Pflicht",
+       "titel": "Zwei Modelle vergleichen",
+       "anker": "a3"
+      },
+      {
+       "code": "A4",
+       "art": "Pflicht",
+       "titel": "Würfelform erklären",
+       "anker": "a4"
+      },
+      {
+       "code": "A5",
+       "art": "Pflicht",
+       "titel": "Gibt es Natriumchlorid-Moleküle?",
+       "anker": "a5"
+      },
+      {
+       "code": "A6",
+       "art": "Pflicht",
+       "titel": "Verhältnisformeln",
+       "anker": "a6"
+      },
+      {
+       "code": "A7",
+       "art": "Pflicht",
+       "titel": "Von der Redoxgleichung zur Verhältnisformel",
+       "anker": "a7"
+      },
+      {
+       "code": "A8",
+       "art": "Pflicht",
+       "titel": "Warum sind Salze spröde?",
+       "anker": "a8"
+      },
+      {
+       "code": "A9",
+       "art": "Pflicht",
+       "titel": "Hohe Schmelztemperatur",
+       "anker": "a9"
+      },
+      {
+       "code": "A10",
+       "art": "Pflicht",
+       "titel": "Protonen und Neutronen im Gitter?",
+       "anker": "a10"
+      }
+     ]
     }
    ]
   }
