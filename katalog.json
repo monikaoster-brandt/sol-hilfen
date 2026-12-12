@@ -6618,6 +6618,39 @@
           ]
         }
       ]
+    },
+    {
+      "id": "lernkarten-bos12",
+      "fach": "Biologie",
+      "schulart": "BOS",
+      "jgst": "12",
+      "zweig": "Gesundheit",
+      "klasse": "BOS 12U",
+      "schuljahr": "2026/27",
+      "lehrplan": "LB 2 Zelle · LB 5 Evolution",
+      "thema": "Lernkarten",
+      "art": "Lernkarten",
+      "titel": "Lernkarten Zelle und Stammesgeschichte",
+      "module": [
+        {
+          "nr": 1,
+          "titel": "Zelle als Fabrik (20 Karten)",
+          "url": "lernkarten-12/index.html?thema=zelle",
+          "aufgaben": []
+        },
+        {
+          "nr": 2,
+          "titel": "Endosymbiontentheorie (16 Karten)",
+          "url": "lernkarten-12/index.html?thema=endo",
+          "aufgaben": []
+        },
+        {
+          "nr": 3,
+          "titel": "Erdgeschichte (19 Karten)",
+          "url": "lernkarten-12/index.html?thema=erde",
+          "aufgaben": []
+        }
+      ]
     }
   ]
 }
