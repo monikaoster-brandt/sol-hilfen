@@ -7040,6 +7040,55 @@
    "titel": "Ionennachweise (Praktikum, alternativer Leistungsnachweis)",
    "module": [
     {
+     "nr": 1,
+     "titel": "Flammenfärbung – Metall-Kationen nachweisen",
+     "url": "ionen/hilfen-n1.html",
+     "aufgaben": [
+      {
+       "code": "A1",
+       "art": "Pflicht",
+       "titel": "Verhältnisformeln",
+       "anker": "a1"
+      },
+      {
+       "code": "A2",
+       "art": "Pflicht",
+       "titel": "Hypothese und Planung",
+       "anker": "a2"
+      },
+      {
+       "code": "A3",
+       "art": "Pflicht",
+       "titel": "Beobachtungen",
+       "anker": "a3"
+      },
+      {
+       "code": "A4",
+       "art": "Pflicht",
+       "titel": "Auswertung",
+       "anker": "a4"
+      },
+      {
+       "code": "A5",
+       "art": "Pflicht",
+       "titel": "Energiestufenmodell",
+       "anker": "a5"
+      },
+      {
+       "code": "A6",
+       "art": "Pflicht",
+       "titel": "Bunsens Suppe",
+       "anker": "a6"
+      },
+      {
+       "code": "A7",
+       "art": "Pflicht",
+       "titel": "Unbekannte Probe",
+       "anker": "a7"
+      }
+     ]
+    },
+    {
      "nr": 2,
      "titel": "Fällungsreaktionen – Ionen sichtbar machen",
      "url": "ionen/hilfen-n2.html",
