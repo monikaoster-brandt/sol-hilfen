@@ -6703,20 +6703,44 @@
       {
        "code": "A6",
        "art": "Pflicht",
-       "titel": "Reaktionsgleichung der Natriumchlorid-Synthese",
+       "titel": "Energiestufenmodelle von Natrium und Chlor",
        "anker": "a6"
       },
       {
        "code": "A7",
        "art": "Pflicht",
-       "titel": "Weitere Salzbildungen",
+       "titel": "Wie erreichen die Atome die Edelgaskonfiguration?",
        "anker": "a7"
       },
       {
        "code": "A8",
        "art": "Pflicht",
-       "titel": "Warum wird das Pulver schwerer?",
+       "titel": "Redoxgleichung der Natriumchlorid-Synthese",
        "anker": "a8"
+      },
+      {
+       "code": "A9",
+       "art": "Pflicht",
+       "titel": "Donator, Akzeptor und Co.",
+       "anker": "a9"
+      },
+      {
+       "code": "A10",
+       "art": "Pflicht",
+       "titel": "Welche Ionen bilden die Atome?",
+       "anker": "a10"
+      },
+      {
+       "code": "A11",
+       "art": "Pflicht",
+       "titel": "Redoxgleichung Magnesiumoxid",
+       "anker": "a11"
+      },
+      {
+       "code": "A12",
+       "art": "Pflicht",
+       "titel": "Redoxgleichung Aluminiumoxid",
+       "anker": "a12"
       }
      ]
     }
