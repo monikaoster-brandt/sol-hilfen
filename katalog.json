@@ -7142,6 +7142,55 @@
        "anker": "a8"
       }
      ]
+    },
+    {
+     "nr": 3,
+     "titel": "Halogenid-Ionen nachweisen",
+     "url": "ionen/hilfen-n3.html",
+     "aufgaben": [
+      {
+       "code": "A1",
+       "art": "Pflicht",
+       "titel": "Beobachtungen",
+       "anker": "a1"
+      },
+      {
+       "code": "A2",
+       "art": "Pflicht",
+       "titel": "Ionengleichungen",
+       "anker": "a2"
+      },
+      {
+       "code": "A3",
+       "art": "Pflicht",
+       "titel": "Natrium oder Kalium – egal?",
+       "anker": "a3"
+      },
+      {
+       "code": "A4",
+       "art": "Pflicht",
+       "titel": "Blindproben",
+       "anker": "a4"
+      },
+      {
+       "code": "A5",
+       "art": "Pflicht",
+       "titel": "Diebesfalle",
+       "anker": "a5"
+      },
+      {
+       "code": "A6",
+       "art": "Pflicht",
+       "titel": "Fluorid-Nachweis",
+       "anker": "a6"
+      },
+      {
+       "code": "A7",
+       "art": "Pflicht",
+       "titel": "Silber-Ionen nachweisen",
+       "anker": "a7"
+      }
+     ]
     }
    ]
   }
