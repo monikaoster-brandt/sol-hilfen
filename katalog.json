@@ -6877,6 +6877,85 @@
        "anker": "a9"
       }
      ]
+    },
+    {
+     "nr": 4,
+     "titel": "Elektrolyse",
+     "url": "salze/hilfen-4.html",
+     "aufgaben": [
+      {
+       "code": "A1",
+       "art": "Pflicht",
+       "titel": "Zinkiodid-Lösung auf Teilchenebene",
+       "anker": "a1"
+      },
+      {
+       "code": "A2",
+       "art": "Pflicht",
+       "titel": "Beobachtungen",
+       "anker": "a2"
+      },
+      {
+       "code": "A3",
+       "art": "Pflicht",
+       "titel": "Wanderung der Ionen",
+       "anker": "a3"
+      },
+      {
+       "code": "A4",
+       "art": "Pflicht",
+       "titel": "Teilgleichungen der Elektrolyse",
+       "anker": "a4"
+      },
+      {
+       "code": "A5",
+       "art": "Pflicht",
+       "titel": "Laden und Entladen",
+       "anker": "a5"
+      },
+      {
+       "code": "A6",
+       "art": "Pflicht",
+       "titel": "Energiebedarf",
+       "anker": "a6"
+      },
+      {
+       "code": "A7",
+       "art": "Pflicht",
+       "titel": "Warum schmelzen?",
+       "anker": "a7"
+      },
+      {
+       "code": "A8",
+       "art": "Pflicht",
+       "titel": "Schmelzflusselektrolyse auf Teilchenebene",
+       "anker": "a8"
+      },
+      {
+       "code": "A9",
+       "art": "Pflicht",
+       "titel": "Recycling",
+       "anker": "a9"
+      },
+      {
+       "code": "A10",
+       "art": "Pflicht",
+       "titel": "Kupfer(II)-chlorid-Lösung",
+       "anker": "a10"
+      },
+      {
+       "code": "A11",
+       "art": "Pflicht",
+       "titel": "Natriumsulfid-Schmelze",
+       "anker": "a11"
+      },
+      {
+       "code": "A12",
+       "art": "Pflicht",
+       "titel": "Salzbildung oder Elektrolyse?",
+       "anker": "a12"
+      }
+     ]
     }
    ]
   }
