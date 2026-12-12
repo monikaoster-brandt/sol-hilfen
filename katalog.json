@@ -6965,25 +6965,25 @@
       {
        "code": "A1",
        "art": "Pflicht",
-       "titel": "Edukte, Produkte und kleinste Teilchen",
+       "titel": "Stoffart und kleinste Teilchen",
        "anker": "a1"
       },
       {
        "code": "A2",
        "art": "Pflicht",
-       "titel": "Wortgleichung → Teilchen",
+       "titel": "Pfeile beschriften",
        "anker": "a2"
       },
       {
        "code": "A3",
        "art": "Pflicht",
-       "titel": "Wanderung der Ionen und Elektronen",
+       "titel": "Wanderung der Ionen",
        "anker": "a3"
       },
       {
        "code": "A4",
        "art": "Pflicht",
-       "titel": "Teilgleichungen und Gesamtgleichung",
+       "titel": "Denkhilfen und Teilgleichungen",
        "anker": "a4"
       },
       {
