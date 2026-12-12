@@ -6904,7 +6904,7 @@
       {
        "code": "A4",
        "art": "Pflicht",
-       "titel": "Teilgleichungen der Elektrolyse",
+       "titel": "Teilchenebene der Elektrolyse",
        "anker": "a4"
       },
       {
@@ -6965,31 +6965,31 @@
       {
        "code": "A1",
        "art": "Pflicht",
-       "titel": "Energiediagramm Aluminium",
+       "titel": "Edukte, Produkte und kleinste Teilchen",
        "anker": "a1"
       },
       {
        "code": "A2",
        "art": "Pflicht",
-       "titel": "Kleinste Teilchen",
+       "titel": "Wortgleichung → Teilchen",
        "anker": "a2"
       },
       {
        "code": "A3",
        "art": "Pflicht",
-       "titel": "Wanderung der Ionen",
+       "titel": "Wanderung der Ionen und Elektronen",
        "anker": "a3"
       },
       {
        "code": "A4",
        "art": "Pflicht",
-       "titel": "Teilgleichungen der Schmelzflusselektrolyse",
+       "titel": "Teilgleichungen und Gesamtgleichung",
        "anker": "a4"
       },
       {
        "code": "A5",
        "art": "Pflicht",
-       "titel": "Verbrennung und Elektrolyse im Vergleich",
+       "titel": "Verbrennung und Elektrolyse",
        "anker": "a5"
       },
       {
