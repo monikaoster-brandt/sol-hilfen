@@ -6880,7 +6880,7 @@
     },
     {
      "nr": 4,
-     "titel": "Elektrolyse",
+     "titel": "Elektrolyse (Schülerversuch Zinkiodid)",
      "url": "salze/hilfen-4.html",
      "aufgaben": [
       {
@@ -6954,6 +6954,73 @@
        "art": "Pflicht",
        "titel": "Salzbildung oder Elektrolyse?",
        "anker": "a12"
+      }
+     ]
+    },
+    {
+     "nr": 5,
+     "titel": "Gewinnung von Aluminium (Alternative ohne Versuch)",
+     "url": "salze/hilfen-4b.html",
+     "aufgaben": [
+      {
+       "code": "A1",
+       "art": "Pflicht",
+       "titel": "Energiediagramm Aluminium",
+       "anker": "a1"
+      },
+      {
+       "code": "A2",
+       "art": "Pflicht",
+       "titel": "Kleinste Teilchen",
+       "anker": "a2"
+      },
+      {
+       "code": "A3",
+       "art": "Pflicht",
+       "titel": "Wanderung der Ionen",
+       "anker": "a3"
+      },
+      {
+       "code": "A4",
+       "art": "Pflicht",
+       "titel": "Teilgleichungen der Schmelzflusselektrolyse",
+       "anker": "a4"
+      },
+      {
+       "code": "A5",
+       "art": "Pflicht",
+       "titel": "Verbrennung und Elektrolyse im Vergleich",
+       "anker": "a5"
+      },
+      {
+       "code": "A6",
+       "art": "Pflicht",
+       "titel": "Energiebedarf",
+       "anker": "a6"
+      },
+      {
+       "code": "A7",
+       "art": "Pflicht",
+       "titel": "Recycling",
+       "anker": "a7"
+      },
+      {
+       "code": "A8",
+       "art": "Pflicht",
+       "titel": "Kupfer(II)-chlorid-Lösung",
+       "anker": "a8"
+      },
+      {
+       "code": "A9",
+       "art": "Pflicht",
+       "titel": "Natriumsulfid-Schmelze",
+       "anker": "a9"
+      },
+      {
+       "code": "A10",
+       "art": "Pflicht",
+       "titel": "Salzbildung oder Elektrolyse?",
+       "anker": "a10"
       }
      ]
     }
