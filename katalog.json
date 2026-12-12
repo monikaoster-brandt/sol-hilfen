@@ -7025,6 +7025,76 @@
      ]
     }
    ]
+  },
+  {
+   "id": "ionen-11t",
+   "fach": "Chemie",
+   "schulart": "FOS",
+   "jgst": "11",
+   "zweig": "Technik",
+   "klasse": "FOS 11T",
+   "schuljahr": "2026/27",
+   "lehrplan": "Chemisches Praktikum · Ionennachweise",
+   "thema": "Ionennachweise",
+   "art": "Praktikum",
+   "titel": "Ionennachweise (Praktikum, alternativer Leistungsnachweis)",
+   "module": [
+    {
+     "nr": 1,
+     "titel": "Fällungsreaktionen – Ionen sichtbar machen",
+     "url": "ionen/hilfen-n1.html",
+     "aufgaben": [
+      {
+       "code": "A1",
+       "art": "Pflicht",
+       "titel": "Beobachtungen",
+       "anker": "a1"
+      },
+      {
+       "code": "A2",
+       "art": "Pflicht",
+       "titel": "Welche Ionen fällen aus?",
+       "anker": "a2"
+      },
+      {
+       "code": "A3",
+       "art": "Pflicht",
+       "titel": "Teilchenebene",
+       "anker": "a3"
+      },
+      {
+       "code": "A4",
+       "art": "Pflicht",
+       "titel": "Gleichungen für Bariumsulfat",
+       "anker": "a4"
+      },
+      {
+       "code": "A5",
+       "art": "Pflicht",
+       "titel": "Löslichkeit",
+       "anker": "a5"
+      },
+      {
+       "code": "A6",
+       "art": "Pflicht",
+       "titel": "Blind- und Vergleichsprobe",
+       "anker": "a6"
+      },
+      {
+       "code": "A7",
+       "art": "Pflicht",
+       "titel": "Fehlerquellen",
+       "anker": "a7"
+      },
+      {
+       "code": "A8",
+       "art": "Pflicht",
+       "titel": "Sicher Chlorid?",
+       "anker": "a8"
+      }
+     ]
+    }
+   ]
   }
  ]
 }
