@@ -6816,6 +6816,67 @@
        "anker": "a10"
       }
      ]
+    },
+    {
+     "nr": 3,
+     "titel": "Benennung von Salzen",
+     "url": "salze/hilfen-3.html",
+     "aufgaben": [
+      {
+       "code": "A1",
+       "art": "Pflicht",
+       "titel": "Regel für Salznamen",
+       "anker": "a1"
+      },
+      {
+       "code": "A2",
+       "art": "Pflicht",
+       "titel": "Salze benennen",
+       "anker": "a2"
+      },
+      {
+       "code": "A3",
+       "art": "Pflicht",
+       "titel": "Verhältnisformeln aus Namen",
+       "anker": "a3"
+      },
+      {
+       "code": "A4",
+       "art": "Pflicht",
+       "titel": "Welche Kupfer-Ionen?",
+       "anker": "a4"
+      },
+      {
+       "code": "A5",
+       "art": "Pflicht",
+       "titel": "Nebengruppen-Salze",
+       "anker": "a5"
+      },
+      {
+       "code": "A6",
+       "art": "Pflicht",
+       "titel": "Molekül-Ionen im Trinkwasser",
+       "anker": "a6"
+      },
+      {
+       "code": "A7",
+       "art": "Pflicht",
+       "titel": "Formeln mit Molekül-Ionen",
+       "anker": "a7"
+      },
+      {
+       "code": "A8",
+       "art": "Pflicht",
+       "titel": "Aluminium und Brom",
+       "anker": "a8"
+      },
+      {
+       "code": "A9",
+       "art": "Pflicht",
+       "titel": "FeO₃?",
+       "anker": "a9"
+      }
+     ]
     }
    ]
   }
