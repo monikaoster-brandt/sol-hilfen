@@ -7258,6 +7258,49 @@
        "anker": "a10"
       }
      ]
+    },
+    {
+     "nr": 5,
+     "titel": "Probelauf: Unbekannte Salze bestimmen",
+     "url": "ionen/hilfen-n5.html",
+     "aufgaben": [
+      {
+       "code": "A1",
+       "art": "Pflicht",
+       "titel": "Nachweisplan",
+       "anker": "a1"
+      },
+      {
+       "code": "A2",
+       "art": "Pflicht",
+       "titel": "Steckbriefe",
+       "anker": "a2"
+      },
+      {
+       "code": "A3",
+       "art": "Pflicht",
+       "titel": "Fehler im Protokoll",
+       "anker": "a3"
+      },
+      {
+       "code": "A4",
+       "art": "Pflicht",
+       "titel": "Probelauf",
+       "anker": "a4"
+      },
+      {
+       "code": "A5",
+       "art": "Pflicht",
+       "titel": "Selbsteinschätzung",
+       "anker": "a5"
+      },
+      {
+       "code": "A6",
+       "art": "Pflicht",
+       "titel": "Gelbliche Probe",
+       "anker": "a6"
+      }
+     ]
     }
    ]
   }
