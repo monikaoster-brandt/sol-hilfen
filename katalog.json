@@ -7303,6 +7303,124 @@
      ]
     }
    ]
+  },
+  {
+   "id": "humangenetik-bos12",
+   "fach": "Biologie",
+   "schulart": "BOS",
+   "jgst": "12",
+   "zweig": "Gesundheit",
+   "klasse": "BOS 12U",
+   "schuljahr": "2026/27",
+   "lehrplan": "LB 3 · Genetik",
+   "thema": "Humangenetik",
+   "art": "Unterricht",
+   "titel": "Humangenetik: Stammbäume und Blutgruppen",
+   "module": [
+    {
+     "nr": 1,
+     "titel": "Humangenetik",
+     "url": "humangenetik-12/hilfen-humangenetik.html",
+     "aufgaben": [
+      {
+       "code": "1",
+       "art": "Aufgabe",
+       "titel": "Stammbäume lesen",
+       "anker": "a1"
+      },
+      {
+       "code": "2",
+       "art": "Aufgabe",
+       "titel": "Einen Erbgang ableiten",
+       "anker": "a2"
+      },
+      {
+       "code": "3",
+       "art": "Aufgabe",
+       "titel": "Genotypen bestimmen",
+       "anker": "a3"
+      },
+      {
+       "code": "4",
+       "art": "Aufgabe",
+       "titel": "Fehlerdetektiv",
+       "anker": "a4"
+      },
+      {
+       "code": "5",
+       "art": "Aufgabe",
+       "titel": "Expertengruppe Bluterkrankheit",
+       "anker": "a5"
+      },
+      {
+       "code": "6",
+       "art": "Aufgabe",
+       "titel": "Expertengruppe Mukoviszidose",
+       "anker": "a6"
+      },
+      {
+       "code": "7",
+       "art": "Aufgabe",
+       "titel": "Expertengruppe Chorea Huntington",
+       "anker": "a7"
+      },
+      {
+       "code": "8",
+       "art": "Aufgabe",
+       "titel": "Wie wahrscheinlich ist ein krankes Kind?",
+       "anker": "a8"
+      },
+      {
+       "code": "9",
+       "art": "Aufgabe",
+       "titel": "Rollenspiel: Genetische Beratung",
+       "anker": "a9"
+      },
+      {
+       "code": "10",
+       "art": "Aufgabe",
+       "titel": "Wer verträgt welches Blut?",
+       "anker": "a10"
+      },
+      {
+       "code": "11",
+       "art": "Aufgabe",
+       "titel": "Genotypen der Blutgruppen",
+       "anker": "a11"
+      },
+      {
+       "code": "12",
+       "art": "Aufgabe",
+       "titel": "Verwechslung im Krankenhaus",
+       "anker": "a12"
+      },
+      {
+       "code": "13",
+       "art": "Aufgabe",
+       "titel": "Blutgruppen im Stammbaum",
+       "anker": "a13"
+      },
+      {
+       "code": "14",
+       "art": "Aufgabe",
+       "titel": "Wer ist der Vater?",
+       "anker": "a14"
+      },
+      {
+       "code": "15",
+       "art": "Aufgabe",
+       "titel": "Rhesus-Unverträglichkeit",
+       "anker": "a15"
+      },
+      {
+       "code": "16",
+       "art": "Aufgabe",
+       "titel": "Neutralen Vaterschaftsfall bewerten",
+       "anker": "a16"
+      }
+     ]
+    }
+   ]
   }
  ]
 }
