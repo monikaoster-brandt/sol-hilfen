@@ -1909,13 +1909,13 @@
       {
        "code": "A4",
        "art": "Pflicht",
-       "titel": "Kochsalz-Lösung und Salzsäure",
+       "titel": "Kochsalz-Lösung und salzsaure Lösung",
        "anker": "a4"
       },
       {
        "code": "A5",
        "art": "Pflicht",
-       "titel": "Steckbrief Salzsäure",
+       "titel": "Steckbrief „Salzsäure“",
        "anker": "a5"
       },
       {
@@ -2112,7 +2112,7 @@
       {
        "code": "A3",
        "art": "Pflicht",
-       "titel": "Schwefelsäure und Natronlauge",
+       "titel": "Schwefelsaure Lösung und Natronlauge",
        "anker": "a3"
       },
       {
@@ -2124,7 +2124,7 @@
       {
        "code": "A5",
        "art": "★",
-       "titel": "Kalklauge und Phosphorsäure",
+       "titel": "Kalklauge und phosphorsaure Lösung",
        "anker": "a5"
       }
      ]
@@ -2161,7 +2161,7 @@
       {
        "code": "A5",
        "art": "★",
-       "titel": "Schwefelsäure titrieren",
+       "titel": "Schwefelsaure Lösung titrieren",
        "anker": "a5"
       }
      ]
