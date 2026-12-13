@@ -7427,6 +7427,269 @@
      ]
     }
    ]
+  },
+  {
+   "id": "evolution-fos13s",
+   "fach": "Biologie",
+   "schulart": "FOS",
+   "jgst": "13",
+   "zweig": "Sozialwesen",
+   "klasse": "FOS 13S",
+   "schuljahr": "2026/27",
+   "lehrplan": "LB 2 · Mechanismen und Belege der Evolution",
+   "thema": "Evolution",
+   "art": "Unterricht",
+   "titel": "Evolution: Mechanismen und Belege",
+   "module": [
+    {
+     "nr": 1,
+     "titel": "Mechanismen der Evolution",
+     "url": "evolution-13s/hilfen-evolution13-v1.html",
+     "aufgaben": [
+      {
+       "code": "1",
+       "art": "Aufgabe",
+       "titel": "Stimmt das?",
+       "anker": "a1"
+      },
+      {
+       "code": "2",
+       "art": "Aufgabe",
+       "titel": "Lamarck",
+       "anker": "a2"
+      },
+      {
+       "code": "3",
+       "art": "Aufgabe",
+       "titel": "Darwin",
+       "anker": "a3"
+      },
+      {
+       "code": "4",
+       "art": "Aufgabe",
+       "titel": "Anpassung oder Angepasstheit?",
+       "anker": "a4"
+      },
+      {
+       "code": "5",
+       "art": "Aufgabe",
+       "titel": "Der Uhu",
+       "anker": "a5"
+      },
+      {
+       "code": "6",
+       "art": "Aufgabe",
+       "titel": "Darwin vor Gericht?",
+       "anker": "a6"
+      },
+      {
+       "code": "7",
+       "art": "Aufgabe",
+       "titel": "Zurück zum Einstieg",
+       "anker": "a7"
+      },
+      {
+       "code": "8",
+       "art": "Aufgabe",
+       "titel": "Wichtige Begriffe",
+       "anker": "a8"
+      },
+      {
+       "code": "9",
+       "art": "Aufgabe",
+       "titel": "Der Birkenspanner",
+       "anker": "a9"
+      },
+      {
+       "code": "10",
+       "art": "Aufgabe",
+       "titel": "Das Experiment von Kettlewell",
+       "anker": "a10"
+      },
+      {
+       "code": "11",
+       "art": "Aufgabe",
+       "titel": "Was ist eine Art?",
+       "anker": "a11"
+      },
+      {
+       "code": "12",
+       "art": "Aufgabe",
+       "titel": "Evolutionsfaktoren zuordnen",
+       "anker": "a12"
+      },
+      {
+       "code": "13",
+       "art": "Aufgabe",
+       "titel": "Gendrift beim Geparden",
+       "anker": "a13"
+      },
+      {
+       "code": "14",
+       "art": "Aufgabe",
+       "titel": "Das Rad des Pfaus",
+       "anker": "a14"
+      },
+      {
+       "code": "15",
+       "art": "Aufgabe",
+       "titel": "Allopatrische Artbildung",
+       "anker": "a15"
+      },
+      {
+       "code": "16",
+       "art": "Aufgabe",
+       "titel": "Die Darwinfinken",
+       "anker": "a16"
+      },
+      {
+       "code": "17",
+       "art": "Aufgabe",
+       "titel": "Divergenz, Konvergenz, Koevolution",
+       "anker": "a17"
+      },
+      {
+       "code": "18",
+       "art": "Aufgabe",
+       "titel": "„Nur eine Theorie“?",
+       "anker": "a18"
+      },
+      {
+       "code": "19",
+       "art": "Aufgabe",
+       "titel": "Ablauf der Endosymbiose",
+       "anker": "a19"
+      },
+      {
+       "code": "20",
+       "art": "Aufgabe",
+       "titel": "Indizien für die Endosymbiontentheorie",
+       "anker": "a20"
+      },
+      {
+       "code": "21",
+       "art": "Aufgabe",
+       "titel": "Hypothese, Belege, Theorie",
+       "anker": "a21"
+      },
+      {
+       "code": "22",
+       "art": "Aufgabe",
+       "titel": "Antibiotika und Mitochondrien",
+       "anker": "a22"
+      },
+      {
+       "code": "23",
+       "art": "Aufgabe",
+       "titel": "Vier Membranen",
+       "anker": "a23"
+      },
+      {
+       "code": "24",
+       "art": "Aufgabe",
+       "titel": "Zurück zum Einstieg",
+       "anker": "a24"
+      }
+     ]
+    },
+    {
+     "nr": 2,
+     "titel": "Belege für die Evolution",
+     "url": "evolution-13s/hilfen-evolution13-v2.html",
+     "aufgaben": [
+      {
+       "code": "1",
+       "art": "Aufgabe",
+       "titel": "Homologe Vorderextremitäten",
+       "anker": "a1"
+      },
+      {
+       "code": "2",
+       "art": "Aufgabe",
+       "titel": "Homologiekriterien",
+       "anker": "a2"
+      },
+      {
+       "code": "3",
+       "art": "Aufgabe",
+       "titel": "Homolog oder analog?",
+       "anker": "a3"
+      },
+      {
+       "code": "4",
+       "art": "Aufgabe",
+       "titel": "Rudimente beim Menschen",
+       "anker": "a4"
+      },
+      {
+       "code": "5",
+       "art": "Aufgabe",
+       "titel": "Rudiment, Atavismus oder keines von beiden?",
+       "anker": "a5"
+      },
+      {
+       "code": "6",
+       "art": "Aufgabe",
+       "titel": "Haeckels Embryonen",
+       "anker": "a6"
+      },
+      {
+       "code": "7",
+       "art": "Aufgabe",
+       "titel": "Pferde und Wale",
+       "anker": "a7"
+      },
+      {
+       "code": "8",
+       "art": "Aufgabe",
+       "titel": "Ein Code für alle",
+       "anker": "a8"
+      },
+      {
+       "code": "9",
+       "art": "Aufgabe",
+       "titel": "Cytochrom c vergleichen",
+       "anker": "a9"
+      },
+      {
+       "code": "10",
+       "art": "Aufgabe",
+       "titel": "DNA-DNA-Hybridisierung",
+       "anker": "a10"
+      },
+      {
+       "code": "11",
+       "art": "Aufgabe",
+       "titel": "Der Präzipitintest",
+       "anker": "a11"
+      },
+      {
+       "code": "12",
+       "art": "Aufgabe",
+       "titel": "Fossilien",
+       "anker": "a12"
+      },
+      {
+       "code": "13",
+       "art": "Aufgabe",
+       "titel": "Archaeopteryx – Vogel oder Dinosaurier?",
+       "anker": "a13"
+      },
+      {
+       "code": "14",
+       "art": "Aufgabe",
+       "titel": "Aussterben",
+       "anker": "a14"
+      },
+      {
+       "code": "15",
+       "art": "Aufgabe",
+       "titel": "Wie verlässlich sind die Belege?",
+       "anker": "a15"
+      }
+     ]
+    }
+   ]
   }
  ]
 }
