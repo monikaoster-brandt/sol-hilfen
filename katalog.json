@@ -7439,7 +7439,7 @@
    "lehrplan": "LB 2 · Mechanismen und Belege der Evolution",
    "thema": "Evolution",
    "art": "Unterricht",
-   "titel": "Evolution: Mechanismen und Belege",
+   "titel": "Evolution: Mechanismen und Belege (Sozialzweig)",
    "module": [
     {
      "nr": 1,
@@ -7509,6 +7509,299 @@
       {
        "code": "11",
        "art": "Aufgabe",
+       "titel": "Geburtsgewicht und Selektion",
+       "anker": "a11"
+      },
+      {
+       "code": "12",
+       "art": "Aufgabe",
+       "titel": "Was ist eine Art?",
+       "anker": "a12"
+      },
+      {
+       "code": "13",
+       "art": "Aufgabe",
+       "titel": "Evolutionsfaktoren zuordnen",
+       "anker": "a13"
+      },
+      {
+       "code": "14",
+       "art": "Aufgabe",
+       "titel": "Gendrift beim Geparden",
+       "anker": "a14"
+      },
+      {
+       "code": "15",
+       "art": "Aufgabe",
+       "titel": "Das Rad des Pfaus",
+       "anker": "a15"
+      },
+      {
+       "code": "16",
+       "art": "Aufgabe",
+       "titel": "Guppys und ihre Räuber",
+       "anker": "a16"
+      },
+      {
+       "code": "17",
+       "art": "Aufgabe",
+       "titel": "Allopatrische Artbildung",
+       "anker": "a17"
+      },
+      {
+       "code": "18",
+       "art": "Aufgabe",
+       "titel": "Die Darwinfinken",
+       "anker": "a18"
+      },
+      {
+       "code": "19",
+       "art": "Aufgabe",
+       "titel": "Divergenz, Konvergenz, Koevolution",
+       "anker": "a19"
+      },
+      {
+       "code": "20",
+       "art": "Aufgabe",
+       "titel": "„Nur eine Theorie“?",
+       "anker": "a20"
+      },
+      {
+       "code": "21",
+       "art": "Aufgabe",
+       "titel": "Ablauf der Endosymbiose",
+       "anker": "a21"
+      },
+      {
+       "code": "22",
+       "art": "Aufgabe",
+       "titel": "Indizien für die Endosymbiontentheorie",
+       "anker": "a22"
+      },
+      {
+       "code": "23",
+       "art": "Aufgabe",
+       "titel": "Hypothese, Belege, Theorie",
+       "anker": "a23"
+      },
+      {
+       "code": "24",
+       "art": "Aufgabe",
+       "titel": "Antibiotika und Mitochondrien",
+       "anker": "a24"
+      },
+      {
+       "code": "25",
+       "art": "Aufgabe",
+       "titel": "Vier Membranen",
+       "anker": "a25"
+      },
+      {
+       "code": "26",
+       "art": "Aufgabe",
+       "titel": "Zurück zum Einstieg",
+       "anker": "a26"
+      }
+     ]
+    },
+    {
+     "nr": 2,
+     "titel": "Belege für die Evolution",
+     "url": "evolution-13s/hilfen-evolution13-v2.html",
+     "aufgaben": [
+      {
+       "code": "1",
+       "art": "Aufgabe",
+       "titel": "Homologe Vorderextremitäten",
+       "anker": "a1"
+      },
+      {
+       "code": "2",
+       "art": "Aufgabe",
+       "titel": "Homologiekriterien",
+       "anker": "a2"
+      },
+      {
+       "code": "3",
+       "art": "Aufgabe",
+       "titel": "Homolog oder analog?",
+       "anker": "a3"
+      },
+      {
+       "code": "4",
+       "art": "Aufgabe",
+       "titel": "Leuchtende Lebewesen",
+       "anker": "a4"
+      },
+      {
+       "code": "5",
+       "art": "Aufgabe",
+       "titel": "Gabelschwanz: homolog oder analog?",
+       "anker": "a5"
+      },
+      {
+       "code": "6",
+       "art": "Aufgabe",
+       "titel": "Rudimente beim Menschen",
+       "anker": "a6"
+      },
+      {
+       "code": "7",
+       "art": "Aufgabe",
+       "titel": "Rudiment, Atavismus oder keines von beiden?",
+       "anker": "a7"
+      },
+      {
+       "code": "8",
+       "art": "Aufgabe",
+       "titel": "Haeckels Embryonen",
+       "anker": "a8"
+      },
+      {
+       "code": "9",
+       "art": "Aufgabe",
+       "titel": "Pferde und Wale",
+       "anker": "a9"
+      },
+      {
+       "code": "10",
+       "art": "Aufgabe",
+       "titel": "Ein Code für alle",
+       "anker": "a10"
+      },
+      {
+       "code": "11",
+       "art": "Aufgabe",
+       "titel": "Cytochrom c vergleichen",
+       "anker": "a11"
+      },
+      {
+       "code": "12",
+       "art": "Aufgabe",
+       "titel": "DNA-DNA-Hybridisierung",
+       "anker": "a12"
+      },
+      {
+       "code": "13",
+       "art": "Aufgabe",
+       "titel": "Der Präzipitintest",
+       "anker": "a13"
+      },
+      {
+       "code": "14",
+       "art": "Aufgabe",
+       "titel": "Greifstachler und Stachelschwein",
+       "anker": "a14"
+      },
+      {
+       "code": "15",
+       "art": "Aufgabe",
+       "titel": "Fossilien",
+       "anker": "a15"
+      },
+      {
+       "code": "16",
+       "art": "Aufgabe",
+       "titel": "Archaeopteryx – Vogel oder Dinosaurier?",
+       "anker": "a16"
+      },
+      {
+       "code": "17",
+       "art": "Aufgabe",
+       "titel": "Aussterben",
+       "anker": "a17"
+      },
+      {
+       "code": "18",
+       "art": "Aufgabe",
+       "titel": "Wie verlässlich sind die Belege?",
+       "anker": "a18"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "evolution-12gh",
+   "fach": "Biologie",
+   "schulart": "FOS/BOS",
+   "jgst": "12",
+   "zweig": "Gesundheit",
+   "klasse": "FOS/BOS 12 Gesundheit",
+   "schuljahr": "2026/27",
+   "lehrplan": "LB Evolution",
+   "thema": "Evolution",
+   "art": "Unterricht",
+   "titel": "Evolution: Mechanismen und Belege (Gesundheitszweig)",
+   "module": [
+    {
+     "nr": 1,
+     "titel": "Mechanismen der Evolution",
+     "url": "evolution-12gh/hilfen-evolution12gh-v1.html",
+     "aufgaben": [
+      {
+       "code": "1",
+       "art": "Aufgabe",
+       "titel": "Stimmt das?",
+       "anker": "a1"
+      },
+      {
+       "code": "2",
+       "art": "Aufgabe",
+       "titel": "Lamarck",
+       "anker": "a2"
+      },
+      {
+       "code": "3",
+       "art": "Aufgabe",
+       "titel": "Darwin",
+       "anker": "a3"
+      },
+      {
+       "code": "4",
+       "art": "Aufgabe",
+       "titel": "Anpassung oder Angepasstheit?",
+       "anker": "a4"
+      },
+      {
+       "code": "5",
+       "art": "Aufgabe",
+       "titel": "Der Uhu",
+       "anker": "a5"
+      },
+      {
+       "code": "6",
+       "art": "Aufgabe",
+       "titel": "Zurück zum Einstieg",
+       "anker": "a6"
+      },
+      {
+       "code": "7",
+       "art": "Aufgabe",
+       "titel": "Wichtige Begriffe",
+       "anker": "a7"
+      },
+      {
+       "code": "8",
+       "art": "Aufgabe",
+       "titel": "Der Birkenspanner",
+       "anker": "a8"
+      },
+      {
+       "code": "9",
+       "art": "Aufgabe",
+       "titel": "Das Experiment von Kettlewell",
+       "anker": "a9"
+      },
+      {
+       "code": "10",
+       "art": "Aufgabe",
+       "titel": "Geburtsgewicht und Selektion",
+       "anker": "a10"
+      },
+      {
+       "code": "11",
+       "art": "Aufgabe",
        "titel": "Was ist eine Art?",
        "anker": "a11"
       },
@@ -7551,51 +7844,27 @@
       {
        "code": "18",
        "art": "Aufgabe",
-       "titel": "„Nur eine Theorie“?",
+       "titel": "Züchtung",
        "anker": "a18"
       },
       {
        "code": "19",
        "art": "Aufgabe",
-       "titel": "Ablauf der Endosymbiose",
+       "titel": "Gentechnik",
        "anker": "a19"
       },
       {
        "code": "20",
        "art": "Aufgabe",
-       "titel": "Indizien für die Endosymbiontentheorie",
+       "titel": "Der Mensch als Selektionsfaktor",
        "anker": "a20"
-      },
-      {
-       "code": "21",
-       "art": "Aufgabe",
-       "titel": "Hypothese, Belege, Theorie",
-       "anker": "a21"
-      },
-      {
-       "code": "22",
-       "art": "Aufgabe",
-       "titel": "Antibiotika und Mitochondrien",
-       "anker": "a22"
-      },
-      {
-       "code": "23",
-       "art": "Aufgabe",
-       "titel": "Vier Membranen",
-       "anker": "a23"
-      },
-      {
-       "code": "24",
-       "art": "Aufgabe",
-       "titel": "Zurück zum Einstieg",
-       "anker": "a24"
       }
      ]
     },
     {
      "nr": 2,
      "titel": "Belege für die Evolution",
-     "url": "evolution-13s/hilfen-evolution13-v2.html",
+     "url": "evolution-12gh/hilfen-evolution12gh-v2.html",
      "aufgaben": [
       {
        "code": "1",
@@ -7618,49 +7887,49 @@
       {
        "code": "4",
        "art": "Aufgabe",
-       "titel": "Rudimente beim Menschen",
+       "titel": "Leuchtende Lebewesen",
        "anker": "a4"
       },
       {
        "code": "5",
        "art": "Aufgabe",
-       "titel": "Rudiment, Atavismus oder keines von beiden?",
+       "titel": "Gabelschwanz: homolog oder analog?",
        "anker": "a5"
       },
       {
        "code": "6",
        "art": "Aufgabe",
-       "titel": "Haeckels Embryonen",
+       "titel": "Rudimente beim Menschen",
        "anker": "a6"
       },
       {
        "code": "7",
        "art": "Aufgabe",
-       "titel": "Pferde und Wale",
+       "titel": "Rudiment, Atavismus oder keines von beiden?",
        "anker": "a7"
       },
       {
        "code": "8",
        "art": "Aufgabe",
-       "titel": "Ein Code für alle",
+       "titel": "Haeckels Embryonen",
        "anker": "a8"
       },
       {
        "code": "9",
        "art": "Aufgabe",
-       "titel": "Cytochrom c vergleichen",
+       "titel": "Pferde und Wale",
        "anker": "a9"
       },
       {
        "code": "10",
        "art": "Aufgabe",
-       "titel": "DNA-DNA-Hybridisierung",
+       "titel": "Ein Code für alle",
        "anker": "a10"
       },
       {
        "code": "11",
        "art": "Aufgabe",
-       "titel": "Der Präzipitintest",
+       "titel": "Cytochrom c vergleichen",
        "anker": "a11"
       },
       {
@@ -7680,12 +7949,6 @@
        "art": "Aufgabe",
        "titel": "Aussterben",
        "anker": "a14"
-      },
-      {
-       "code": "15",
-       "art": "Aufgabe",
-       "titel": "Wie verlässlich sind die Belege?",
-       "anker": "a15"
       }
      ]
     }
