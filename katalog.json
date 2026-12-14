@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-13",
+ "stand": "2026-12-14",
  "autorin": "M. Oster-Brandt, FOS BOS Würzburg (erstellt mit KI-Unterstützung)",
  "einheiten": [
   {
@@ -2957,6 +2957,12 @@
        "art": "Pflicht",
        "titel": "Mechanismus",
        "anker": "a4"
+      },
+      {
+       "code": "Domino",
+       "art": "Domino",
+       "titel": "Mechanismus digital (Domino)",
+       "anker": "domino"
       },
       {
        "code": "A5",

@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Domino · Elektrophile Addition</title>
+<style>
+:root{--teal:#1f6f8b;--teal-l:#e6f2f6;--purp:#3b2f7a;--purp-l:#eeebf8;--ok:#1f7a4a;--ok-l:#e5f4ec;--bad:#b3261e;--bad-l:#fbeaea;--sel:#f0b429}
+*{box-sizing:border-box}
+body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:#f7f7fb;color:#222;line-height:1.5}
+header{background:var(--purp);color:#fff;padding:12px 16px}header h1{margin:0;font-size:1.15rem}header p{margin:2px 0 0;font-size:.82rem;opacity:.9}
+main{max-width:900px;margin:0 auto;padding:14px}
+.card{background:#fff;border-radius:12px;box-shadow:0 1px 4px rgba(0,0,0,.08);padding:14px;margin-bottom:14px}
+.hint{font-size:.9rem;color:#555}
+.lvl{display:flex;gap:8px;flex-wrap:wrap;margin:6px 0 2px}
+.lvl button,.bar button{font:inherit;font-weight:600;border:0;border-radius:18px;padding:7px 14px;cursor:pointer;background:var(--purp-l);color:var(--purp)}
+.lvl button.on{background:var(--purp);color:#fff}
+.bar{display:flex;gap:8px;flex-wrap:wrap;margin:12px 0}
+.bar .main{background:var(--teal);color:#fff}
+#list{list-style:none;margin:0;padding:0}
+.tile{display:grid;grid-template-columns:44px minmax(0,1fr) minmax(0,1.15fr);align-items:stretch;background:#fff;border:2px solid #cfd3e0;border-radius:12px;margin:0 0 4px;overflow:hidden;cursor:pointer;transition:border-color .15s,box-shadow .15s;touch-action:manipulation}
+.tile.sel{border-color:var(--sel);box-shadow:0 0 0 3px rgba(240,180,41,.35)}
+.tile.ok{border-color:var(--ok);background:var(--ok-l)}
+.tile.bad{border-color:var(--bad);background:var(--bad-l)}
+.ctrl{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;background:#f1f2f7;padding:4px}
+.ctrl button{width:34px;height:34px;border:0;border-radius:8px;background:#fff;color:var(--purp);font-size:1rem;cursor:pointer;box-shadow:0 1px 2px rgba(0,0,0,.12)}
+.ctrl .nr{font-weight:700;color:#666;font-size:.85rem}
+.pic{display:flex;align-items:center;justify-content:center;padding:8px;border-right:2px dashed #cfd3e0;background:#fff}
+.pic img{max-width:100%;max-height:150px;height:auto}
+.txt{padding:10px 12px;font-size:.93rem;text-align:justify;hyphens:manual}
+.txt.gaps{text-align:left;line-height:1.9}.txt b.h{display:block;color:var(--teal);margin-bottom:2px}
+.link{height:14px;display:flex;justify-content:center}
+.link span{width:2px;background:#cfd3e0}
+select{width:auto;max-width:12.5em;font:inherit;font-size:.88rem;border:1.5px solid var(--teal);border-radius:6px;padding:1px 4px;max-width:100%;background:#fff}
+select.ok{border-color:var(--ok);background:var(--ok-l)}select.bad{border-color:var(--bad);background:var(--bad-l)}
+#msg{font-weight:600;margin:6px 0}
+#msg.ok{color:var(--ok)}#msg.bad{color:var(--bad)}
+details{border:1px solid #dde;border-radius:9px;margin:8px 0;background:#fcfcfe}
+summary{cursor:pointer;padding:9px 12px;font-weight:700;color:var(--teal);list-style:none}
+summary::-webkit-details-marker{display:none}summary:before{content:"▸ "}details[open] summary:before{content:"▾ "}
+details div{padding:0 12px 12px}
+footer{font-size:.75rem;color:#888;text-align:center;padding:10px}
+@media (max-width:620px){.tile{grid-template-columns:40px minmax(0,1fr)}.pic{border-right:0;border-bottom:2px dashed #cfd3e0;grid-column:2}.txt{grid-column:2}.ctrl{grid-row:1/span 2}}
+</style>
+</head>
+<body>
+<header><h1>Domino: Elektrophile Addition von Brom an Ethen</h1><p>Chemie 12 Gesundheit · Kohlenwasserstoffe · AB 7 · FOS BOS Würzburg</p></header>
+<main>
+<div class="card">
+<p><b>Bringen Sie</b> die Dominosteine in die richtige Reihenfolge!</p>
+<p class="hint">Jeder Stein besteht aus einer Strukturformel (links) und einem Text (rechts). Der Text beschreibt, was als Nächstes passiert – der <b>folgende</b> Stein zeigt es dann als Strukturformel.<br>
+So verschieben Sie die Steine: Tippen Sie einen Stein an und dann einen zweiten – die beiden tauschen ihren Platz. Oder nutzen Sie die Pfeile ▲ ▼.</p>
+<div class="lvl" role="group" aria-label="Schwierigkeit">
+<button type="button" data-lvl="leicht" class="on">★ vollständiger Text</button>
+<button type="button" data-lvl="normal">★★ mit Lücken</button>
+</div>
+<p class="hint" id="lvlhint">Bei ★★ füllen Sie zusätzlich die Lücken im Text aus (Auswahlliste).</p>
+</div>
+
+<ol id="list"></ol>
+
+<div class="bar">
+<button type="button" class="main" id="check">Prüfen</button>
+<button type="button" id="shuffle">Neu mischen</button>
+</div>
+<p id="msg" aria-live="polite"></p>
+
+<div class="card">
+<details><summary>Hilfe 1</summary><div>Der erste Stein zeigt die Ausgangsstoffe: ein Ethen-Molekül und ein Brom-Molekül – noch ohne Teilladungen.</div></details>
+<details><summary>Hilfe 2</summary><div>Die Schritte in der richtigen Reihenfolge: Polarisierung → elektrophiler Angriff → Bromonium-Ion und Bromid-Ion entstehen → nukleophiler Rückseitenangriff → 1,2-Dibromethan-Molekül entsteht → Fazit: Additionsreaktion.</div></details>
+<details><summary>Lösung (erst nach eigenem Versuch öffnen!)</summary><div><button type="button" id="solve" style="font:inherit;border:0;border-radius:18px;padding:7px 14px;background:var(--purp);color:#fff;cursor:pointer">Steine richtig legen und Lücken ausfüllen</button></div></details>
+<p class="hint" style="margin-bottom:0"><a href="hilfen-7.html">← zu den gestuften Hilfen zu AB 7</a></p>
+</div>
+</main>
+<footer>M. Oster-Brandt, FOS BOS Würzburg – erstellt mit KI-Unterstützung (Claude)</footer>
+
+<script>
+// Steine in der richtigen Reihenfolge; [[Antwort]] = Lücke im Modus ★★
+const STEINE = [
+ {img:"img/DOM_AE_1.png", alt:"Ethen-Molekül und Brom-Molekül",
+  t:"<b class='h'>Polarisierung (elektrostatische Wechselwirkung)</b>Das Brom-Molekül wird durch die elektronenreiche Doppelbindung des Ethen-Moleküls polarisiert. Das heißt, die Elektronendichte im Brom-Molekül wird verschoben. Dadurch entstehen [[Teilladungen (Partialladungen)]]."},
+ {img:"img/DOM_AE_2.png", alt:"Ethen-Molekül und polarisiertes Brom-Molekül mit δ+ und δ−",
+  t:"<b class='h'>Elektrophiler Angriff</b>Das partial positiv geladene Brom-Atom ist ein [[Elektrophil]] („[[elektronenliebend]]“). Es greift die elektronenreiche Doppelbindung des Ethen-Moleküls an (elektrophiler Angriff). Hierbei wird das Brom-Molekül [[heterolytisch]] gespalten."},
+ {img:"img/DOM_AE_3.png", alt:"Elektronenpfeile: Doppelbindung greift das positiv polarisierte Brom-Atom an",
+  t:"Im Zuge des elektrophilen Angriffs entstehen ein [[cyclisches Bromonium-Ion]] und ein [[Bromid-Ion]]."},
+ {img:"img/DOM_AE_4.png", alt:"Cyclisches Bromonium-Ion und Bromid-Ion",
+  t:"<b class='h'>Nukleophiler Rückseitenangriff</b>Das [[Bromid-Ion]] ist ein Nukleophil („kernliebend“). Nukleophile sind (partial) negativ geladene Teilchen, die elektronenarme Stellen aufsuchen. Das Bromid-Ion greift ein C-Atom des Bromonium-Ions an (nukleophiler Angriff). Aus Platzgründen erfolgt der Angriff von der [[Rückseite]] ([[Rückseitenangriff]])."},
+ {img:"img/DOM_AE_5.png", alt:"Elektronenpfeile: Bromid-Ion greift von der Rückseite an",
+  t:"Unter Bildung einer zweiten C–Br-Bindung entsteht als Endprodukt ein [[1,2-Dibromethan-Molekül]]."},
+ {img:"img/DOM_AE_6.png", alt:"1,2-Dibromethan-Molekül",
+  t:"<b class='h'>Fazit</b>Bei der Reaktion von Ethen mit Brom handelt es sich um eine Additionsreaktion. Bei diesem Reaktionstyp werden zwei Moleküle unter Aufspaltung einer Mehrfachbindung zu einem Molekül vereinigt."}
+];
+const WOERTER = [...new Set(STEINE.flatMap(s => [...s.t.matchAll(/\[\[(.+?)\]\]/g)].map(m => m[1])))].sort((a,b)=>a.localeCompare(b,'de'));
+let order = [], lvl = "leicht", sel = null;
+const list = document.getElementById("list"), msg = document.getElementById("msg");
+
+function shuffle(){
+  do { order = STEINE.map((_,i)=>i).sort(()=>Math.random()-.5); } while (order.every((v,i)=>v===i));
+  sel = null; render(); msg.textContent=""; msg.className="";
+}
+function textHTML(i){
+  let n = 0;
+  return STEINE[i].t.replace(/\[\[(.+?)\]\]/g, (_, w) => {
+    if (lvl === "leicht") return w;
+    const id = `g${i}_${n++}`;
+    return `<select data-gap="${id}" data-ans="${w}" aria-label="Lücke"><option value="">…</option>${WOERTER.map(o=>`<option>${o}</option>`).join("")}</select>`;
+  });
+}
+const saved = {};
+function render(){
+  list.querySelectorAll("select").forEach(s => saved[s.dataset.gap] = s.value);
+  list.innerHTML = "";
+  order.forEach((idx, pos) => {
+    const li = document.createElement("li");
+    li.className = "tile" + (sel === pos ? " sel" : "");
+    li.dataset.pos = pos;
+    li.innerHTML = `<div class="ctrl"><button type="button" data-mv="-1" aria-label="nach oben">▲</button><span class="nr">${pos+1}</span><button type="button" data-mv="1" aria-label="nach unten">▼</button></div>
+      <div class="pic"><img src="${STEINE[idx].img}" alt="${STEINE[idx].alt}"></div><div class="txt${lvl==='normal'?' gaps':''}">${textHTML(idx)}</div>`;
+    list.appendChild(li);
+    if (pos < order.length-1){ const l=document.createElement("li"); l.className="link"; l.innerHTML="<span></span>"; list.appendChild(l); }
+  });
+  list.querySelectorAll("select").forEach(s => { if (saved[s.dataset.gap]) s.value = saved[s.dataset.gap]; });
+}
+function move(pos, d){
+  const t = pos + d; if (t < 0 || t >= order.length) return;
+  [order[pos], order[t]] = [order[t], order[pos]]; sel = null; clearMarks(); render();
+}
+function clearMarks(){ msg.textContent=""; msg.className=""; }
+list.addEventListener("click", e => {
+  const b = e.target.closest("button[data-mv]"); const tile = e.target.closest(".tile");
+  if (!tile) return;
+  const pos = +tile.dataset.pos;
+  if (b) { move(pos, +b.dataset.mv); return; }
+  if (e.target.closest("select")) return;
+  if (sel === null) { sel = pos; render(); }
+  else if (sel === pos) { sel = null; render(); }
+  else { [order[sel], order[pos]] = [order[pos], order[sel]]; sel = null; clearMarks(); render(); }
+});
+document.getElementById("check").onclick = () => {
+  let right = 0;
+  list.querySelectorAll(".tile").forEach(t => { const p=+t.dataset.pos; const ok = order[p]===p; t.classList.toggle("ok",ok); t.classList.toggle("bad",!ok); if(ok) right++; });
+  let gapsOk = 0, gaps = 0, empty = 0;
+  list.querySelectorAll("select").forEach(s => { gaps++; if(!s.value){empty++; s.className=""; return;} const ok = s.value===s.dataset.ans; s.className = ok?"ok":"bad"; if(ok) gapsOk++; });
+  const allOrder = right === order.length, allGaps = gapsOk === gaps;
+  if (allOrder && allGaps) { msg.className="ok"; msg.textContent = "Super – alles richtig! Der Mechanismus der elektrophilen Addition ist vollständig."; }
+  else {
+    msg.className="bad";
+    let t = allOrder ? "Die Reihenfolge stimmt! " : `${right} von ${order.length} Steinen liegen schon an der richtigen Stelle (grün). `;
+    if (gaps) t += allGaps ? "Alle Lücken sind richtig." : `${gapsOk} von ${gaps} Lücken sind richtig` + (empty ? ` (${empty} noch leer).` : ".");
+    msg.textContent = t;
+  }
+};
+document.getElementById("shuffle").onclick = () => { for (const k in saved) delete saved[k]; shuffle(); };
+document.querySelectorAll(".lvl button").forEach(b => b.onclick = () => {
+  document.querySelectorAll(".lvl button").forEach(x=>x.classList.toggle("on", x===b));
+  lvl = b.dataset.lvl; clearMarks(); render();
+});
+document.getElementById("solve").onclick = () => {
+  order = STEINE.map((_,i)=>i); sel = null; render();
+  list.querySelectorAll("select").forEach(s => s.value = s.dataset.ans);
+  document.getElementById("check").click();
+};
+shuffle();
+</script>
+</body>
+</html>
