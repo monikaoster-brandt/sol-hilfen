@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-14",
+ "stand": "2026-12-15",
  "autorin": "M. Oster-Brandt, FOS BOS Würzburg (erstellt mit KI-Unterstützung)",
  "einheiten": [
   {
@@ -67,6 +67,30 @@
        "art": "Pflicht",
        "titel": "Fallakte Lena – Masern in der Kita",
        "anker": "p4"
+      },
+      {
+       "code": "W1",
+       "art": "Wahl",
+       "titel": "Unterschiedliche Medikamente",
+       "anker": "w1"
+      },
+      {
+       "code": "W3",
+       "art": "Wahl",
+       "titel": "Bakterienwachstum",
+       "anker": "w3"
+      },
+      {
+       "code": "W4",
+       "art": "Wahl",
+       "titel": "Zwei Krankheiten, ein Überträger: Zecken",
+       "anker": "w4"
+      },
+      {
+       "code": "W5",
+       "art": "Wahl",
+       "titel": "Schutzkonzept für Lenas Kita",
+       "anker": "w5"
       }
      ]
     },
@@ -112,8 +136,20 @@
        "anker": "p4"
       },
       {
-       "code": "W8",
+       "code": "W3",
        "art": "Wahl",
+       "titel": "Resistenzen in zwei Populationen",
+       "anker": "w3"
+      },
+      {
+       "code": "W6",
+       "art": "Wahl",
+       "titel": "Was im Beipackzettel steht",
+       "anker": "w6"
+      },
+      {
+       "code": "W8",
+       "art": "freiwillig",
        "titel": "Viren gegen Bakterien",
        "anker": "w8"
       },
@@ -165,6 +201,24 @@
        "art": "Pflicht",
        "titel": "Fallakte Lena – Mias Knie",
        "anker": "p4"
+      },
+      {
+       "code": "W1",
+       "art": "Wahl",
+       "titel": "Lysozym gegen Bakterien",
+       "anker": "w1"
+      },
+      {
+       "code": "W2",
+       "art": "Wahl",
+       "titel": "Fieber – Freund oder Feind?",
+       "anker": "w2"
+      },
+      {
+       "code": "W4",
+       "art": "Wahl",
+       "titel": "Ein Modell für „Selbst“ und „Fremd“",
+       "anker": "w4"
       },
       {
        "code": "W6",
@@ -222,14 +276,32 @@
        "anker": "p5"
       },
       {
-       "code": "W6",
+       "code": "W1",
        "art": "Wahl",
+       "titel": "Ein Agglutinationstest",
+       "anker": "w1"
+      },
+      {
+       "code": "W2",
+       "art": "Wahl",
+       "titel": "Ohne T-Helferzellen",
+       "anker": "w2"
+      },
+      {
+       "code": "W3",
+       "art": "Wahl",
+       "titel": "Windpocken einmal – Grippe immer wieder?",
+       "anker": "w3"
+      },
+      {
+       "code": "W6",
+       "art": "freiwillig",
        "titel": "Der Magenkeim, der die Abwehr ausbremst",
        "anker": "w6"
       },
       {
        "code": "W7",
-       "art": "Wahl",
+       "art": "freiwillig",
        "titel": "Eine Zelle als Antikörperfabrik",
        "anker": "w7"
       },
@@ -277,21 +349,33 @@
        "anker": "p4"
       },
       {
+       "code": "W1",
+       "art": "Wahl",
+       "titel": "Impfstoffe im Vergleich",
+       "anker": "w1"
+      },
+      {
        "code": "W3",
        "art": "Wahl",
        "titel": "Der rostige Nagel",
        "anker": "w3"
       },
       {
-       "code": "W6",
+       "code": "W4",
        "art": "Wahl",
+       "titel": "„Masern sind doch harmlos!“",
+       "anker": "w4"
+      },
+      {
+       "code": "W6",
+       "art": "freiwillig",
        "titel": "Ein Impfstoff gegen den Magenkeim?",
        "anker": "w6"
       },
       {
        "code": "W7",
-       "art": "Vertiefung",
-       "titel": "Antikörper als Giftfähre gegen Krebs (Vertiefung)",
+       "art": "freiwillig",
+       "titel": "Antikörper als Giftfähre gegen Krebs",
        "anker": "w7"
       },
       {
@@ -338,8 +422,20 @@
        "anker": "p4"
       },
       {
-       "code": "W6",
+       "code": "W1",
        "art": "Wahl",
+       "titel": "Hyposensibilisierung",
+       "anker": "w1"
+      },
+      {
+       "code": "W2",
+       "art": "Wahl",
+       "titel": "Organtransplantation",
+       "anker": "w2"
+      },
+      {
+       "code": "W6",
+       "art": "freiwillig",
        "titel": "Zöliakie",
        "anker": "w6"
       },
