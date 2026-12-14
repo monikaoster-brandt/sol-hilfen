@@ -3,79 +3,92 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
 <title>Domino · Elektrophile Addition</title>
 <style>
-:root{--teal:#1f6f8b;--teal-l:#e6f2f6;--purp:#3b2f7a;--purp-l:#eeebf8;--ok:#1f7a4a;--ok-l:#e5f4ec;--bad:#b3261e;--bad-l:#fbeaea;--sel:#f0b429}
+:root{--teal:#1f6f8b;--teal-l:#e6f2f6;--purp:#3b2f7a;--purp-l:#eeebf8;--ok:#1f7a4a;--ok-l:#e5f4ec;--bad:#b3261e;--bad-l:#fbeaea;--gold:#f0b429}
 *{box-sizing:border-box}
 body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:#f7f7fb;color:#222;line-height:1.5}
 header{background:var(--purp);color:#fff;padding:12px 16px}header h1{margin:0;font-size:1.15rem}header p{margin:2px 0 0;font-size:.82rem;opacity:.9}
-main{max-width:900px;margin:0 auto;padding:14px}
+main{max-width:920px;margin:0 auto;padding:14px}
 .card{background:#fff;border-radius:12px;box-shadow:0 1px 4px rgba(0,0,0,.08);padding:14px;margin-bottom:14px}
 .hint{font-size:.9rem;color:#555}
-.lvl{display:flex;gap:8px;flex-wrap:wrap;margin:6px 0 2px}
-.lvl button,.bar button{font:inherit;font-weight:600;border:0;border-radius:18px;padding:7px 14px;cursor:pointer;background:var(--purp-l);color:var(--purp)}
+.lvl{display:flex;gap:8px;flex-wrap:wrap;margin:8px 0 0}
+button{font:inherit}
+.lvl button,.bar button{font-weight:600;border:0;border-radius:18px;padding:7px 14px;cursor:pointer;background:var(--purp-l);color:var(--purp)}
 .lvl button.on{background:var(--purp);color:#fff}
-.bar{display:flex;gap:8px;flex-wrap:wrap;margin:12px 0}
-.bar .main{background:var(--teal);color:#fff}
-#list{list-style:none;margin:0;padding:0}
-.tile{display:grid;grid-template-columns:44px minmax(0,1fr) minmax(0,1.15fr);align-items:stretch;background:#fff;border:2px solid #cfd3e0;border-radius:12px;margin:0 0 4px;overflow:hidden;cursor:pointer;transition:border-color .15s,box-shadow .15s;touch-action:manipulation}
-.tile.sel{border-color:var(--sel);box-shadow:0 0 0 3px rgba(240,180,41,.35)}
-.tile.ok{border-color:var(--ok);background:var(--ok-l)}
-.tile.bad{border-color:var(--bad);background:var(--bad-l)}
-.ctrl{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;background:#f1f2f7;padding:4px}
-.ctrl button{width:34px;height:34px;border:0;border-radius:8px;background:#fff;color:var(--purp);font-size:1rem;cursor:pointer;box-shadow:0 1px 2px rgba(0,0,0,.12)}
-.ctrl .nr{font-weight:700;color:#666;font-size:.85rem}
-.pic{display:flex;align-items:center;justify-content:center;padding:8px;border-right:2px dashed #cfd3e0;background:#fff}
-.pic img{max-width:100%;max-height:150px;height:auto}
-.txt{padding:10px 12px;font-size:.93rem;text-align:justify;hyphens:manual}
-.txt.gaps{text-align:left;line-height:1.9}.txt b.h{display:block;color:var(--teal);margin-bottom:2px}
-.link{height:14px;display:flex;justify-content:center}
-.link span{width:2px;background:#cfd3e0}
-select{width:auto;max-width:12.5em;font:inherit;font-size:.88rem;border:1.5px solid var(--teal);border-radius:6px;padding:1px 4px;max-width:100%;background:#fff}
-select.ok{border-color:var(--ok);background:var(--ok-l)}select.bad{border-color:var(--bad);background:var(--bad-l)}
-#msg{font-weight:600;margin:6px 0}
-#msg.ok{color:var(--ok)}#msg.bad{color:var(--bad)}
+h2.sec{font-size:1rem;color:var(--purp);margin:18px 0 8px}
+.stone{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);background:#fff;border:2px solid #b9bfd3;border-radius:14px;overflow:hidden;box-shadow:0 2px 5px rgba(0,0,0,.08);position:relative}
+.stone .pic{display:flex;align-items:center;justify-content:center;padding:8px;border-right:3px solid #b9bfd3;background:#fff}
+.stone .pic img{max-width:100%;max-height:140px;height:auto;pointer-events:none;-webkit-user-drag:none}
+.stone .txt{padding:10px 12px;font-size:.92rem;text-align:left}
+.stone .txt b.h{display:block;color:var(--teal);margin-bottom:2px}
+.chain .stone{border-color:var(--ok)}
+.chain .stone .pic{border-right-color:var(--ok)}
+.chain .stone.start{border-color:var(--teal)}
+.joint{display:flex;justify-content:flex-end;padding-right:22%;height:26px}
+.joint span{width:3px;background:var(--ok);position:relative}
+.joint span:after{content:"";position:absolute;bottom:-2px;left:-6px;border:7px solid transparent;border-top-color:var(--ok)}
+.slot{border:3px dashed var(--teal);border-radius:14px;min-height:110px;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;color:var(--teal);font-weight:600;padding:14px;background:var(--teal-l);transition:background .15s,transform .15s}
+.slot.over{background:#cfe8f1;transform:scale(1.01)}
+.pool{display:grid;gap:12px}
+.pool .stone{cursor:grab;touch-action:none;user-select:none;-webkit-user-select:none}
+.pool .stone:active{cursor:grabbing}
+.grip{position:absolute;top:6px;left:6px;background:var(--purp);color:#fff;border-radius:8px;font-size:.75rem;padding:1px 7px;font-weight:700;opacity:.85;z-index:2}
+.stone.ghost{position:fixed;z-index:50;pointer-events:none;opacity:.92;box-shadow:0 10px 25px rgba(0,0,0,.25);transform:rotate(-1.5deg);margin:0}
+.placeholder{opacity:.25}
+.shake{animation:sh .45s}
+@keyframes sh{0%,100%{transform:translateX(0)}20%{transform:translateX(-10px)}40%{transform:translateX(10px)}60%{transform:translateX(-7px)}80%{transform:translateX(6px)}}
+.flash{animation:fl 1.2s}
+@keyframes fl{0%{box-shadow:0 0 0 7px rgba(31,122,74,.45)}100%{box-shadow:0 2px 5px rgba(0,0,0,.08)}}
+#fb{position:sticky;bottom:8px;z-index:20;margin:14px 0 0;padding:10px 14px;border-radius:12px;font-weight:600;display:none}
+#fb.ok{display:block;background:var(--ok-l);color:var(--ok);border:2px solid var(--ok)}
+#fb.bad{display:block;background:var(--bad-l);color:var(--bad);border:2px solid var(--bad)}
+#fb.info{display:block;background:var(--purp-l);color:var(--purp);border:2px solid var(--purp)}
+.gap{display:inline-block;min-width:7.5em;padding:0 6px;margin:2px 1px;border-bottom:2px solid var(--teal);background:var(--teal-l);border-radius:5px;color:var(--teal);font-weight:600;text-align:center;line-height:1.6;cursor:pointer}
+.gap.over{background:#cfe8f1;outline:2px solid var(--teal)}
+.gap.ok{background:var(--ok-l);border-color:var(--ok);color:var(--ok);cursor:default}
+.bank{display:flex;flex-wrap:wrap;gap:8px;position:sticky;top:0;z-index:15;background:#fff;padding:10px;border-radius:12px;box-shadow:0 2px 8px rgba(0,0,0,.12);margin-bottom:12px}
+.chip{background:var(--purp);color:#fff;border-radius:16px;padding:5px 12px;font-weight:600;font-size:.9rem;cursor:grab;touch-action:none;user-select:none;-webkit-user-select:none}
+.chip.sel{outline:3px solid var(--gold)}
+.chip.used{display:none}
+.chip.ghost{position:fixed;z-index:60;pointer-events:none;box-shadow:0 6px 16px rgba(0,0,0,.3)}
 details{border:1px solid #dde;border-radius:9px;margin:8px 0;background:#fcfcfe}
 summary{cursor:pointer;padding:9px 12px;font-weight:700;color:var(--teal);list-style:none}
 summary::-webkit-details-marker{display:none}summary:before{content:"▸ "}details[open] summary:before{content:"▾ "}
 details div{padding:0 12px 12px}
 footer{font-size:.75rem;color:#888;text-align:center;padding:10px}
-@media (max-width:620px){.tile{grid-template-columns:40px minmax(0,1fr)}.pic{border-right:0;border-bottom:2px dashed #cfd3e0;grid-column:2}.txt{grid-column:2}.ctrl{grid-row:1/span 2}}
+@media (max-width:640px){.stone{grid-template-columns:1fr}.stone .pic{border-right:0;border-bottom:3px solid #b9bfd3}.chain .stone .pic{border-bottom-color:var(--ok)}.stone .pic img{max-height:120px}.joint{justify-content:center;padding-right:0}}
 </style>
 </head>
 <body>
 <header><h1>Domino: Elektrophile Addition von Brom an Ethen</h1><p>Chemie 12 Gesundheit · Kohlenwasserstoffe · AB 7 · FOS BOS Würzburg</p></header>
 <main>
 <div class="card">
-<p><b>Bringen Sie</b> die Dominosteine in die richtige Reihenfolge!</p>
-<p class="hint">Jeder Stein besteht aus einer Strukturformel (links) und einem Text (rechts). Der Text beschreibt, was als Nächstes passiert – der <b>folgende</b> Stein zeigt es dann als Strukturformel.<br>
-So verschieben Sie die Steine: Tippen Sie einen Stein an und dann einen zweiten – die beiden tauschen ihren Platz. Oder nutzen Sie die Pfeile ▲ ▼.</p>
+<p style="margin-top:0"><b>Legen Sie</b> die Dominokette zum Mechanismus der elektrophilen Addition!</p>
+<p class="hint" style="margin-bottom:0">Der erste Stein liegt schon. Lesen Sie seinen <b>Text</b> – er beschreibt, was als Nächstes passiert. Suchen Sie unten den Stein, dessen <b>Strukturformel</b> genau das zeigt, und <b>ziehen</b> Sie ihn in das gestrichelte Feld. Passt er, wird er angelegt. Passt er nicht, springt er zurück und Sie bekommen einen Tipp.</p>
 <div class="lvl" role="group" aria-label="Schwierigkeit">
 <button type="button" data-lvl="leicht" class="on">★ vollständiger Text</button>
-<button type="button" data-lvl="normal">★★ mit Lücken</button>
+<button type="button" data-lvl="normal">★★ danach Lücken füllen</button>
 </div>
-<p class="hint" id="lvlhint">Bei ★★ füllen Sie zusätzlich die Lücken im Text aus (Auswahlliste).</p>
 </div>
 
-<ol id="list"></ol>
+<div id="bankwrap"></div>
+<h2 class="sec">Ihre Dominokette</h2>
+<div class="chain" id="chain"></div>
+<h2 class="sec" id="poolh">Übrige Dominosteine – ziehen Sie den passenden Stein nach oben</h2>
+<div class="pool" id="pool"></div>
+<div id="fb" aria-live="polite"></div>
 
-<div class="bar">
-<button type="button" class="main" id="check">Prüfen</button>
-<button type="button" id="shuffle">Neu mischen</button>
-</div>
-<p id="msg" aria-live="polite"></p>
-
-<div class="card">
-<details><summary>Hilfe 1</summary><div>Der erste Stein zeigt die Ausgangsstoffe: ein Ethen-Molekül und ein Brom-Molekül – noch ohne Teilladungen.</div></details>
-<details><summary>Hilfe 2</summary><div>Die Schritte in der richtigen Reihenfolge: Polarisierung → elektrophiler Angriff → Bromonium-Ion und Bromid-Ion entstehen → nukleophiler Rückseitenangriff → 1,2-Dibromethan-Molekül entsteht → Fazit: Additionsreaktion.</div></details>
-<details><summary>Lösung (erst nach eigenem Versuch öffnen!)</summary><div><button type="button" id="solve" style="font:inherit;border:0;border-radius:18px;padding:7px 14px;background:var(--purp);color:#fff;cursor:pointer">Steine richtig legen und Lücken ausfüllen</button></div></details>
+<div class="card" style="margin-top:16px">
+<div class="bar"><button type="button" id="restart">Neu starten</button></div>
+<details><summary>Lösung (erst nach eigenem Versuch öffnen!)</summary><div>Reihenfolge: Ausgangsstoffe → Polarisierung (Teilladungen) → elektrophiler Angriff (Elektronenpfeile) → Bromonium-Ion und Bromid-Ion → nukleophiler Rückseitenangriff (Elektronenpfeile) → 1,2-Dibromethan-Molekül.<br><button type="button" id="solve" style="margin-top:8px;border:0;border-radius:18px;padding:7px 14px;background:var(--purp);color:#fff;cursor:pointer">Kette automatisch legen</button></div></details>
 <p class="hint" style="margin-bottom:0"><a href="hilfen-7.html">← zu den gestuften Hilfen zu AB 7</a></p>
 </div>
 </main>
-<footer>M. Oster-Brandt, FOS BOS Würzburg – erstellt mit KI-Unterstützung (Claude)</footer>
+<footer>M. Oster-Brandt, FOS BOS Würzburg – erstellt mit KI-Unterstützung (Claude) · Strukturformeln: eigene Darstellung</footer>
 
 <script>
-// Steine in der richtigen Reihenfolge; [[Antwort]] = Lücke im Modus ★★
 const STEINE = [
  {img:"img/DOM_AE_1.png", alt:"Ethen-Molekül und Brom-Molekül",
   t:"<b class='h'>Polarisierung (elektrostatische Wechselwirkung)</b>Das Brom-Molekül wird durch die elektronenreiche Doppelbindung des Ethen-Moleküls polarisiert. Das heißt, die Elektronendichte im Brom-Molekül wird verschoben. Dadurch entstehen [[Teilladungen (Partialladungen)]]."},
@@ -90,77 +103,167 @@ const STEINE = [
  {img:"img/DOM_AE_6.png", alt:"1,2-Dibromethan-Molekül",
   t:"<b class='h'>Fazit</b>Bei der Reaktion von Ethen mit Brom handelt es sich um eine Additionsreaktion. Bei diesem Reaktionstyp werden zwei Moleküle unter Aufspaltung einer Mehrfachbindung zu einem Molekül vereinigt."}
 ];
-const WOERTER = [...new Set(STEINE.flatMap(s => [...s.t.matchAll(/\[\[(.+?)\]\]/g)].map(m => m[1])))].sort((a,b)=>a.localeCompare(b,'de'));
-let order = [], lvl = "leicht", sel = null;
-const list = document.getElementById("list"), msg = document.getElementById("msg");
+const TIPP = {
+ 1:"Noch nicht. Der Text darüber beschreibt die Polarisierung: Gesucht ist ein Bild, in dem das Brom-Molekül Teilladungen (δ+ und δ−) trägt – aber noch ohne Pfeile.",
+ 2:"Noch nicht. Jetzt folgt der elektrophile Angriff: Gesucht ist ein Bild mit Elektronenpfeilen von der Doppelbindung zum positiv polarisierten Brom-Atom.",
+ 3:"Noch nicht. Der Text nennt die beiden neuen Teilchen: Gesucht ist das Bild mit einem cyclischen Bromonium-Ion und einem Bromid-Ion.",
+ 4:"Noch nicht. Jetzt greift das Bromid-Ion von der Rückseite an: Gesucht ist ein Bild mit Elektronenpfeilen vom Bromid-Ion zum C-Atom.",
+ 5:"Noch nicht. Gesucht ist das Endprodukt: ein 1,2-Dibromethan-Molekül ohne Ladungen."
+};
+let lvl = "leicht", placed = [0], fails = 0, pool = [];
+const chain = document.getElementById("chain"), poolEl = document.getElementById("pool"), fb = document.getElementById("fb"), bankwrap = document.getElementById("bankwrap");
+const filled = {};
 
-function shuffle(){
-  do { order = STEINE.map((_,i)=>i).sort(()=>Math.random()-.5); } while (order.every((v,i)=>v===i));
-  sel = null; render(); msg.textContent=""; msg.className="";
-}
-function textHTML(i){
+function say(cls, t){ fb.className = cls; fb.textContent = t; }
+function txt(i, withGaps){
   let n = 0;
   return STEINE[i].t.replace(/\[\[(.+?)\]\]/g, (_, w) => {
-    if (lvl === "leicht") return w;
     const id = `g${i}_${n++}`;
-    return `<select data-gap="${id}" data-ans="${w}" aria-label="Lücke"><option value="">…</option>${WOERTER.map(o=>`<option>${o}</option>`).join("")}</select>`;
+    if (!withGaps) return w;
+    if (filled[id]) return `<span class="gap ok">${w}</span>`;
+    return `<span class="gap" data-gap="${id}" data-ans="${w}">&nbsp;</span>`;
   });
 }
-const saved = {};
+function stoneHTML(i, gaps){ return `<div class="pic"><img src="${STEINE[i].img}" alt="${STEINE[i].alt}" draggable="false"></div><div class="txt">${txt(i, gaps)}</div>`; }
+const gapMode = () => lvl === "normal" && placed.length === STEINE.length;
+
 function render(){
-  list.querySelectorAll("select").forEach(s => saved[s.dataset.gap] = s.value);
-  list.innerHTML = "";
-  order.forEach((idx, pos) => {
-    const li = document.createElement("li");
-    li.className = "tile" + (sel === pos ? " sel" : "");
-    li.dataset.pos = pos;
-    li.innerHTML = `<div class="ctrl"><button type="button" data-mv="-1" aria-label="nach oben">▲</button><span class="nr">${pos+1}</span><button type="button" data-mv="1" aria-label="nach unten">▼</button></div>
-      <div class="pic"><img src="${STEINE[idx].img}" alt="${STEINE[idx].alt}"></div><div class="txt${lvl==='normal'?' gaps':''}">${textHTML(idx)}</div>`;
-    list.appendChild(li);
-    if (pos < order.length-1){ const l=document.createElement("li"); l.className="link"; l.innerHTML="<span></span>"; list.appendChild(l); }
+  chain.innerHTML = "";
+  placed.forEach((i, k) => {
+    const s = document.createElement("div"); s.className = "stone" + (k === 0 ? " start" : ""); s.innerHTML = stoneHTML(i, gapMode());
+    if (k === 0) s.insertAdjacentHTML("afterbegin", '<span class="grip" style="background:var(--teal)">Start</span>');
+    chain.appendChild(s);
+    if (k < STEINE.length - 1) { const j = document.createElement("div"); j.className = "joint"; j.innerHTML = "<span></span>"; chain.appendChild(j); }
   });
-  list.querySelectorAll("select").forEach(s => { if (saved[s.dataset.gap]) s.value = saved[s.dataset.gap]; });
-}
-function move(pos, d){
-  const t = pos + d; if (t < 0 || t >= order.length) return;
-  [order[pos], order[t]] = [order[t], order[pos]]; sel = null; clearMarks(); render();
-}
-function clearMarks(){ msg.textContent=""; msg.className=""; }
-list.addEventListener("click", e => {
-  const b = e.target.closest("button[data-mv]"); const tile = e.target.closest(".tile");
-  if (!tile) return;
-  const pos = +tile.dataset.pos;
-  if (b) { move(pos, +b.dataset.mv); return; }
-  if (e.target.closest("select")) return;
-  if (sel === null) { sel = pos; render(); }
-  else if (sel === pos) { sel = null; render(); }
-  else { [order[sel], order[pos]] = [order[pos], order[sel]]; sel = null; clearMarks(); render(); }
-});
-document.getElementById("check").onclick = () => {
-  let right = 0;
-  list.querySelectorAll(".tile").forEach(t => { const p=+t.dataset.pos; const ok = order[p]===p; t.classList.toggle("ok",ok); t.classList.toggle("bad",!ok); if(ok) right++; });
-  let gapsOk = 0, gaps = 0, empty = 0;
-  list.querySelectorAll("select").forEach(s => { gaps++; if(!s.value){empty++; s.className=""; return;} const ok = s.value===s.dataset.ans; s.className = ok?"ok":"bad"; if(ok) gapsOk++; });
-  const allOrder = right === order.length, allGaps = gapsOk === gaps;
-  if (allOrder && allGaps) { msg.className="ok"; msg.textContent = "Super – alles richtig! Der Mechanismus der elektrophilen Addition ist vollständig."; }
-  else {
-    msg.className="bad";
-    let t = allOrder ? "Die Reihenfolge stimmt! " : `${right} von ${order.length} Steinen liegen schon an der richtigen Stelle (grün). `;
-    if (gaps) t += allGaps ? "Alle Lücken sind richtig." : `${gapsOk} von ${gaps} Lücken sind richtig` + (empty ? ` (${empty} noch leer).` : ".");
-    msg.textContent = t;
+  if (placed.length < STEINE.length) {
+    const sl = document.createElement("div"); sl.className = "slot"; sl.id = "slot";
+    sl.innerHTML = "<span>⬇ Nächsten Stein hierher ziehen</span><small style='font-weight:400'>Welche Strukturformel zeigt, was der Text darüber beschreibt?</small>";
+    chain.appendChild(sl);
   }
-};
-document.getElementById("shuffle").onclick = () => { for (const k in saved) delete saved[k]; shuffle(); };
-document.querySelectorAll(".lvl button").forEach(b => b.onclick = () => {
-  document.querySelectorAll(".lvl button").forEach(x=>x.classList.toggle("on", x===b));
-  lvl = b.dataset.lvl; clearMarks(); render();
+  poolEl.innerHTML = "";
+  pool.forEach(i => {
+    const s = document.createElement("div"); s.className = "stone"; s.dataset.i = i;
+    s.innerHTML = '<span class="grip">⠿ ziehen</span>' + stoneHTML(i, false);
+    poolEl.appendChild(s);
+  });
+  document.getElementById("poolh").style.display = pool.length ? "" : "none";
+  bankwrap.innerHTML = "";
+  if (gapMode()) buildBank();
+}
+
+/* Ziehen mit Maus, Finger oder Stift */
+let drag = null, autoS = 0;
+function startDrag(e, el, kind){
+  e.preventDefault();
+  const r = el.getBoundingClientRect();
+  const g = el.cloneNode(true); g.classList.add("ghost"); g.classList.remove("shake", "sel");
+  g.style.width = r.width + "px"; g.style.left = r.left + "px"; g.style.top = r.top + "px";
+  document.body.appendChild(g); el.classList.add("placeholder");
+  drag = { el, g, kind, dx: e.clientX - r.left, dy: e.clientY - r.top, x0: e.clientX, y0: e.clientY, moved: false };
+}
+function target(x, y){
+  if (!drag) return null;
+  if (drag.kind === "stone") {
+    const sl = document.getElementById("slot"); if (!sl) return null;
+    const r = sl.getBoundingClientRect(), pad = 40;
+    return (x > r.left - pad && x < r.right + pad && y > r.top - pad && y < r.bottom + pad) ? sl : null;
+  }
+  const el = document.elementFromPoint(x, y); return el ? el.closest(".gap[data-ans]") : null;
+}
+document.addEventListener("pointermove", e => {
+  if (!drag) return;
+  e.preventDefault();
+  if (Math.abs(e.clientX - drag.x0) + Math.abs(e.clientY - drag.y0) > 8) drag.moved = true;
+  drag.g.style.left = (e.clientX - drag.dx) + "px"; drag.g.style.top = (e.clientY - drag.dy) + "px";
+  document.querySelectorAll(".over").forEach(o => o.classList.remove("over"));
+  const t = target(e.clientX, e.clientY); if (t) t.classList.add("over");
+  const h = window.innerHeight; autoS = e.clientY < 90 ? -16 : (e.clientY > h - 90 ? 16 : 0);
+}, { passive: false });
+setInterval(() => { if (drag && autoS) window.scrollBy(0, autoS); }, 16);
+function endDrag(e){
+  if (!drag) return;
+  const d = drag;
+  const t = d.moved ? target(e.clientX, e.clientY) : null;
+  drag = null; autoS = 0;
+  document.querySelectorAll(".over").forEach(o => o.classList.remove("over"));
+  d.g.remove(); d.el.classList.remove("placeholder");
+  if (!d.moved) { tapSelect(d); return; }
+  if (!t) { if (d.kind === "stone") say("info", "Ziehen Sie den Stein bis in das gestrichelte Feld unter der Kette."); return; }
+  if (d.kind === "stone") tryStone(+d.el.dataset.i, d.el); else tryGap(t, d.el);
+}
+document.addEventListener("pointerup", endDrag);
+document.addEventListener("pointercancel", endDrag);
+poolEl.addEventListener("pointerdown", e => { const s = e.target.closest(".stone"); if (s && e.button === 0) startDrag(e, s, "stone"); });
+
+let selChip = null;
+function tapSelect(d){
+  if (d.kind === "stone") { tryStone(+d.el.dataset.i, d.el); return; }
+  document.querySelectorAll(".chip.sel").forEach(c => c.classList.remove("sel"));
+  selChip = d.el; d.el.classList.add("sel");
+  say("info", "Begriff gewählt – jetzt auf die passende Lücke tippen (oder den Begriff direkt hineinziehen).");
+}
+
+function tryStone(i, el){
+  const need = placed.length;
+  if (i === need) {
+    placed.push(i); pool = pool.filter(x => x !== i); render();
+    const st = chain.querySelectorAll(".stone"), last = st[st.length - 1]; last.classList.add("flash");
+    if (placed.length === STEINE.length) {
+      if (lvl === "normal") { say("ok", "Kette vollständig! Ziehen Sie jetzt die Begriffe in die Lücken – oder tippen Sie erst einen Begriff und dann die Lücke an."); window.scrollTo({ top: 0, behavior: "smooth" }); }
+      else say("ok", fails ? `Geschafft – die Kette ist vollständig! (${fails} Fehlversuch${fails > 1 ? "e" : ""})` : "Geschafft – die Kette ist vollständig, ganz ohne Fehlversuch!");
+    } else {
+      say("ok", "Passt! Lesen Sie jetzt den Text dieses Steins: Was passiert als Nächstes?");
+      last.scrollIntoView({ behavior: "smooth", block: "center" });
+    }
+  } else {
+    fails++;
+    el.classList.remove("shake"); void el.offsetWidth; el.classList.add("shake");
+    say("bad", TIPP[need] || "Dieser Stein passt hier noch nicht.");
+  }
+}
+
+function buildBank(){
+  const words = [...chain.querySelectorAll(".gap[data-ans]")].map(g => g.dataset.ans);
+  if (!words.length) { say("ok", "Super – Kette gelegt und alle Lücken richtig gefüllt!"); return; }
+  words.sort(() => Math.random() - .5);
+  const b = document.createElement("div"); b.className = "bank";
+  b.innerHTML = '<div style="width:100%;font-size:.85rem;color:#555;font-weight:600">Begriffe – in die Lücken ziehen:</div>' + words.map(w => `<span class="chip">${w}</span>`).join("");
+  bankwrap.appendChild(b);
+  b.addEventListener("pointerdown", e => { const c = e.target.closest(".chip"); if (c && e.button === 0) startDrag(e, c, "chip"); });
+}
+chain.addEventListener("click", e => {
+  const g = e.target.closest(".gap[data-ans]"); if (!g) return;
+  if (!selChip) { say("info", "Tippen Sie zuerst oben auf einen Begriff."); return; }
+  tryGap(g, selChip);
 });
+function tryGap(g, chip){
+  if (chip.textContent === g.dataset.ans) {
+    filled[g.dataset.gap] = true; g.classList.add("ok"); g.textContent = g.dataset.ans; g.removeAttribute("data-ans");
+    chip.classList.add("used"); chip.classList.remove("sel"); selChip = null;
+    const rest = chain.querySelectorAll(".gap[data-ans]").length;
+    say("ok", rest ? `Richtig! Noch ${rest} Lücke${rest > 1 ? "n" : ""}.` : "Super – Kette gelegt und alle Lücken richtig gefüllt!");
+    if (!rest) bankwrap.innerHTML = "";
+  } else {
+    g.classList.remove("shake"); void g.offsetWidth; g.classList.add("shake");
+    say("bad", `„${chip.textContent}“ passt hier nicht. Lesen Sie den ganzen Satz noch einmal.`);
+  }
+}
+
+function start(){
+  placed = [0]; fails = 0; selChip = null; for (const k in filled) delete filled[k];
+  do { pool = [1, 2, 3, 4, 5].sort(() => Math.random() - .5); } while (pool[0] === 1);
+  fb.className = ""; render();
+}
+document.querySelectorAll(".lvl button").forEach(b => b.onclick = () => {
+  document.querySelectorAll(".lvl button").forEach(x => x.classList.toggle("on", x === b)); lvl = b.dataset.lvl; start();
+});
+document.getElementById("restart").onclick = start;
 document.getElementById("solve").onclick = () => {
-  order = STEINE.map((_,i)=>i); sel = null; render();
-  list.querySelectorAll("select").forEach(s => s.value = s.dataset.ans);
-  document.getElementById("check").click();
+  placed = [0, 1, 2, 3, 4, 5]; pool = [];
+  STEINE.forEach((s, i) => { let n = 0; s.t.replace(/\[\[(.+?)\]\]/g, () => { filled[`g${i}_${n++}`] = true; }); });
+  render(); say("info", "Lösung: So liegt die vollständige Kette.");
 };
-shuffle();
+start();
 </script>
 </body>
 </html>
