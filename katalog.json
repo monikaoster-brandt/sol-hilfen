@@ -2916,6 +2916,12 @@
        "anker": "a5"
       },
       {
+       "code": "Domino",
+       "art": "Domino",
+       "titel": "Mechanismus digital (Domino)",
+       "anker": "domino"
+      },
+      {
        "code": "A6",
        "art": "Pflicht",
        "titel": "Kettenreaktion",
