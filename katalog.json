@@ -8171,6 +8171,142 @@
      ]
     }
    ]
+  },
+  {
+   "art": "Unterricht",
+   "fach": "Biologie",
+   "id": "oekologie-13gh",
+   "jgst": "13",
+   "klasse": "FOS/BOS 13 Gesundheit",
+   "lehrplan": "LB 3 · Ökologie",
+   "module": [
+    {
+     "aufgaben": [
+      {
+       "anker": "a1",
+       "art": "Aufgabe",
+       "code": "1",
+       "titel": "Vermutung"
+      },
+      {
+       "anker": "a2",
+       "art": "Aufgabe",
+       "code": "2",
+       "titel": "Van Helmonts Weidenversuch"
+      },
+      {
+       "anker": "a3",
+       "art": "Aufgabe",
+       "code": "3",
+       "titel": "Die Summenformelgleichung"
+      },
+      {
+       "anker": "a4",
+       "art": "Aufgabe",
+       "code": "4",
+       "titel": "Autotroph oder heterotroph?"
+      },
+      {
+       "anker": "a5",
+       "art": "Aufgabe",
+       "code": "5",
+       "titel": "Ohne Fotosynthese kein Löwe"
+      },
+      {
+       "anker": "a6",
+       "art": "Aufgabe",
+       "code": "6",
+       "titel": "Zurück zum Einstieg"
+      },
+      {
+       "anker": "a7",
+       "art": "Aufgabe",
+       "code": "7",
+       "titel": "Versuch: Bläschenzählmethode"
+      },
+      {
+       "anker": "a8",
+       "art": "Aufgabe",
+       "code": "8",
+       "titel": "Messwerte darstellen"
+      },
+      {
+       "anker": "a9",
+       "art": "Aufgabe",
+       "code": "9",
+       "titel": "Drei Außenfaktoren"
+      },
+      {
+       "anker": "a10",
+       "art": "Aufgabe",
+       "code": "10",
+       "titel": "Der begrenzende Faktor"
+      },
+      {
+       "anker": "a11",
+       "art": "Aufgabe",
+       "code": "11",
+       "titel": "CO₂ im Gewächshaus"
+      },
+      {
+       "anker": "a12",
+       "art": "Aufgabe",
+       "code": "12",
+       "titel": "Abiotisch oder biotisch?"
+      },
+      {
+       "anker": "a13",
+       "art": "Aufgabe",
+       "code": "13",
+       "titel": "Die Toleranzkurve"
+      },
+      {
+       "anker": "a14",
+       "art": "Aufgabe",
+       "code": "14",
+       "titel": "Bachforelle und Karpfen"
+      },
+      {
+       "anker": "a15",
+       "art": "Aufgabe",
+       "code": "15",
+       "titel": "Heiße Sommer im Forellenbach"
+      },
+      {
+       "anker": "a16",
+       "art": "Aufgabe",
+       "code": "16",
+       "titel": "Leben an extremen Standorten"
+      },
+      {
+       "anker": "a17",
+       "art": "Aufgabe",
+       "code": "17",
+       "titel": "Flechten verraten die Luftqualität"
+      },
+      {
+       "anker": "a18",
+       "art": "Aufgabe",
+       "code": "18",
+       "titel": "Was der Garten verrät"
+      },
+      {
+       "anker": "a19",
+       "art": "Aufgabe",
+       "code": "19",
+       "titel": "Unsere Gärtnerei"
+      }
+     ],
+     "nr": 1,
+     "titel": "Fotosynthese und abiotische Umweltfaktoren",
+     "url": "oekologie-13gh/hilfen-oekologie13-h1.html"
+    }
+   ],
+   "schulart": "FOS/BOS",
+   "schuljahr": "2026/27",
+   "thema": "Ökologie",
+   "titel": "Ökologie (regulärer Unterricht, Gesundheit)",
+   "zweig": "Gesundheit"
   }
  ]
 }
