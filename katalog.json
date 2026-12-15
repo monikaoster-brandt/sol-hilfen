@@ -8742,6 +8742,390 @@
    "thema": "Ökologie",
    "titel": "Ökologie (regulärer Unterricht, Gesundheit)",
    "zweig": "Gesundheit"
+  },
+  {
+   "id": "molekulargenetik-bos12",
+   "fach": "Biologie",
+   "schulart": "BOS",
+   "jgst": "12",
+   "zweig": "Gesundheit",
+   "klasse": "BOS 12U",
+   "schuljahr": "2026/27",
+   "lehrplan": "LB 2 · Genetik",
+   "thema": "Molekulargenetik",
+   "art": "Unterricht",
+   "titel": "Molekulargenetik: DNA, Proteinbiosynthese, Mutationen, PCR",
+   "module": [
+    {
+     "nr": 1,
+     "titel": "DNA – Bau und Verdopplung",
+     "url": "molekulargenetik-12/hilfen-molekulargenetik-h1.html",
+     "aufgaben": [
+      {
+       "code": "1",
+       "art": "Aufgabe",
+       "titel": "Vermutung",
+       "anker": "a1"
+      },
+      {
+       "code": "2",
+       "art": "Aufgabe",
+       "titel": "Das Nukleotid",
+       "anker": "a2"
+      },
+      {
+       "code": "3",
+       "art": "Aufgabe",
+       "titel": "Die Chargaff-Regel",
+       "anker": "a3"
+      },
+      {
+       "code": "4",
+       "art": "Aufgabe",
+       "titel": "Der komplementäre Strang",
+       "anker": "a4"
+      },
+      {
+       "code": "5",
+       "art": "Aufgabe",
+       "titel": "Stabile DNA",
+       "anker": "a5"
+      },
+      {
+       "code": "6",
+       "art": "Aufgabe",
+       "titel": "Zurück zum Einstieg",
+       "anker": "a6"
+      },
+      {
+       "code": "7",
+       "art": "Aufgabe",
+       "titel": "Hypothesen aufstellen",
+       "anker": "a7"
+      },
+      {
+       "code": "8",
+       "art": "Aufgabe",
+       "titel": "Warum Bakterien?",
+       "anker": "a8"
+      },
+      {
+       "code": "9",
+       "art": "Aufgabe",
+       "titel": "Vorhersage",
+       "anker": "a9"
+      },
+      {
+       "code": "10",
+       "art": "Aufgabe",
+       "titel": "Das Ergebnis",
+       "anker": "a10"
+      },
+      {
+       "code": "11",
+       "art": "Aufgabe",
+       "titel": "Weitergedacht",
+       "anker": "a11"
+      },
+      {
+       "code": "12",
+       "art": "Aufgabe",
+       "titel": "Vermutung",
+       "anker": "a12"
+      },
+      {
+       "code": "13",
+       "art": "Aufgabe",
+       "titel": "Die Enzyme der Replikation",
+       "anker": "a13"
+      },
+      {
+       "code": "14",
+       "art": "Aufgabe",
+       "titel": "Leitstrang und Folgestrang",
+       "anker": "a14"
+      },
+      {
+       "code": "15",
+       "art": "Aufgabe",
+       "titel": "Lücken schließen",
+       "anker": "a15"
+      },
+      {
+       "code": "16",
+       "art": "Aufgabe",
+       "titel": "Energie für die Replikation",
+       "anker": "a16"
+      },
+      {
+       "code": "17",
+       "art": "Aufgabe",
+       "titel": "Zurück zum Einstieg",
+       "anker": "a17"
+      },
+      {
+       "code": "18",
+       "art": "Aufgabe",
+       "titel": "Vermutung",
+       "anker": "a18"
+      },
+      {
+       "code": "19",
+       "art": "Aufgabe",
+       "titel": "Versuch durchführen",
+       "anker": "a19"
+      },
+      {
+       "code": "20",
+       "art": "Aufgabe",
+       "titel": "Was passiert bei welchem Schritt?",
+       "anker": "a20"
+      },
+      {
+       "code": "21",
+       "art": "Aufgabe",
+       "titel": "Doppelhelix sichtbar?",
+       "anker": "a21"
+      }
+     ]
+    },
+    {
+     "nr": 2,
+     "titel": "Proteinbiosynthese",
+     "url": "molekulargenetik-12/hilfen-molekulargenetik-h2.html",
+     "aufgaben": [
+      {
+       "code": "18",
+       "art": "Aufgabe",
+       "titel": "Die Bibliothek",
+       "anker": "a18"
+      },
+      {
+       "code": "19",
+       "art": "Aufgabe",
+       "titel": "Vom Modell zur Zelle",
+       "anker": "a19"
+      },
+      {
+       "code": "20",
+       "art": "Aufgabe",
+       "titel": "DNA und RNA",
+       "anker": "a20"
+      },
+      {
+       "code": "21",
+       "art": "Aufgabe",
+       "titel": "Proteine – die Werkzeuge der Zelle",
+       "anker": "a21"
+      },
+      {
+       "code": "22",
+       "art": "Aufgabe",
+       "titel": "Warum der Umweg?",
+       "anker": "a22"
+      },
+      {
+       "code": "23",
+       "art": "Aufgabe",
+       "titel": "Vermutung",
+       "anker": "a23"
+      },
+      {
+       "code": "24",
+       "art": "Aufgabe",
+       "titel": "Ablauf der Transkription",
+       "anker": "a24"
+      },
+      {
+       "code": "25",
+       "art": "Aufgabe",
+       "titel": "Eine mRNA bilden",
+       "anker": "a25"
+      },
+      {
+       "code": "26",
+       "art": "Aufgabe",
+       "titel": "Replikation und Transkription",
+       "anker": "a26"
+      },
+      {
+       "code": "27",
+       "art": "Aufgabe",
+       "titel": "Zurück zum Einstieg",
+       "anker": "a27"
+      },
+      {
+       "code": "28",
+       "art": "Aufgabe",
+       "titel": "Wie viele Buchstaben pro Wort?",
+       "anker": "a28"
+      },
+      {
+       "code": "29",
+       "art": "Aufgabe",
+       "titel": "Die Code-Sonne lesen",
+       "anker": "a29"
+      },
+      {
+       "code": "30",
+       "art": "Aufgabe",
+       "titel": "Das Albumin-Gen",
+       "anker": "a30"
+      },
+      {
+       "code": "31",
+       "art": "Aufgabe",
+       "titel": "Eigenschaften des Codes",
+       "anker": "a31"
+      },
+      {
+       "code": "32",
+       "art": "Aufgabe",
+       "titel": "Die dritte Base",
+       "anker": "a32"
+      },
+      {
+       "code": "33",
+       "art": "Aufgabe",
+       "titel": "Vermutung",
+       "anker": "a33"
+      },
+      {
+       "code": "34",
+       "art": "Aufgabe",
+       "titel": "Die tRNA",
+       "anker": "a34"
+      },
+      {
+       "code": "35",
+       "art": "Aufgabe",
+       "titel": "Ablauf der Translation",
+       "anker": "a35"
+      },
+      {
+       "code": "36",
+       "art": "Aufgabe",
+       "titel": "Von der DNA zum Peptid",
+       "anker": "a36"
+      },
+      {
+       "code": "37",
+       "art": "Aufgabe",
+       "titel": "Zurück zum Einstieg",
+       "anker": "a37"
+      },
+      {
+       "code": "38",
+       "art": "Aufgabe",
+       "titel": "Weitergedacht",
+       "anker": "a38"
+      }
+     ]
+    },
+    {
+     "nr": 3,
+     "titel": "Genmutationen, PCR und Gelelektrophorese",
+     "url": "molekulargenetik-12/hilfen-molekulargenetik-h3.html",
+     "aufgaben": [
+      {
+       "code": "35",
+       "art": "Aufgabe",
+       "titel": "Vermutung",
+       "anker": "a35"
+      },
+      {
+       "code": "36",
+       "art": "Aufgabe",
+       "titel": "Das Wortmodell",
+       "anker": "a36"
+      },
+      {
+       "code": "37",
+       "art": "Aufgabe",
+       "titel": "Wirkung von Genmutationen",
+       "anker": "a37"
+      },
+      {
+       "code": "38",
+       "art": "Aufgabe",
+       "titel": "Sichelzellanämie",
+       "anker": "a38"
+      },
+      {
+       "code": "39",
+       "art": "Aufgabe",
+       "titel": "Mutagene",
+       "anker": "a39"
+      },
+      {
+       "code": "40",
+       "art": "Aufgabe",
+       "titel": "Mutationen bewerten",
+       "anker": "a40"
+      },
+      {
+       "code": "41",
+       "art": "Aufgabe",
+       "titel": "Vermutung",
+       "anker": "a41"
+      },
+      {
+       "code": "42",
+       "art": "Aufgabe",
+       "titel": "Die PCR",
+       "anker": "a42"
+      },
+      {
+       "code": "43",
+       "art": "Aufgabe",
+       "titel": "Eine Kettenreaktion",
+       "anker": "a43"
+      },
+      {
+       "code": "44",
+       "art": "Aufgabe",
+       "titel": "Die Gelelektrophorese",
+       "anker": "a44"
+      },
+      {
+       "code": "45",
+       "art": "Aufgabe",
+       "titel": "Ein Vaterschaftstest",
+       "anker": "a45"
+      },
+      {
+       "code": "46",
+       "art": "Aufgabe",
+       "titel": "Zurück zum Einstieg",
+       "anker": "a46"
+      },
+      {
+       "code": "47",
+       "art": "Aufgabe",
+       "titel": "DNA und RNA",
+       "anker": "a47"
+      },
+      {
+       "code": "48",
+       "art": "Aufgabe",
+       "titel": "Erbliche Schwerhörigkeit",
+       "anker": "a48"
+      },
+      {
+       "code": "49",
+       "art": "Aufgabe",
+       "titel": "Replikation im Detail",
+       "anker": "a49"
+      },
+      {
+       "code": "50",
+       "art": "Aufgabe",
+       "titel": "Mondscheinkinder",
+       "anker": "a50"
+      }
+     ]
+    }
+   ]
   }
  ]
 }
