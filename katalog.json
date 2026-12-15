@@ -8300,6 +8300,127 @@
      "nr": 1,
      "titel": "Fotosynthese und abiotische Umweltfaktoren",
      "url": "oekologie-13gh/hilfen-oekologie13-h1.html"
+    },
+    {
+     "aufgaben": [
+      {
+       "anker": "a20",
+       "art": "Aufgabe",
+       "code": "20",
+       "titel": "Vermutung"
+      },
+      {
+       "anker": "a21",
+       "art": "Aufgabe",
+       "code": "21",
+       "titel": "Gauses Pantoffeltierchen"
+      },
+      {
+       "anker": "a22",
+       "art": "Aufgabe",
+       "code": "22",
+       "titel": "Der Kontrollansatz"
+      },
+      {
+       "anker": "a23",
+       "art": "Aufgabe",
+       "code": "23",
+       "titel": "Watvögel im Wattenmeer"
+      },
+      {
+       "anker": "a24",
+       "art": "Aufgabe",
+       "code": "24",
+       "titel": "Nische = Wohnort?"
+      },
+      {
+       "anker": "a25",
+       "art": "Aufgabe",
+       "code": "25",
+       "titel": "Zurück zum Einstieg"
+      },
+      {
+       "anker": "a26",
+       "art": "Aufgabe",
+       "code": "26",
+       "titel": "Luchs und Schneeschuhhase"
+      },
+      {
+       "anker": "a27",
+       "art": "Aufgabe",
+       "code": "27",
+       "titel": "Die Lotka-Volterra-Regeln"
+      },
+      {
+       "anker": "a28",
+       "art": "Aufgabe",
+       "code": "28",
+       "titel": "Schädlingsbekämpfung mit Gift"
+      },
+      {
+       "anker": "a29",
+       "art": "Aufgabe",
+       "code": "29",
+       "titel": "Grenzen des Modells"
+      },
+      {
+       "anker": "a30",
+       "art": "Aufgabe",
+       "code": "30",
+       "titel": "Wer nützt wem?"
+      },
+      {
+       "anker": "a31",
+       "art": "Aufgabe",
+       "code": "31",
+       "titel": "Der Entwicklungszyklus des Malariaerregers"
+      },
+      {
+       "anker": "a32",
+       "art": "Aufgabe",
+       "code": "32",
+       "titel": "Schutz vor Malaria"
+      },
+      {
+       "anker": "a33",
+       "art": "Aufgabe",
+       "code": "33",
+       "titel": "Darmbakterien – Partner im Bauch"
+      },
+      {
+       "anker": "a34",
+       "art": "Aufgabe",
+       "code": "34",
+       "titel": "Versuch: Joghurt selbst herstellen"
+      },
+      {
+       "anker": "a35",
+       "art": "Aufgabe",
+       "code": "35",
+       "titel": "Zwei Wachstumskurven"
+      },
+      {
+       "anker": "a36",
+       "art": "Aufgabe",
+       "code": "36",
+       "titel": "Hefe im Traubensaft"
+      },
+      {
+       "anker": "a37",
+       "art": "Aufgabe",
+       "code": "37",
+       "titel": "Dichteabhängig oder dichteunabhängig?"
+      },
+      {
+       "anker": "a38",
+       "art": "Aufgabe",
+       "code": "38",
+       "titel": "r- oder K-Stratege?"
+      }
+     ],
+     "nr": 2,
+     "titel": "Biotische Umweltfaktoren und Populationen",
+     "url": "oekologie-13gh/hilfen-oekologie13-h2.html"
     }
    ],
    "schulart": "FOS/BOS",
