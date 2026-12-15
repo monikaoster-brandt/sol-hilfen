@@ -1359,6 +1359,79 @@
      "titel": "Fit für die Kurzarbeit – Erwartungshorizont",
      "url": "oekologie/fit.html",
      "aufgaben": []
+    },
+    {
+     "nr": null,
+     "titel": "Fit für die Kurzarbeit – Übungsaufgaben (Hilfen und Erwartungshorizont)",
+     "url": "oekologie/uebung-ka.html",
+     "aufgaben": [
+      {
+       "code": "A1",
+       "art": "Übung (freiwillig)",
+       "titel": "Aufgabe A: Rädertierchen im Versuch",
+       "anker": "a1"
+      },
+      {
+       "code": "A2",
+       "art": "Übung (freiwillig)",
+       "titel": "Aufgabe A: Rädertierchen im Versuch",
+       "anker": "a2"
+      },
+      {
+       "code": "A3",
+       "art": "Übung (freiwillig)",
+       "titel": "Aufgabe A: Rädertierchen im Versuch",
+       "anker": "a3"
+      },
+      {
+       "code": "A4",
+       "art": "Übung (freiwillig)",
+       "titel": "Aufgabe A: Rädertierchen im Versuch",
+       "anker": "a4"
+      },
+      {
+       "code": "A5",
+       "art": "Übung (freiwillig)",
+       "titel": "Aufgabe A: Rädertierchen im Versuch",
+       "anker": "a5"
+      },
+      {
+       "code": "B1",
+       "art": "Übung (freiwillig)",
+       "titel": "Aufgabe B: Das Meerfelder Maar",
+       "anker": "b1"
+      },
+      {
+       "code": "B2",
+       "art": "Übung (freiwillig)",
+       "titel": "Aufgabe B: Das Meerfelder Maar",
+       "anker": "b2"
+      },
+      {
+       "code": "B3",
+       "art": "Übung (freiwillig)",
+       "titel": "Aufgabe B: Das Meerfelder Maar",
+       "anker": "b3"
+      },
+      {
+       "code": "B4",
+       "art": "Übung (freiwillig)",
+       "titel": "Aufgabe B: Das Meerfelder Maar",
+       "anker": "b4"
+      },
+      {
+       "code": "B5",
+       "art": "Übung (freiwillig)",
+       "titel": "Aufgabe B: Das Meerfelder Maar",
+       "anker": "b5"
+      },
+      {
+       "code": "B6",
+       "art": "Übung (freiwillig)",
+       "titel": "Aufgabe B: Das Meerfelder Maar",
+       "anker": "b6"
+      }
+     ]
     }
    ]
   },
