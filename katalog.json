@@ -6523,41 +6523,29 @@
       {
        "code": "A1",
        "art": "Aufgabe",
-       "titel": "Verlauf beschreiben",
+       "titel": "Lückentext",
        "anker": "a1"
       },
       {
        "code": "A2",
        "art": "Aufgabe",
-       "titel": "Warum steigt die Energie?",
-       "anker": "a2"
-      },
-      {
-       "code": "A3",
-       "art": "Aufgabe",
-       "titel": "Die Sprünge deuten ★★",
-       "anker": "a3"
-      },
-      {
-       "code": "A4",
-       "art": "Aufgabe",
        "titel": "Energiestufenmodelle zeichnen",
        "anker": "a4"
       },
       {
-       "code": "A5",
+       "code": "A3",
        "art": "Aufgabe",
        "titel": "Phosphor und Calcium",
        "anker": "a5"
       },
       {
-       "code": "A6",
+       "code": "A4",
        "art": "Aufgabe",
        "titel": "Unbekanntes Atom ★★",
        "anker": "a6"
       },
       {
-       "code": "A7",
+       "code": "A5",
        "art": "Aufgabe",
        "titel": "Erste Ionisierungsenergie ★★★",
        "anker": "a7"
