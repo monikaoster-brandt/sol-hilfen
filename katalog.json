@@ -1661,6 +1661,37 @@
     },
     {
      "nr": 9,
+     "titel": "Hormonsystem · Übung Doping mit anabolen Steroiden",
+     "url": "bos13-steuerung/hilfen-hormone.html",
+     "aufgaben": [
+      {
+       "code": "1",
+       "art": "Aufgabe",
+       "titel": "Regelkreis von Testosteron",
+       "anker": "dop-1"
+      },
+      {
+       "code": "2",
+       "art": "Aufgabe",
+       "titel": "Messwerte vergleichen",
+       "anker": "dop-2"
+      },
+      {
+       "code": "3",
+       "art": "Aufgabe",
+       "titel": "Doping und negative Rückkopplung",
+       "anker": "dop-3"
+      },
+      {
+       "code": "4",
+       "art": "Aufgabe",
+       "titel": "Spätfolgen",
+       "anker": "dop-4"
+      }
+     ]
+    },
+    {
+     "nr": 10,
      "titel": "Hormonsystem · Abituraufgaben (vereinfacht)",
      "url": "bos13-steuerung/hilfen-hormone.html",
      "aufgaben": [
