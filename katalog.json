@@ -1432,6 +1432,67 @@
        "anker": "b6"
       }
      ]
+    },
+    {
+     "nr": null,
+     "titel": "Fit für die Kurzarbeit – Escape-Room „Alarm am Steinbachsee“ (Tipps und Lösungswege)",
+     "url": "oekologie/escape.html",
+     "aufgaben": [
+      {
+       "code": "R1",
+       "art": "Escape-Room (Fit für die KA)",
+       "titel": "Raum 1: Am Bootssteg",
+       "anker": "raum1"
+      },
+      {
+       "code": "R2",
+       "art": "Escape-Room (Fit für die KA)",
+       "titel": "Raum 2: In der Uferzone",
+       "anker": "raum2"
+      },
+      {
+       "code": "R3",
+       "art": "Escape-Room (Fit für die KA)",
+       "titel": "Raum 3: Am Schilfgürtel",
+       "anker": "raum3"
+      },
+      {
+       "code": "R4",
+       "art": "Escape-Room (Fit für die KA)",
+       "titel": "Raum 4: An der Krebsfalle",
+       "anker": "raum4"
+      },
+      {
+       "code": "R5",
+       "art": "Escape-Room (Fit für die KA)",
+       "titel": "Raum 5: In der Fischerhütte",
+       "anker": "raum5"
+      },
+      {
+       "code": "R6",
+       "art": "Escape-Room (Fit für die KA)",
+       "titel": "Raum 6: Mit dem Boot in der Seemitte",
+       "anker": "raum6"
+      },
+      {
+       "code": "R7",
+       "art": "Escape-Room (Fit für die KA)",
+       "titel": "Raum 7: An der Infotafel",
+       "anker": "raum7"
+      },
+      {
+       "code": "R8",
+       "art": "Escape-Room (Fit für die KA)",
+       "titel": "Raum 8: Am Zulauf",
+       "anker": "raum8"
+      },
+      {
+       "code": "R9",
+       "art": "Escape-Room (Fit für die KA)",
+       "titel": "Raum 9: In der Kläranlage",
+       "anker": "raum9"
+      }
+     ]
     }
    ]
   },
