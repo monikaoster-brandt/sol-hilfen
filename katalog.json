@@ -10264,6 +10264,1306 @@
      ]
     }
    ]
+  },
+  {
+   "id": "neurobiologie-13s",
+   "fach": "Biologie",
+   "schulart": "FOS",
+   "jgst": "13",
+   "zweig": "Sozialwesen",
+   "klasse": "FOS 13S",
+   "schuljahr": "2026/27",
+   "lehrplan": "LB 3 · Neuro- und Muskelphysiologie",
+   "thema": "Neurobiologie",
+   "art": "Unterricht",
+   "titel": "Neuro- und Muskelphysiologie",
+   "module": [
+    {
+     "nr": 1,
+     "titel": "Vom Reiz zur Reaktion",
+     "url": "neurobiologie-13/hilfen-rrs.html",
+     "aufgaben": [
+      {
+       "code": "1",
+       "art": "Aufgabe",
+       "titel": "Lückentext: Das Reiz-Reaktions-Schema",
+       "anker": "a1"
+      },
+      {
+       "code": "2",
+       "art": "Aufgabe",
+       "titel": "Lena sticht sich",
+       "anker": "a2"
+      },
+      {
+       "code": "3",
+       "art": "Aufgabe",
+       "titel": "Adäquater und inadäquater Reiz",
+       "anker": "a3"
+      }
+     ]
+    },
+    {
+     "nr": 2,
+     "titel": "Sinnesorgane und Reize",
+     "url": "neurobiologie-13/hilfen-rrs.html",
+     "aufgaben": [
+      {
+       "code": "4",
+       "art": "Aufgabe",
+       "titel": "Sinnesorgane und ihre Reize",
+       "anker": "a4"
+      },
+      {
+       "code": "5",
+       "art": "Aufgabe",
+       "titel": "Reizarten ordnen",
+       "anker": "a5"
+      }
+     ]
+    },
+    {
+     "nr": 3,
+     "titel": "Gliederung des Nervensystems",
+     "url": "neurobiologie-13/hilfen-rrs.html",
+     "aufgaben": [
+      {
+       "code": "6",
+       "art": "Aufgabe",
+       "titel": "Lückentext: Gliederung des Nervensystems",
+       "anker": "a6"
+      },
+      {
+       "code": "7",
+       "art": "Aufgabe",
+       "titel": "ZNS oder PNS? Afferent oder efferent?",
+       "anker": "a7"
+      },
+      {
+       "code": "8",
+       "art": "Aufgabe",
+       "titel": "Den Schmerzreflex in Worten beschreiben",
+       "anker": "a8"
+      },
+      {
+       "code": "9",
+       "art": "Aufgabe",
+       "titel": "Verletzung des Rückenmarks",
+       "anker": "a9"
+      }
+     ]
+    },
+    {
+     "nr": 4,
+     "titel": "Bau des Neurons",
+     "url": "neurobiologie-13/hilfen-neuron-fos.html",
+     "aufgaben": [
+      {
+       "code": "1",
+       "art": "Aufgabe",
+       "titel": "Bau des Neurons",
+       "anker": "a1"
+      },
+      {
+       "code": "2",
+       "art": "Aufgabe",
+       "titel": "Struktur und Funktion",
+       "anker": "a2"
+      },
+      {
+       "code": "3",
+       "art": "Aufgabe",
+       "titel": "Gebaut für die Aufgabe",
+       "anker": "a3"
+      }
+     ]
+    },
+    {
+     "nr": 5,
+     "titel": "Das Neuron im Nervensystem",
+     "url": "neurobiologie-13/hilfen-neuron-fos.html",
+     "aufgaben": [
+      {
+       "code": "4",
+       "art": "Aufgabe",
+       "titel": "Vier Teilfunktionen",
+       "anker": "a4"
+      },
+      {
+       "code": "5",
+       "art": "Aufgabe",
+       "titel": "Lückentext: Gliazellen und Nerven",
+       "anker": "a5"
+      },
+      {
+       "code": "6",
+       "art": "Aufgabe",
+       "titel": "Ein Nerv wird durchtrennt",
+       "anker": "a6"
+      }
+     ]
+    },
+    {
+     "nr": 6,
+     "titel": "Das Ruhepotenzial messen",
+     "url": "neurobiologie-13/hilfen-rpap-fos.html",
+     "aufgaben": [
+      {
+       "code": "1",
+       "art": "Aufgabe",
+       "titel": "Messung des Ruhepotenzials",
+       "anker": "a1"
+      },
+      {
+       "code": "2",
+       "art": "Aufgabe",
+       "titel": "Vom Messwert 0 mV zu −70 mV",
+       "anker": "a2"
+      },
+      {
+       "code": "3",
+       "art": "Aufgabe",
+       "titel": "Lückentext: Membranpotenzial",
+       "anker": "a3"
+      }
+     ]
+    },
+    {
+     "nr": 7,
+     "titel": "Entstehung des Ruhepotenzials",
+     "url": "neurobiologie-13/hilfen-rpap-fos.html",
+     "aufgaben": [
+      {
+       "code": "4",
+       "art": "Aufgabe",
+       "titel": "Lückentext: Kalium-Ionen strömen aus",
+       "anker": "a4"
+      },
+      {
+       "code": "5",
+       "art": "Aufgabe",
+       "titel": "Lückentext: Vom Gleichgewicht zum Ruhepotenzial",
+       "anker": "a5"
+      },
+      {
+       "code": "6",
+       "art": "Aufgabe",
+       "titel": "Modellversuche",
+       "anker": "a6"
+      }
+     ]
+    },
+    {
+     "nr": 8,
+     "titel": "Die Natrium-Kalium-Ionenpumpe",
+     "url": "neurobiologie-13/hilfen-rpap-fos.html",
+     "aufgaben": [
+      {
+       "code": "7",
+       "art": "Aufgabe",
+       "titel": "Lückentext: Natrium-Kalium-Ionenpumpe",
+       "anker": "a7"
+      },
+      {
+       "code": "8",
+       "art": "Aufgabe",
+       "titel": "Sauerstoffmangel",
+       "anker": "a8"
+      },
+      {
+       "code": "9",
+       "art": "Aufgabe",
+       "titel": "Transport gegen die Gradienten",
+       "anker": "a9"
+      }
+     ]
+    },
+    {
+     "nr": 9,
+     "titel": "Entstehung des Aktionspotenzials",
+     "url": "neurobiologie-13/hilfen-rpap-fos.html",
+     "aufgaben": [
+      {
+       "code": "10",
+       "art": "Aufgabe",
+       "titel": "Phasen des Aktionspotenzials",
+       "anker": "a10"
+      },
+      {
+       "code": "11",
+       "art": "Aufgabe",
+       "titel": "Lückentext: Entstehung des Aktionspotenzials",
+       "anker": "a11"
+      },
+      {
+       "code": "12",
+       "art": "Aufgabe",
+       "titel": "Kanalzustände zuordnen",
+       "anker": "a12"
+      },
+      {
+       "code": "13",
+       "art": "Aufgabe",
+       "titel": "Wie viele Ionen fließen?",
+       "anker": "a13"
+      }
+     ]
+    },
+    {
+     "nr": 10,
+     "titel": "Schwellenwert, Refraktärphase und Reizstärke",
+     "url": "neurobiologie-13/hilfen-rpap-fos.html",
+     "aufgaben": [
+      {
+       "code": "14",
+       "art": "Aufgabe",
+       "titel": "Lückentext: Schwellenwert",
+       "anker": "a14"
+      },
+      {
+       "code": "15",
+       "art": "Aufgabe",
+       "titel": "Alles-oder-nichts-Prinzip",
+       "anker": "a15"
+      },
+      {
+       "code": "16",
+       "art": "Aufgabe",
+       "titel": "Refraktärzeit",
+       "anker": "a16"
+      },
+      {
+       "code": "17",
+       "art": "Aufgabe",
+       "titel": "Codierung der Reizstärke",
+       "anker": "a17"
+      }
+     ]
+    },
+    {
+     "nr": 11,
+     "titel": "Ruhe- und Aktionspotenzial anwenden",
+     "url": "neurobiologie-13/hilfen-rpap-fos.html",
+     "aufgaben": [
+      {
+       "code": "18",
+       "art": "Aufgabe",
+       "titel": "Gift des Kugelfischs",
+       "anker": "a18"
+      },
+      {
+       "code": "19",
+       "art": "Aufgabe",
+       "titel": "Zu viel Kalium im Blut",
+       "anker": "a19"
+      },
+      {
+       "code": "20",
+       "art": "Aufgabe",
+       "titel": "Faktencheck",
+       "anker": "a20"
+      }
+     ]
+    },
+    {
+     "nr": 12,
+     "titel": "Kontinuierliche Erregungsleitung",
+     "url": "neurobiologie-13/hilfen-erregungsleitung-fos.html",
+     "aufgaben": [
+      {
+       "code": "1",
+       "art": "Aufgabe",
+       "titel": "Kontinuierliche Erregungsleitung",
+       "anker": "a1"
+      },
+      {
+       "code": "2",
+       "art": "Aufgabe",
+       "titel": "Nur in eine Richtung",
+       "anker": "a2"
+      }
+     ]
+    },
+    {
+     "nr": 13,
+     "titel": "Saltatorische Erregungsleitung",
+     "url": "neurobiologie-13/hilfen-erregungsleitung-fos.html",
+     "aufgaben": [
+      {
+       "code": "3",
+       "art": "Aufgabe",
+       "titel": "Lückentext: Saltatorische Erregungsleitung",
+       "anker": "a3"
+      },
+      {
+       "code": "4",
+       "art": "Aufgabe",
+       "titel": "Kontinuierlich und saltatorisch im Vergleich",
+       "anker": "a4"
+      }
+     ]
+    },
+    {
+     "nr": 14,
+     "titel": "Leistungsfähigkeit, Kosten und Nutzen",
+     "url": "neurobiologie-13/hilfen-erregungsleitung-fos.html",
+     "aufgaben": [
+      {
+       "code": "5",
+       "art": "Aufgabe",
+       "titel": "Was macht Axone schnell?",
+       "anker": "a5"
+      },
+      {
+       "code": "6",
+       "art": "Aufgabe",
+       "titel": "Kosten-Nutzen-Analyse",
+       "anker": "a6"
+      }
+     ]
+    },
+    {
+     "nr": 15,
+     "titel": "Schmerz und Multiple Sklerose",
+     "url": "neurobiologie-13/hilfen-erregungsleitung-fos.html",
+     "aufgaben": [
+      {
+       "code": "7",
+       "art": "Aufgabe",
+       "titel": "Zwei Schmerzen nacheinander",
+       "anker": "a7"
+      },
+      {
+       "code": "8",
+       "art": "Aufgabe",
+       "titel": "Multiple Sklerose",
+       "anker": "a8"
+      }
+     ]
+    },
+    {
+     "nr": 16,
+     "titel": "Bau der chemischen Synapse",
+     "url": "neurobiologie-13/hilfen-synapse-fos.html",
+     "aufgaben": [
+      {
+       "code": "1",
+       "art": "Aufgabe",
+       "titel": "Bau der chemischen Synapse",
+       "anker": "a1"
+      },
+      {
+       "code": "2",
+       "art": "Aufgabe",
+       "titel": "Lückentext: Ablauf an der Synapse",
+       "anker": "a2"
+      }
+     ]
+    },
+    {
+     "nr": 17,
+     "titel": "Calcium und die Richtung der Übertragung",
+     "url": "neurobiologie-13/hilfen-synapse-fos.html",
+     "aufgaben": [
+      {
+       "code": "3",
+       "art": "Aufgabe",
+       "titel": "Welche Rolle spielt Calcium?",
+       "anker": "a3"
+      },
+      {
+       "code": "4",
+       "art": "Aufgabe",
+       "titel": "Eine Einbahnstraße",
+       "anker": "a4"
+      }
+     ]
+    },
+    {
+     "nr": 18,
+     "titel": "Neurotoxine an der motorischen Endplatte",
+     "url": "neurobiologie-13/hilfen-synapse-fos.html",
+     "aufgaben": [
+      {
+       "code": "5",
+       "art": "Aufgabe",
+       "titel": "Lückentext: Agonist und Antagonist",
+       "anker": "a5"
+      },
+      {
+       "code": "6",
+       "art": "Aufgabe",
+       "titel": "Drei Gifte an der motorischen Endplatte",
+       "anker": "a6"
+      },
+      {
+       "code": "7",
+       "art": "Aufgabe",
+       "titel": "Das Rätsel des Pfeilgifts",
+       "anker": "a7"
+      },
+      {
+       "code": "8",
+       "art": "Aufgabe",
+       "titel": "Betäubung beim Zahnarzt",
+       "anker": "a8"
+      }
+     ]
+    },
+    {
+     "nr": 19,
+     "titel": "Vom Muskel zum Sarkomer",
+     "url": "neurobiologie-13/hilfen-muskel.html",
+     "aufgaben": [
+      {
+       "code": "1",
+       "art": "Aufgabe",
+       "titel": "Aufbau eines Skelettmuskels",
+       "anker": "a1"
+      },
+      {
+       "code": "2",
+       "art": "Aufgabe",
+       "titel": "Lückentext: Vom Muskel zum Sarkomer",
+       "anker": "a2"
+      },
+      {
+       "code": "3",
+       "art": "Aufgabe",
+       "titel": "Querstreifung",
+       "anker": "a3"
+      },
+      {
+       "code": "4",
+       "art": "Aufgabe",
+       "titel": "Bauebenen des Muskels",
+       "anker": "a4"
+      }
+     ]
+    },
+    {
+     "nr": 20,
+     "titel": "Die Gleitfilamenttheorie",
+     "url": "neurobiologie-13/hilfen-muskel.html",
+     "aufgaben": [
+      {
+       "code": "5",
+       "art": "Aufgabe",
+       "titel": "Entspannt und kontrahiert im Vergleich",
+       "anker": "a5"
+      },
+      {
+       "code": "6",
+       "art": "Aufgabe",
+       "titel": "Lückentext: Die Gleitfilamenttheorie",
+       "anker": "a6"
+      },
+      {
+       "code": "7",
+       "art": "Aufgabe",
+       "titel": "Kleine Schritte – große Wirkung",
+       "anker": "a7"
+      }
+     ]
+    },
+    {
+     "nr": 21,
+     "titel": "Der Querbrückenzyklus",
+     "url": "neurobiologie-13/hilfen-muskel.html",
+     "aufgaben": [
+      {
+       "code": "8",
+       "art": "Aufgabe",
+       "titel": "Der Querbrückenzyklus",
+       "anker": "a8"
+      },
+      {
+       "code": "9",
+       "art": "Aufgabe",
+       "titel": "Wozu braucht der Muskel ATP?",
+       "anker": "a9"
+      },
+      {
+       "code": "10",
+       "art": "Aufgabe",
+       "titel": "Vom Nerv zum Muskel",
+       "anker": "a10"
+      }
+     ]
+    },
+    {
+     "nr": 22,
+     "titel": "Muskelkontraktion anwenden",
+     "url": "neurobiologie-13/hilfen-muskel.html",
+     "aufgaben": [
+      {
+       "code": "11",
+       "art": "Aufgabe",
+       "titel": "Die Totenstarre",
+       "anker": "a11"
+      },
+      {
+       "code": "12",
+       "art": "Aufgabe",
+       "titel": "Kraft und Sarkomerlänge",
+       "anker": "a12"
+      },
+      {
+       "code": "13",
+       "art": "Aufgabe",
+       "titel": "Faktencheck",
+       "anker": "a13"
+      }
+     ]
+    },
+    {
+     "nr": 23,
+     "titel": "Das Belohnungssystem",
+     "url": "neurobiologie-13/hilfen-sucht.html",
+     "aufgaben": [
+      {
+       "code": "1",
+       "art": "Aufgabe",
+       "titel": "Lückentext: Das Belohnungssystem",
+       "anker": "a1"
+      },
+      {
+       "code": "2",
+       "art": "Aufgabe",
+       "titel": "Wozu ein Belohnungssystem?",
+       "anker": "a2"
+      }
+     ]
+    },
+    {
+     "nr": 24,
+     "titel": "Suchtmittel an der Synapse",
+     "url": "neurobiologie-13/hilfen-sucht.html",
+     "aufgaben": [
+      {
+       "code": "3",
+       "art": "Aufgabe",
+       "titel": "Wie Suchtmittel an Synapsen wirken",
+       "anker": "a3"
+      },
+      {
+       "code": "4",
+       "art": "Aufgabe",
+       "titel": "Natürliche Belohnung und Suchtmittel",
+       "anker": "a4"
+      },
+      {
+       "code": "5",
+       "art": "Aufgabe",
+       "titel": "Ein Medikament zur Rauchentwöhnung",
+       "anker": "a5"
+      }
+     ]
+    },
+    {
+     "nr": 25,
+     "titel": "Vom Konsum zur Sucht",
+     "url": "neurobiologie-13/hilfen-sucht.html",
+     "aufgaben": [
+      {
+       "code": "6",
+       "art": "Aufgabe",
+       "titel": "Lückentext: Toleranz und Entzug",
+       "anker": "a6"
+      },
+      {
+       "code": "7",
+       "art": "Aufgabe",
+       "titel": "Toleranz im Diagramm",
+       "anker": "a7"
+      },
+      {
+       "code": "8",
+       "art": "Aufgabe",
+       "titel": "Fallbeispiele: Ist das schon Sucht?",
+       "anker": "a8"
+      },
+      {
+       "code": "9",
+       "art": "Aufgabe",
+       "titel": "Sucht ohne Suchtmittel?",
+       "anker": "a9"
+      }
+     ]
+    },
+    {
+     "nr": 26,
+     "titel": "Folgen einer Sucht und Strategien dagegen",
+     "url": "neurobiologie-13/hilfen-sucht.html",
+     "aufgaben": [
+      {
+       "code": "10",
+       "art": "Aufgabe",
+       "titel": "Folgen einer Sucht",
+       "anker": "a10"
+      },
+      {
+       "code": "11",
+       "art": "Aufgabe",
+       "titel": "Risiko- und Schutzfaktoren",
+       "anker": "a11"
+      },
+      {
+       "code": "12",
+       "art": "Aufgabe",
+       "titel": "Strategien für ein Leben ohne Suchtmittel",
+       "anker": "a12"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "neurobiologie-13u",
+   "fach": "Biologie",
+   "schulart": "BOS",
+   "jgst": "13",
+   "zweig": "Gesundheit",
+   "klasse": "BOS 13U",
+   "schuljahr": "2026/27",
+   "lehrplan": "LB 2 · Informations- und Steuerungssysteme (Neurobiologie)",
+   "thema": "Neurobiologie",
+   "art": "Unterricht",
+   "titel": "Neurobiologie",
+   "module": [
+    {
+     "nr": 1,
+     "titel": "Vom Reiz zur Reaktion",
+     "url": "neurobiologie-13/hilfen-reflex.html",
+     "aufgaben": [
+      {
+       "code": "1",
+       "art": "Aufgabe",
+       "titel": "Lückentext: Das Reiz-Reaktions-Schema",
+       "anker": "a1"
+      },
+      {
+       "code": "2",
+       "art": "Aufgabe",
+       "titel": "Lena sticht sich",
+       "anker": "a2"
+      },
+      {
+       "code": "3",
+       "art": "Aufgabe",
+       "titel": "Adäquater und inadäquater Reiz",
+       "anker": "a3"
+      }
+     ]
+    },
+    {
+     "nr": 2,
+     "titel": "Sinnesorgane und Reize",
+     "url": "neurobiologie-13/hilfen-reflex.html",
+     "aufgaben": [
+      {
+       "code": "4",
+       "art": "Aufgabe",
+       "titel": "Sinnesorgane und ihre Reize",
+       "anker": "a4"
+      },
+      {
+       "code": "5",
+       "art": "Aufgabe",
+       "titel": "Reizarten ordnen",
+       "anker": "a5"
+      }
+     ]
+    },
+    {
+     "nr": 3,
+     "titel": "Der Reflexbogen",
+     "url": "neurobiologie-13/hilfen-reflex.html",
+     "aufgaben": [
+      {
+       "code": "6",
+       "art": "Aufgabe",
+       "titel": "Reflex und Reflexbogen",
+       "anker": "a6"
+      },
+      {
+       "code": "7",
+       "art": "Aufgabe",
+       "titel": "Der Kniesehnenreflex im Detail",
+       "anker": "a7"
+      },
+      {
+       "code": "8",
+       "art": "Aufgabe",
+       "titel": "Erregung und Hemmung",
+       "anker": "a8"
+      }
+     ]
+    },
+    {
+     "nr": 4,
+     "titel": "Reflex und willkürliche Bewegung",
+     "url": "neurobiologie-13/hilfen-reflex.html",
+     "aufgaben": [
+      {
+       "code": "9",
+       "art": "Aufgabe",
+       "titel": "Reflex und willkürliche Bewegung",
+       "anker": "a9"
+      },
+      {
+       "code": "10",
+       "art": "Aufgabe",
+       "titel": "Eigenreflex und Fremdreflex",
+       "anker": "a10"
+      },
+      {
+       "code": "11",
+       "art": "Aufgabe",
+       "titel": "Bewusst wahrgenommen = willkürlich?",
+       "anker": "a11"
+      }
+     ]
+    },
+    {
+     "nr": 5,
+     "titel": "Gliederung des Nervensystems",
+     "url": "neurobiologie-13/hilfen-nervensystem.html",
+     "aufgaben": [
+      {
+       "code": "1",
+       "art": "Aufgabe",
+       "titel": "Lückentext: Gliederung des Nervensystems",
+       "anker": "a1"
+      },
+      {
+       "code": "2",
+       "art": "Aufgabe",
+       "titel": "ZNS oder PNS? Afferent oder efferent?",
+       "anker": "a2"
+      }
+     ]
+    },
+    {
+     "nr": 6,
+     "titel": "Sympathicus und Parasympathicus",
+     "url": "neurobiologie-13/hilfen-nervensystem.html",
+     "aufgaben": [
+      {
+       "code": "3",
+       "art": "Aufgabe",
+       "titel": "Sympathicus und Parasympathicus",
+       "anker": "a3"
+      },
+      {
+       "code": "4",
+       "art": "Aufgabe",
+       "titel": "Leistung oder Erholung?",
+       "anker": "a4"
+      },
+      {
+       "code": "5",
+       "art": "Aufgabe",
+       "titel": "Blackout in der Prüfung",
+       "anker": "a5"
+      }
+     ]
+    },
+    {
+     "nr": 7,
+     "titel": "Evolution von Nervensystemen",
+     "url": "neurobiologie-13/hilfen-nervensystem.html",
+     "aufgaben": [
+      {
+       "code": "6",
+       "art": "Aufgabe",
+       "titel": "Vier Bautypen von Nervensystemen",
+       "anker": "a6"
+      },
+      {
+       "code": "7",
+       "art": "Aufgabe",
+       "titel": "Lückentext: Zwei Entwicklungstrends",
+       "anker": "a7"
+      },
+      {
+       "code": "8",
+       "art": "Aufgabe",
+       "titel": "Warum ein Gehirn vorne?",
+       "anker": "a8"
+      },
+      {
+       "code": "9",
+       "art": "Aufgabe",
+       "titel": "Bauchmark und Rückenmark",
+       "anker": "a9"
+      },
+      {
+       "code": "10",
+       "art": "Aufgabe",
+       "titel": "Ist der Regenwurm unser Vorfahre?",
+       "anker": "a10"
+      }
+     ]
+    },
+    {
+     "nr": 8,
+     "titel": "Bau des Neurons",
+     "url": "neurobiologie-13/hilfen-neuron-bos.html",
+     "aufgaben": [
+      {
+       "code": "1",
+       "art": "Aufgabe",
+       "titel": "Bau des Neurons",
+       "anker": "a1"
+      },
+      {
+       "code": "2",
+       "art": "Aufgabe",
+       "titel": "Struktur und Funktion",
+       "anker": "a2"
+      },
+      {
+       "code": "3",
+       "art": "Aufgabe",
+       "titel": "Gebaut für die Aufgabe",
+       "anker": "a3"
+      }
+     ]
+    },
+    {
+     "nr": 9,
+     "titel": "Das Neuron im Nervensystem",
+     "url": "neurobiologie-13/hilfen-neuron-bos.html",
+     "aufgaben": [
+      {
+       "code": "4",
+       "art": "Aufgabe",
+       "titel": "Vier Teilfunktionen",
+       "anker": "a4"
+      },
+      {
+       "code": "5",
+       "art": "Aufgabe",
+       "titel": "Lückentext: Gliazellen und Nerven",
+       "anker": "a5"
+      },
+      {
+       "code": "6",
+       "art": "Aufgabe",
+       "titel": "Ein Nerv wird durchtrennt",
+       "anker": "a6"
+      }
+     ]
+    },
+    {
+     "nr": 10,
+     "titel": "Das Ruhepotenzial messen",
+     "url": "neurobiologie-13/hilfen-rpap-bos.html",
+     "aufgaben": [
+      {
+       "code": "1",
+       "art": "Aufgabe",
+       "titel": "Messung des Ruhepotenzials",
+       "anker": "a1"
+      },
+      {
+       "code": "2",
+       "art": "Aufgabe",
+       "titel": "Vom Messwert 0 mV zu −70 mV",
+       "anker": "a2"
+      },
+      {
+       "code": "3",
+       "art": "Aufgabe",
+       "titel": "Lückentext: Membranpotenzial",
+       "anker": "a3"
+      }
+     ]
+    },
+    {
+     "nr": 11,
+     "titel": "Entstehung des Ruhepotenzials",
+     "url": "neurobiologie-13/hilfen-rpap-bos.html",
+     "aufgaben": [
+      {
+       "code": "4",
+       "art": "Aufgabe",
+       "titel": "Lückentext: Kalium-Ionen strömen aus",
+       "anker": "a4"
+      },
+      {
+       "code": "5",
+       "art": "Aufgabe",
+       "titel": "Lückentext: Vom Gleichgewicht zum Ruhepotenzial",
+       "anker": "a5"
+      },
+      {
+       "code": "6",
+       "art": "Aufgabe",
+       "titel": "Modellversuche",
+       "anker": "a6"
+      }
+     ]
+    },
+    {
+     "nr": 12,
+     "titel": "Die Natrium-Kalium-Ionenpumpe",
+     "url": "neurobiologie-13/hilfen-rpap-bos.html",
+     "aufgaben": [
+      {
+       "code": "7",
+       "art": "Aufgabe",
+       "titel": "Lückentext: Natrium-Kalium-Ionenpumpe",
+       "anker": "a7"
+      },
+      {
+       "code": "8",
+       "art": "Aufgabe",
+       "titel": "Sauerstoffmangel",
+       "anker": "a8"
+      },
+      {
+       "code": "9",
+       "art": "Aufgabe",
+       "titel": "Transport gegen die Gradienten",
+       "anker": "a9"
+      }
+     ]
+    },
+    {
+     "nr": 13,
+     "titel": "Entstehung des Aktionspotenzials",
+     "url": "neurobiologie-13/hilfen-rpap-bos.html",
+     "aufgaben": [
+      {
+       "code": "10",
+       "art": "Aufgabe",
+       "titel": "Phasen des Aktionspotenzials",
+       "anker": "a10"
+      },
+      {
+       "code": "11",
+       "art": "Aufgabe",
+       "titel": "Lückentext: Entstehung des Aktionspotenzials",
+       "anker": "a11"
+      },
+      {
+       "code": "12",
+       "art": "Aufgabe",
+       "titel": "Kanalzustände zuordnen",
+       "anker": "a12"
+      },
+      {
+       "code": "13",
+       "art": "Aufgabe",
+       "titel": "Wie viele Ionen fließen?",
+       "anker": "a13"
+      }
+     ]
+    },
+    {
+     "nr": 14,
+     "titel": "Schwellenwert, Refraktärphase und Reizstärke",
+     "url": "neurobiologie-13/hilfen-rpap-bos.html",
+     "aufgaben": [
+      {
+       "code": "14",
+       "art": "Aufgabe",
+       "titel": "Lückentext: Schwellenwert",
+       "anker": "a14"
+      },
+      {
+       "code": "15",
+       "art": "Aufgabe",
+       "titel": "Alles-oder-nichts-Prinzip",
+       "anker": "a15"
+      },
+      {
+       "code": "16",
+       "art": "Aufgabe",
+       "titel": "Refraktärzeit",
+       "anker": "a16"
+      },
+      {
+       "code": "17",
+       "art": "Aufgabe",
+       "titel": "Codierung der Reizstärke",
+       "anker": "a17"
+      }
+     ]
+    },
+    {
+     "nr": 15,
+     "titel": "Ruhe- und Aktionspotenzial anwenden",
+     "url": "neurobiologie-13/hilfen-rpap-bos.html",
+     "aufgaben": [
+      {
+       "code": "18",
+       "art": "Aufgabe",
+       "titel": "Gift des Kugelfischs",
+       "anker": "a18"
+      },
+      {
+       "code": "19",
+       "art": "Aufgabe",
+       "titel": "Zu viel Kalium im Blut",
+       "anker": "a19"
+      },
+      {
+       "code": "20",
+       "art": "Aufgabe",
+       "titel": "Faktencheck",
+       "anker": "a20"
+      },
+      {
+       "code": "21",
+       "art": "Aufgabe",
+       "titel": "Ein klassisches Experiment",
+       "anker": "a21"
+      }
+     ]
+    },
+    {
+     "nr": 16,
+     "titel": "Kontinuierliche Erregungsleitung",
+     "url": "neurobiologie-13/hilfen-erregungsleitung-bos.html",
+     "aufgaben": [
+      {
+       "code": "1",
+       "art": "Aufgabe",
+       "titel": "Kontinuierliche Erregungsleitung",
+       "anker": "a1"
+      },
+      {
+       "code": "2",
+       "art": "Aufgabe",
+       "titel": "Nur in eine Richtung",
+       "anker": "a2"
+      }
+     ]
+    },
+    {
+     "nr": 17,
+     "titel": "Saltatorische Erregungsleitung",
+     "url": "neurobiologie-13/hilfen-erregungsleitung-bos.html",
+     "aufgaben": [
+      {
+       "code": "3",
+       "art": "Aufgabe",
+       "titel": "Lückentext: Saltatorische Erregungsleitung",
+       "anker": "a3"
+      },
+      {
+       "code": "4",
+       "art": "Aufgabe",
+       "titel": "Kontinuierlich und saltatorisch im Vergleich",
+       "anker": "a4"
+      }
+     ]
+    },
+    {
+     "nr": 18,
+     "titel": "Leistungsfähigkeit, Kosten und Nutzen",
+     "url": "neurobiologie-13/hilfen-erregungsleitung-bos.html",
+     "aufgaben": [
+      {
+       "code": "5",
+       "art": "Aufgabe",
+       "titel": "Was macht Axone schnell?",
+       "anker": "a5"
+      },
+      {
+       "code": "6",
+       "art": "Aufgabe",
+       "titel": "Kosten-Nutzen-Analyse",
+       "anker": "a6"
+      },
+      {
+       "code": "7",
+       "art": "Aufgabe",
+       "titel": "Erregungsleitung im evolutionären Kontext",
+       "anker": "a7"
+      }
+     ]
+    },
+    {
+     "nr": 19,
+     "titel": "Schmerz und Multiple Sklerose",
+     "url": "neurobiologie-13/hilfen-erregungsleitung-bos.html",
+     "aufgaben": [
+      {
+       "code": "8",
+       "art": "Aufgabe",
+       "titel": "Zwei Schmerzen nacheinander",
+       "anker": "a8"
+      },
+      {
+       "code": "9",
+       "art": "Aufgabe",
+       "titel": "Multiple Sklerose",
+       "anker": "a9"
+      }
+     ]
+    },
+    {
+     "nr": 20,
+     "titel": "Bau der chemischen Synapse",
+     "url": "neurobiologie-13/hilfen-synapse-bos.html",
+     "aufgaben": [
+      {
+       "code": "1",
+       "art": "Aufgabe",
+       "titel": "Bau der chemischen Synapse",
+       "anker": "a1"
+      },
+      {
+       "code": "2",
+       "art": "Aufgabe",
+       "titel": "Lückentext: Ablauf an der Synapse",
+       "anker": "a2"
+      }
+     ]
+    },
+    {
+     "nr": 21,
+     "titel": "Calcium und die Richtung der Übertragung",
+     "url": "neurobiologie-13/hilfen-synapse-bos.html",
+     "aufgaben": [
+      {
+       "code": "3",
+       "art": "Aufgabe",
+       "titel": "Welche Rolle spielt Calcium?",
+       "anker": "a3"
+      },
+      {
+       "code": "4",
+       "art": "Aufgabe",
+       "titel": "Eine Einbahnstraße",
+       "anker": "a4"
+      }
+     ]
+    },
+    {
+     "nr": 22,
+     "titel": "Erregende und hemmende Synapsen",
+     "url": "neurobiologie-13/hilfen-synapse-bos.html",
+     "aufgaben": [
+      {
+       "code": "5",
+       "art": "Aufgabe",
+       "titel": "Lückentext: Erregende Synapse",
+       "anker": "a5"
+      },
+      {
+       "code": "6",
+       "art": "Aufgabe",
+       "titel": "Lückentext: Hemmende Synapse",
+       "anker": "a6"
+      },
+      {
+       "code": "7",
+       "art": "Aufgabe",
+       "titel": "EPSP und IPSP im Vergleich",
+       "anker": "a7"
+      }
+     ]
+    },
+    {
+     "nr": 23,
+     "titel": "Verrechnung am Axonhügel",
+     "url": "neurobiologie-13/hilfen-synapse-bos.html",
+     "aufgaben": [
+      {
+       "code": "8",
+       "art": "Aufgabe",
+       "titel": "Räumliche und zeitliche Summation",
+       "anker": "a8"
+      },
+      {
+       "code": "9",
+       "art": "Aufgabe",
+       "titel": "Erregung und Hemmung gleichzeitig",
+       "anker": "a9"
+      },
+      {
+       "code": "10",
+       "art": "Aufgabe",
+       "titel": "Rechnen Sie mit: Entsteht ein Aktionspotenzial?",
+       "anker": "a10"
+      }
+     ]
+    },
+    {
+     "nr": 24,
+     "titel": "Angriffspunkte an der Synapse",
+     "url": "neurobiologie-13/hilfen-neurotoxine.html",
+     "aufgaben": [
+      {
+       "code": "1",
+       "art": "Aufgabe",
+       "titel": "Wiederholung: Erregungsübertragung",
+       "anker": "a1"
+      },
+      {
+       "code": "2",
+       "art": "Aufgabe",
+       "titel": "Lückentext: Agonist und Antagonist",
+       "anker": "a2"
+      }
+     ]
+    },
+    {
+     "nr": 25,
+     "titel": "Vier Gifte an der Synapse",
+     "url": "neurobiologie-13/hilfen-neurotoxine.html",
+     "aufgaben": [
+      {
+       "code": "3",
+       "art": "Aufgabe",
+       "titel": "Vier Gifte an der Synapse",
+       "anker": "a3"
+      },
+      {
+       "code": "4",
+       "art": "Aufgabe",
+       "titel": "Das Rätsel des Pfeilgifts lösen",
+       "anker": "a4"
+      },
+      {
+       "code": "5",
+       "art": "Aufgabe",
+       "titel": "Gift gegen Gift",
+       "anker": "a5"
+      }
+     ]
+    },
+    {
+     "nr": 26,
+     "titel": "Morphin und Medikamentenmissbrauch",
+     "url": "neurobiologie-13/hilfen-neurotoxine.html",
+     "aufgaben": [
+      {
+       "code": "6",
+       "art": "Aufgabe",
+       "titel": "Wie Morphin Schmerzen lindert",
+       "anker": "a6"
+      },
+      {
+       "code": "7",
+       "art": "Aufgabe",
+       "titel": "Toleranz und Teufelskreis",
+       "anker": "a7"
+      },
+      {
+       "code": "8",
+       "art": "Aufgabe",
+       "titel": "Medikamentenmissbrauch vermeiden",
+       "anker": "a8"
+      }
+     ]
+    }
+   ]
   }
  ]
 }
