@@ -9795,6 +9795,457 @@
      ]
     }
    ]
+  },
+  {
+   "id": "biomolekuele-11s",
+   "fach": "Chemie",
+   "schulart": "FOS",
+   "jgst": "11",
+   "zweig": "Sozialwesen",
+   "klasse": "FOS 11S",
+   "schuljahr": "2026/27",
+   "lehrplan": "LB 6 · Biomoleküle",
+   "thema": "Biomoleküle",
+   "art": "Unterricht",
+   "titel": "Biomoleküle: Fette, Proteine und Kohlenhydrate",
+   "module": [
+    {
+     "nr": 1,
+     "titel": "Bau der Fette",
+     "url": "biomolekuele-11s/hilfen-biomolekuele-11s.html",
+     "aufgaben": [
+      {
+       "code": "1",
+       "art": "Aufgabe",
+       "titel": "Fest oder flüssig?",
+       "anker": "a1"
+      },
+      {
+       "code": "2",
+       "art": "Aufgabe",
+       "titel": "Das Glycerin-Molekül",
+       "anker": "a2"
+      },
+      {
+       "code": "3",
+       "art": "Aufgabe",
+       "titel": "Die Kondensationsreaktion",
+       "anker": "a3"
+      },
+      {
+       "code": "4",
+       "art": "Aufgabe",
+       "titel": "Reaktionsgleichung",
+       "anker": "a4"
+      },
+      {
+       "code": "5",
+       "art": "Aufgabe",
+       "titel": "Fett-Moleküle sind verschieden",
+       "anker": "a5"
+      }
+     ]
+    },
+    {
+     "nr": 2,
+     "titel": "Eigenschaften der Fette",
+     "url": "biomolekuele-11s/hilfen-biomolekuele-11s.html",
+     "aufgaben": [
+      {
+       "code": "6",
+       "art": "Aufgabe",
+       "titel": "Warum ist Olivenöl flüssig?",
+       "anker": "a6"
+      },
+      {
+       "code": "7",
+       "art": "Aufgabe",
+       "titel": "Der Knick in der Kette",
+       "anker": "a7"
+      },
+      {
+       "code": "8",
+       "art": "Aufgabe",
+       "titel": "Schmelzbereich statt Schmelztemperatur",
+       "anker": "a8"
+      },
+      {
+       "code": "9",
+       "art": "Aufgabe",
+       "titel": "Fett und Wasser",
+       "anker": "a9"
+      },
+      {
+       "code": "10",
+       "art": "Aufgabe",
+       "titel": "Omega-3-Fettsäuren",
+       "anker": "a10"
+      }
+     ]
+    },
+    {
+     "nr": 3,
+     "titel": "Seifen",
+     "url": "biomolekuele-11s/hilfen-biomolekuele-11s.html",
+     "aufgaben": [
+      {
+       "code": "11",
+       "art": "Aufgabe",
+       "titel": "Seife aus Fett?",
+       "anker": "a11"
+      },
+      {
+       "code": "12",
+       "art": "Aufgabe",
+       "titel": "Die Verseifung",
+       "anker": "a12"
+      },
+      {
+       "code": "13",
+       "art": "Aufgabe",
+       "titel": "Harte oder weiche Seife?",
+       "anker": "a13"
+      },
+      {
+       "code": "14",
+       "art": "Aufgabe",
+       "titel": "Wie Seife wäscht",
+       "anker": "a14"
+      },
+      {
+       "code": "15",
+       "art": "Aufgabe",
+       "titel": "Seife entspannt Wasser",
+       "anker": "a15"
+      }
+     ]
+    },
+    {
+     "nr": 4,
+     "titel": "Proteine und Peptidbindung",
+     "url": "biomolekuele-11s/hilfen-biomolekuele-11s.html",
+     "aufgaben": [
+      {
+       "code": "16",
+       "art": "Aufgabe",
+       "titel": "Proteine überall",
+       "anker": "a16"
+      },
+      {
+       "code": "17",
+       "art": "Aufgabe",
+       "titel": "Bau der Aminosäuren",
+       "anker": "a17"
+      },
+      {
+       "code": "18",
+       "art": "Aufgabe",
+       "titel": "Die Peptidbindung",
+       "anker": "a18"
+      },
+      {
+       "code": "19",
+       "art": "Aufgabe",
+       "titel": "Vom Dipeptid zum Protein",
+       "anker": "a19"
+      }
+     ]
+    },
+    {
+     "nr": 5,
+     "titel": "Denaturierung",
+     "url": "biomolekuele-11s/hilfen-biomolekuele-11s.html",
+     "aufgaben": [
+      {
+       "code": "20",
+       "art": "Aufgabe",
+       "titel": "Das Ei in der Pfanne",
+       "anker": "a20"
+      },
+      {
+       "code": "21",
+       "art": "Aufgabe",
+       "titel": "Versuch: Was zerstört Proteine?",
+       "anker": "a21"
+      },
+      {
+       "code": "22",
+       "art": "Aufgabe",
+       "titel": "Denaturierung auf Teilchenebene",
+       "anker": "a22"
+      },
+      {
+       "code": "23",
+       "art": "Aufgabe",
+       "titel": "Nutzen und Gefahr",
+       "anker": "a23"
+      }
+     ]
+    },
+    {
+     "nr": 6,
+     "titel": "Kohlenhydrate",
+     "url": "biomolekuele-11s/hilfen-biomolekuele-11s.html",
+     "aufgaben": [
+      {
+       "code": "24",
+       "art": "Aufgabe",
+       "titel": "Warum wird Brot süß?",
+       "anker": "a24"
+      },
+      {
+       "code": "25",
+       "art": "Aufgabe",
+       "titel": "Die Ringform der Glucose",
+       "anker": "a25"
+      },
+      {
+       "code": "26",
+       "art": "Aufgabe",
+       "titel": "Die glykosidische Bindung",
+       "anker": "a26"
+      },
+      {
+       "code": "27",
+       "art": "Aufgabe",
+       "titel": "Zucker im Supermarkt",
+       "anker": "a27"
+      },
+      {
+       "code": "28",
+       "art": "Aufgabe",
+       "titel": "Stärke – eine lange Kette",
+       "anker": "a28"
+      }
+     ]
+    },
+    {
+     "nr": 7,
+     "titel": "Ernährung und Übung",
+     "url": "biomolekuele-11s/hilfen-biomolekuele-11s.html",
+     "aufgaben": [
+      {
+       "code": "29",
+       "art": "Aufgabe",
+       "titel": "Energie aus der Nahrung",
+       "anker": "a29"
+      },
+      {
+       "code": "30",
+       "art": "Aufgabe",
+       "titel": "Energielieferant oder Baustoff?",
+       "anker": "a30"
+      },
+      {
+       "code": "31",
+       "art": "Aufgabe",
+       "titel": "Biomoleküle erkennen",
+       "anker": "a31"
+      },
+      {
+       "code": "32",
+       "art": "Aufgabe",
+       "titel": "Kondensation überall",
+       "anker": "a32"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "stoechiometrie-11t",
+   "fach": "Chemie",
+   "schulart": "FOS",
+   "jgst": "11",
+   "zweig": "Technik",
+   "klasse": "FOS 11T",
+   "schuljahr": "2026/27",
+   "lehrplan": "LB 5 · Stöchiometrie",
+   "thema": "Stöchiometrie",
+   "art": "Unterricht",
+   "titel": "Stöchiometrie: Rechnen mit Stoffmengen",
+   "module": [
+    {
+     "nr": 1,
+     "titel": "Stoffmenge und Avogadro-Konstante",
+     "url": "stoechiometrie-11t/hilfen-stoechiometrie-11t.html",
+     "aufgaben": [
+      {
+       "code": "1",
+       "art": "Aufgabe",
+       "titel": "Zählen unmöglich?",
+       "anker": "a1"
+      },
+      {
+       "code": "2",
+       "art": "Aufgabe",
+       "titel": "Wie schwer ist ein Teilchen?",
+       "anker": "a2"
+      },
+      {
+       "code": "3",
+       "art": "Aufgabe",
+       "titel": "Teilchenzahl und Stoffmenge",
+       "anker": "a3"
+      },
+      {
+       "code": "4",
+       "art": "Aufgabe",
+       "titel": "Rückwärts gerechnet",
+       "anker": "a4"
+      }
+     ]
+    },
+    {
+     "nr": 2,
+     "titel": "Molare Masse",
+     "url": "stoechiometrie-11t/hilfen-stoechiometrie-11t.html",
+     "aufgaben": [
+      {
+       "code": "5",
+       "art": "Aufgabe",
+       "titel": "1 mol abwiegen",
+       "anker": "a5"
+      },
+      {
+       "code": "6",
+       "art": "Aufgabe",
+       "titel": "Molare Massen",
+       "anker": "a6"
+      },
+      {
+       "code": "7",
+       "art": "Aufgabe",
+       "titel": "Die Rechentabelle",
+       "anker": "a7"
+      },
+      {
+       "code": "8",
+       "art": "Aufgabe",
+       "titel": "Eine Tasse Kaffee",
+       "anker": "a8"
+      }
+     ]
+    },
+    {
+     "nr": 3,
+     "titel": "Molares Volumen",
+     "url": "stoechiometrie-11t/hilfen-stoechiometrie-11t.html",
+     "aufgaben": [
+      {
+       "code": "9",
+       "art": "Aufgabe",
+       "titel": "Leichter als Luft",
+       "anker": "a9"
+      },
+      {
+       "code": "10",
+       "art": "Aufgabe",
+       "titel": "Gasvolumen berechnen",
+       "anker": "a10"
+      },
+      {
+       "code": "11",
+       "art": "Aufgabe",
+       "titel": "Ein tiefer Atemzug",
+       "anker": "a11"
+      }
+     ]
+    },
+    {
+     "nr": 4,
+     "titel": "Aussagen einer Reaktionsgleichung",
+     "url": "stoechiometrie-11t/hilfen-stoechiometrie-11t.html",
+     "aufgaben": [
+      {
+       "code": "12",
+       "art": "Aufgabe",
+       "titel": "Das Plätzchenrezept",
+       "anker": "a12"
+      },
+      {
+       "code": "13",
+       "art": "Aufgabe",
+       "titel": "Was eine Reaktionsgleichung verrät",
+       "anker": "a13"
+      },
+      {
+       "code": "14",
+       "art": "Aufgabe",
+       "titel": "Stoffmengenverhältnisse",
+       "anker": "a14"
+      },
+      {
+       "code": "15",
+       "art": "Aufgabe",
+       "titel": "Wie viel Wasser?",
+       "anker": "a15"
+      }
+     ]
+    },
+    {
+     "nr": 5,
+     "titel": "Berechnung von Stoffumsätzen",
+     "url": "stoechiometrie-11t/hilfen-stoechiometrie-11t.html",
+     "aufgaben": [
+      {
+       "code": "16",
+       "art": "Aufgabe",
+       "titel": "Der Airbag",
+       "anker": "a16"
+      },
+      {
+       "code": "17",
+       "art": "Aufgabe",
+       "titel": "Wie viel Natriumazid?",
+       "anker": "a17"
+      },
+      {
+       "code": "18",
+       "art": "Aufgabe",
+       "titel": "Fahrer-Airbag",
+       "anker": "a18"
+      },
+      {
+       "code": "19",
+       "art": "Aufgabe",
+       "titel": "Elektrolyse von Wasser",
+       "anker": "a19"
+      }
+     ]
+    },
+    {
+     "nr": 6,
+     "titel": "Übung Stöchiometrie",
+     "url": "stoechiometrie-11t/hilfen-stoechiometrie-11t.html",
+     "aufgaben": [
+      {
+       "code": "20",
+       "art": "Aufgabe",
+       "titel": "Aluminium aus Aluminiumoxid",
+       "anker": "a20"
+      },
+      {
+       "code": "21",
+       "art": "Aufgabe",
+       "titel": "CO₂ aus dem Tank",
+       "anker": "a21"
+      },
+      {
+       "code": "22",
+       "art": "Aufgabe",
+       "titel": "Dünger aus der Luft",
+       "anker": "a22"
+      },
+      {
+       "code": "23",
+       "art": "Aufgabe",
+       "titel": "Fehlersuche",
+       "anker": "a23"
+      }
+     ]
+    }
+   ]
   }
  ]
 }
