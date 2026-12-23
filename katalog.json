@@ -9205,6 +9205,364 @@
      ]
     }
    ]
+  },
+  {
+   "id": "evolutionsfaktor-12s",
+   "fach": "Biologie",
+   "schulart": "FOS/BOS",
+   "jgst": "12",
+   "zweig": "Sozialwesen",
+   "klasse": "FOS/BOS 12S",
+   "schuljahr": "2026/27",
+   "lehrplan": "LB 4 · Der Mensch als Evolutionsfaktor",
+   "thema": "Evolution",
+   "art": "Unterricht",
+   "titel": "Der Mensch als Evolutionsfaktor",
+   "module": [
+    {
+     "nr": 1,
+     "titel": "Lamarck oder Darwin?",
+     "url": "evolutionsfaktor-12s/hilfen-evolutionsfaktor-12s.html",
+     "aufgaben": [
+      {
+       "code": "1",
+       "art": "Aufgabe",
+       "titel": "Wie kommt die Giraffe zum langen Hals?",
+       "anker": "a1"
+      },
+      {
+       "code": "2",
+       "art": "Aufgabe",
+       "titel": "Zwei Erklärungen",
+       "anker": "a2"
+      },
+      {
+       "code": "3",
+       "art": "Aufgabe",
+       "titel": "Lamarck auf dem Prüfstand",
+       "anker": "a3"
+      },
+      {
+       "code": "4",
+       "art": "Aufgabe",
+       "titel": "Ein Satz – zwei Theorien",
+       "anker": "a4"
+      }
+     ]
+    },
+    {
+     "nr": 2,
+     "titel": "Variabilität, Selektion und Angepasstheit",
+     "url": "evolutionsfaktor-12s/hilfen-evolutionsfaktor-12s.html",
+     "aufgaben": [
+      {
+       "code": "5",
+       "art": "Aufgabe",
+       "titel": "Hell oder dunkel?",
+       "anker": "a5"
+      },
+      {
+       "code": "6",
+       "art": "Aufgabe",
+       "titel": "Woher kommt die Vielfalt?",
+       "anker": "a6"
+      },
+      {
+       "code": "7",
+       "art": "Aufgabe",
+       "titel": "Der Birkenspanner",
+       "anker": "a7"
+      },
+      {
+       "code": "8",
+       "art": "Aufgabe",
+       "titel": "Angepasst – aber nicht für immer",
+       "anker": "a8"
+      }
+     ]
+    },
+    {
+     "nr": 3,
+     "titel": "Züchtung",
+     "url": "evolutionsfaktor-12s/hilfen-evolutionsfaktor-12s.html",
+     "aufgaben": [
+      {
+       "code": "9",
+       "art": "Aufgabe",
+       "titel": "Ein Gras wird zum Mais",
+       "anker": "a9"
+      },
+      {
+       "code": "10",
+       "art": "Aufgabe",
+       "titel": "Künstliche Selektion",
+       "anker": "a10"
+      },
+      {
+       "code": "11",
+       "art": "Aufgabe",
+       "titel": "Eine Art – viele Gemüse",
+       "anker": "a11"
+      },
+      {
+       "code": "12",
+       "art": "Aufgabe",
+       "titel": "Zucht mit Nebenwirkungen",
+       "anker": "a12"
+      }
+     ]
+    },
+    {
+     "nr": 4,
+     "titel": "Gentechnik",
+     "url": "evolutionsfaktor-12s/hilfen-evolutionsfaktor-12s.html",
+     "aufgaben": [
+      {
+       "code": "13",
+       "art": "Aufgabe",
+       "titel": "Goldener Reis",
+       "anker": "a13"
+      },
+      {
+       "code": "14",
+       "art": "Aufgabe",
+       "titel": "Gentechnik und Züchtung",
+       "anker": "a14"
+      },
+      {
+       "code": "15",
+       "art": "Aufgabe",
+       "titel": "Bt-Mais",
+       "anker": "a15"
+      },
+      {
+       "code": "16",
+       "art": "Aufgabe",
+       "titel": "Chancen und Risiken",
+       "anker": "a16"
+      }
+     ]
+    },
+    {
+     "nr": 5,
+     "titel": "Monokulturen und Pestizide",
+     "url": "evolutionsfaktor-12s/hilfen-evolutionsfaktor-12s.html",
+     "aufgaben": [
+      {
+       "code": "17",
+       "art": "Aufgabe",
+       "titel": "Eine Katastrophe",
+       "anker": "a17"
+      },
+      {
+       "code": "18",
+       "art": "Aufgabe",
+       "titel": "Monokultur",
+       "anker": "a18"
+      },
+      {
+       "code": "19",
+       "art": "Aufgabe",
+       "titel": "Der Kartoffelkäfer schlägt zurück",
+       "anker": "a19"
+      },
+      {
+       "code": "20",
+       "art": "Aufgabe",
+       "titel": "Pestizide und Ökosysteme",
+       "anker": "a20"
+      }
+     ]
+    },
+    {
+     "nr": 6,
+     "titel": "Resistenzen und Allergien",
+     "url": "evolutionsfaktor-12s/hilfen-evolutionsfaktor-12s.html",
+     "aufgaben": [
+      {
+       "code": "21",
+       "art": "Aufgabe",
+       "titel": "Gegen Bakterien machtlos?",
+       "anker": "a21"
+      },
+      {
+       "code": "22",
+       "art": "Aufgabe",
+       "titel": "Der Fluktuationstest",
+       "anker": "a22"
+      },
+      {
+       "code": "23",
+       "art": "Aufgabe",
+       "titel": "Richtig einnehmen",
+       "anker": "a23"
+      },
+      {
+       "code": "24",
+       "art": "Aufgabe",
+       "titel": "Allergien – eine Krankheit der modernen Gesellschaft?",
+       "anker": "a24"
+      }
+     ]
+    },
+    {
+     "nr": 7,
+     "titel": "Umweltschutz",
+     "url": "evolutionsfaktor-12s/hilfen-evolutionsfaktor-12s.html",
+     "aufgaben": [
+      {
+       "code": "25",
+       "art": "Aufgabe",
+       "titel": "Ein Streifen voller Leben",
+       "anker": "a25"
+      },
+      {
+       "code": "26",
+       "art": "Aufgabe",
+       "titel": "Maßnahmen zuordnen",
+       "anker": "a26"
+      },
+      {
+       "code": "27",
+       "art": "Aufgabe",
+       "titel": "„Rettet die Bienen!“",
+       "anker": "a27"
+      },
+      {
+       "code": "28",
+       "art": "Aufgabe",
+       "titel": "Und ich?",
+       "anker": "a28"
+      }
+     ]
+    },
+    {
+     "nr": 8,
+     "titel": "Übung",
+     "url": "evolutionsfaktor-12s/hilfen-evolutionsfaktor-12s.html",
+     "aufgaben": [
+      {
+       "code": "29",
+       "art": "Aufgabe",
+       "titel": "Der Stichling",
+       "anker": "a29"
+      },
+      {
+       "code": "30",
+       "art": "Aufgabe",
+       "titel": "Unkraut, das nicht stirbt",
+       "anker": "a30"
+      },
+      {
+       "code": "31",
+       "art": "Aufgabe",
+       "titel": "Bananen in Gefahr",
+       "anker": "a31"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "genetik-mensch-12s",
+   "fach": "Biologie",
+   "schulart": "FOS/BOS",
+   "jgst": "12",
+   "zweig": "Sozialwesen",
+   "klasse": "FOS/BOS 12S",
+   "schuljahr": "2026/27",
+   "lehrplan": "LB 3 · Genetik des Menschen",
+   "thema": "Genetik",
+   "art": "Unterricht",
+   "titel": "Vom Ei zum Kind: Befruchtung, pränatale Entwicklung, IVF und PID",
+   "module": [
+    {
+     "nr": 1,
+     "titel": "Befruchtung und pränatale Entwicklung",
+     "url": "genetik-mensch-12s/hilfen-genetik-mensch-12s.html",
+     "aufgaben": [
+      {
+       "code": "1",
+       "art": "Aufgabe",
+       "titel": "Ein Wunder in Wochen",
+       "anker": "a1"
+      },
+      {
+       "code": "2",
+       "art": "Aufgabe",
+       "titel": "Von der Befruchtung zur Einnistung",
+       "anker": "a2"
+      },
+      {
+       "code": "3",
+       "art": "Aufgabe",
+       "titel": "Junge oder Mädchen?",
+       "anker": "a3"
+      },
+      {
+       "code": "4",
+       "art": "Aufgabe",
+       "titel": "Eineiig oder zweieiig?",
+       "anker": "a4"
+      },
+      {
+       "code": "5",
+       "art": "Aufgabe",
+       "titel": "Embryo und Fetus",
+       "anker": "a5"
+      },
+      {
+       "code": "6",
+       "art": "Aufgabe",
+       "titel": "„Ein Gläschen schadet doch nicht“",
+       "anker": "a6"
+      }
+     ]
+    },
+    {
+     "nr": 2,
+     "titel": "IVF, Hormontherapie und PID",
+     "url": "genetik-mensch-12s/hilfen-genetik-mensch-12s.html",
+     "aufgaben": [
+      {
+       "code": "7",
+       "art": "Aufgabe",
+       "titel": "Befruchtung unter dem Mikroskop",
+       "anker": "a7"
+      },
+      {
+       "code": "8",
+       "art": "Aufgabe",
+       "titel": "Der Ablauf einer künstlichen Befruchtung",
+       "anker": "a8"
+      },
+      {
+       "code": "9",
+       "art": "Aufgabe",
+       "titel": "Weniger ist mehr",
+       "anker": "a9"
+      },
+      {
+       "code": "10",
+       "art": "Aufgabe",
+       "titel": "PND und PID",
+       "anker": "a10"
+      },
+      {
+       "code": "11",
+       "art": "Aufgabe",
+       "titel": "Die Rechtslage",
+       "anker": "a11"
+      },
+      {
+       "code": "12",
+       "art": "Aufgabe",
+       "titel": "Ein Retterkind?",
+       "anker": "a12"
+      }
+     ]
+    }
+   ]
   }
  ]
 }
