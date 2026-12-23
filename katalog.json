@@ -9563,6 +9563,238 @@
      ]
     }
    ]
+  },
+  {
+   "id": "zellbiologie-12s",
+   "fach": "Biologie",
+   "schulart": "FOS/BOS",
+   "jgst": "12",
+   "zweig": "Sozialwesen",
+   "klasse": "FOS/BOS 12S",
+   "schuljahr": "2026/27",
+   "lehrplan": "LB 2 · Zellbiologische Grundlagen",
+   "thema": "Zellbiologie",
+   "art": "Unterricht",
+   "titel": "Stoffwechsel der Zelle: Fotosynthese und Zellatmung",
+   "module": [
+    {
+     "nr": 1,
+     "titel": "Autotroph und heterotroph",
+     "url": "zellbiologie-12s/hilfen-zellbiologie-12s.html",
+     "aufgaben": [
+      {
+       "code": "1",
+       "art": "Aufgabe",
+       "titel": "Woher kommt das Holz?",
+       "anker": "a1"
+      },
+      {
+       "code": "2",
+       "art": "Aufgabe",
+       "titel": "Selbst- oder Fremdernährer?",
+       "anker": "a2"
+      },
+      {
+       "code": "3",
+       "art": "Aufgabe",
+       "titel": "ATP – die Energiewährung der Zelle",
+       "anker": "a3"
+      },
+      {
+       "code": "4",
+       "art": "Aufgabe",
+       "titel": "Ohne Pflanzen kein Leben?",
+       "anker": "a4"
+      }
+     ]
+    },
+    {
+     "nr": 2,
+     "titel": "Ort der Fotosynthese",
+     "url": "zellbiologie-12s/hilfen-zellbiologie-12s.html",
+     "aufgaben": [
+      {
+       "code": "5",
+       "art": "Aufgabe",
+       "titel": "Ein Blatt von innen",
+       "anker": "a5"
+      },
+      {
+       "code": "6",
+       "art": "Aufgabe",
+       "titel": "Struktur und Funktion",
+       "anker": "a6"
+      },
+      {
+       "code": "7",
+       "art": "Aufgabe",
+       "titel": "Der Chloroplast",
+       "anker": "a7"
+      },
+      {
+       "code": "8",
+       "art": "Aufgabe",
+       "titel": "Wo entsteht die Stärke?",
+       "anker": "a8"
+      }
+     ]
+    },
+    {
+     "nr": 3,
+     "titel": "Licht und Blattfarbstoffe",
+     "url": "zellbiologie-12s/hilfen-zellbiologie-12s.html",
+     "aufgaben": [
+      {
+       "code": "9",
+       "art": "Aufgabe",
+       "titel": "Warum sind Blätter grün?",
+       "anker": "a9"
+      },
+      {
+       "code": "10",
+       "art": "Aufgabe",
+       "titel": "Der Bakterienversuch von Engelmann",
+       "anker": "a10"
+      },
+      {
+       "code": "11",
+       "art": "Aufgabe",
+       "titel": "Absorption und Wirkung",
+       "anker": "a11"
+      },
+      {
+       "code": "12",
+       "art": "Aufgabe",
+       "titel": "Farbstoffe trennen",
+       "anker": "a12"
+      }
+     ]
+    },
+    {
+     "nr": 4,
+     "titel": "Energiebindung und Stoffaufbau",
+     "url": "zellbiologie-12s/hilfen-zellbiologie-12s.html",
+     "aufgaben": [
+      {
+       "code": "13",
+       "art": "Aufgabe",
+       "titel": "Zucker aus Luft und Wasser?",
+       "anker": "a13"
+      },
+      {
+       "code": "14",
+       "art": "Aufgabe",
+       "titel": "Woher stammt der Sauerstoff?",
+       "anker": "a14"
+      },
+      {
+       "code": "15",
+       "art": "Aufgabe",
+       "titel": "Zwei Reaktionen – ein Ziel",
+       "anker": "a15"
+      },
+      {
+       "code": "16",
+       "art": "Aufgabe",
+       "titel": "Die Gleichung der Fotosynthese",
+       "anker": "a16"
+      }
+     ]
+    },
+    {
+     "nr": 5,
+     "titel": "Zellatmung im Mitochondrium",
+     "url": "zellbiologie-12s/hilfen-zellbiologie-12s.html",
+     "aufgaben": [
+      {
+       "code": "17",
+       "art": "Aufgabe",
+       "titel": "Außer Atem",
+       "anker": "a17"
+      },
+      {
+       "code": "18",
+       "art": "Aufgabe",
+       "titel": "Kraftwerk der Zelle",
+       "anker": "a18"
+      },
+      {
+       "code": "19",
+       "art": "Aufgabe",
+       "titel": "Die Gleichung der Zellatmung",
+       "anker": "a19"
+      },
+      {
+       "code": "20",
+       "art": "Aufgabe",
+       "titel": "Grüne Smoothies",
+       "anker": "a20"
+      }
+     ]
+    },
+    {
+     "nr": 6,
+     "titel": "Von der Zelle zum Organismus",
+     "url": "zellbiologie-12s/hilfen-zellbiologie-12s.html",
+     "aufgaben": [
+      {
+       "code": "21",
+       "art": "Aufgabe",
+       "titel": "Allein oder gemeinsam?",
+       "anker": "a21"
+      },
+      {
+       "code": "22",
+       "art": "Aufgabe",
+       "titel": "Spezialisten im Körper",
+       "anker": "a22"
+      },
+      {
+       "code": "23",
+       "art": "Aufgabe",
+       "titel": "Organisationsebenen",
+       "anker": "a23"
+      },
+      {
+       "code": "24",
+       "art": "Aufgabe",
+       "titel": "Groß und klein",
+       "anker": "a24"
+      }
+     ]
+    },
+    {
+     "nr": 7,
+     "titel": "Übung",
+     "url": "zellbiologie-12s/hilfen-zellbiologie-12s.html",
+     "aufgaben": [
+      {
+       "code": "25",
+       "art": "Aufgabe",
+       "titel": "Wasserpest im Licht",
+       "anker": "a25"
+      },
+      {
+       "code": "26",
+       "art": "Aufgabe",
+       "titel": "Pflanzen atmen auch",
+       "anker": "a26"
+      },
+      {
+       "code": "27",
+       "art": "Aufgabe",
+       "titel": "Zellen im Vergleich",
+       "anker": "a27"
+      },
+      {
+       "code": "28",
+       "art": "Aufgabe",
+       "titel": "Energie im Kreislauf?",
+       "anker": "a28"
+      }
+     ]
+    }
+   ]
   }
  ]
 }
