@@ -14490,6 +14490,269 @@
      ]
     }
    ]
+  },
+  {
+   "id": "chemie-13t-2",
+   "fach": "Chemie",
+   "schulart": "FOS",
+   "jgst": "13",
+   "zweig": "Technik",
+   "klasse": "FOS 13T",
+   "schuljahr": "2026/27",
+   "lehrplan": "LB 3 Polymere",
+   "thema": "Polymere",
+   "art": "Unterricht",
+   "titel": "Chemie 13T, Kapitel 2: Polymere",
+   "module": [
+    {
+     "nr": 1,
+     "titel": "Kunststoffe – Riesenmoleküle",
+     "url": "polymere-13t/hilfen-polymere-13t.html",
+     "aufgaben": [
+      {
+       "code": "1",
+       "art": "★",
+       "titel": "Monomer und Polymer",
+       "anker": "a1"
+      },
+      {
+       "code": "2",
+       "art": "★",
+       "titel": "Eigenschaften von Kunststoffen",
+       "anker": "a2"
+      },
+      {
+       "code": "3",
+       "art": "★★",
+       "titel": "Länger heißt fester",
+       "anker": "a3"
+      },
+      {
+       "code": "4",
+       "art": "★★★",
+       "titel": "Was entsteht beim Verbrennen?",
+       "anker": "a4"
+      }
+     ]
+    },
+    {
+     "nr": 2,
+     "titel": "Thermoplaste, Elastomere, Duroplaste",
+     "url": "polymere-13t/hilfen-polymere-13t.html",
+     "aufgaben": [
+      {
+       "code": "5",
+       "art": "★",
+       "titel": "Drei Kunststoffklassen",
+       "anker": "a5"
+      },
+      {
+       "code": "6",
+       "art": "★★",
+       "titel": "Schülerexperiment: Kunststoffe erwärmen",
+       "anker": "a6"
+      },
+      {
+       "code": "7",
+       "art": "★★★",
+       "titel": "Erklären auf Teilchenebene",
+       "anker": "a7"
+      },
+      {
+       "code": "8",
+       "art": "★★",
+       "titel": "Der richtige Kunststoff",
+       "anker": "a8"
+      }
+     ]
+    },
+    {
+     "nr": 3,
+     "titel": "Die radikalische Polymerisation",
+     "url": "polymere-13t/hilfen-polymere-13t.html",
+     "aufgaben": [
+      {
+       "code": "9",
+       "art": "★",
+       "titel": "Radikale",
+       "anker": "a9"
+      },
+      {
+       "code": "10",
+       "art": "★★",
+       "titel": "Halbpfeile lesen",
+       "anker": "a10"
+      },
+      {
+       "code": "11",
+       "art": "★★",
+       "titel": "Kettenwachstum formulieren",
+       "anker": "a11"
+      },
+      {
+       "code": "12",
+       "art": "★★★",
+       "titel": "Kettenabbruch",
+       "anker": "a12"
+      }
+     ]
+    },
+    {
+     "nr": 4,
+     "titel": "Polymerisate im Alltag",
+     "url": "polymere-13t/hilfen-polymere-13t.html",
+     "aufgaben": [
+      {
+       "code": "13",
+       "art": "★",
+       "titel": "Vom Monomer zur Wiederholungseinheit",
+       "anker": "a13"
+      },
+      {
+       "code": "14",
+       "art": "★★",
+       "titel": "Monomere ermitteln",
+       "anker": "a14"
+      },
+      {
+       "code": "15",
+       "art": "★★",
+       "titel": "Ausschnitt zeichnen",
+       "anker": "a15"
+      },
+      {
+       "code": "16",
+       "art": "★★★",
+       "titel": "PVC – Fluch oder Segen?",
+       "anker": "a16"
+      }
+     ]
+    },
+    {
+     "nr": 5,
+     "titel": "Polykondensation",
+     "url": "polymere-13t/hilfen-polymere-13t.html",
+     "aufgaben": [
+      {
+       "code": "17",
+       "art": "★★",
+       "titel": "Polyamid 6,6",
+       "anker": "a17"
+      },
+      {
+       "code": "18",
+       "art": "★★",
+       "titel": "Bedingung für Polykondensation",
+       "anker": "a18"
+      },
+      {
+       "code": "19",
+       "art": "★★",
+       "titel": "Polymilchsäure",
+       "anker": "a19"
+      },
+      {
+       "code": "20",
+       "art": "★★★",
+       "titel": "Chirurgisches Nahtmaterial",
+       "anker": "a20"
+      }
+     ]
+    },
+    {
+     "nr": 6,
+     "titel": "Polyaddition und Vergleich",
+     "url": "polymere-13t/hilfen-polymere-13t.html",
+     "aufgaben": [
+      {
+       "code": "21",
+       "art": "★★",
+       "titel": "Polyurethan",
+       "anker": "a21"
+      },
+      {
+       "code": "22",
+       "art": "★★",
+       "titel": "Drei Reaktionstypen",
+       "anker": "a22"
+      },
+      {
+       "code": "23",
+       "art": "★★★",
+       "titel": "Bauschaum",
+       "anker": "a23"
+      },
+      {
+       "code": "24",
+       "art": "★",
+       "titel": "Zuordnen",
+       "anker": "a24"
+      }
+     ]
+    },
+    {
+     "nr": 7,
+     "titel": "Kunststoffe verwerten",
+     "url": "polymere-13t/hilfen-polymere-13t.html",
+     "aufgaben": [
+      {
+       "code": "25",
+       "art": "★",
+       "titel": "Drei Wege der Verwertung",
+       "anker": "a25"
+      },
+      {
+       "code": "26",
+       "art": "★★",
+       "titel": "Nicht alles lässt sich einschmelzen",
+       "anker": "a26"
+      },
+      {
+       "code": "27",
+       "art": "★★★",
+       "titel": "Recyclingquote bewerten",
+       "anker": "a27"
+      },
+      {
+       "code": "28",
+       "art": "★★★",
+       "titel": "Biologisch abbaubar = gut?",
+       "anker": "a28"
+      }
+     ]
+    },
+    {
+     "nr": 8,
+     "titel": "Übung: Polymere",
+     "url": "polymere-13t/hilfen-polymere-13t.html",
+     "aufgaben": [
+      {
+       "code": "29",
+       "art": "★",
+       "titel": "Begriffe verbinden",
+       "anker": "a29"
+      },
+      {
+       "code": "30",
+       "art": "★★★",
+       "titel": "Mechanismus",
+       "anker": "a30"
+      },
+      {
+       "code": "31",
+       "art": "★★",
+       "titel": "Reaktionstyp erkennen",
+       "anker": "a31"
+      },
+      {
+       "code": "32",
+       "art": "★★",
+       "titel": "Struktur und Eigenschaft",
+       "anker": "a32"
+      }
+     ]
+    }
+   ]
   }
  ]
 }
