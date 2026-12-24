@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-15",
+ "stand": "2026-12-24",
  "autorin": "M. Oster-Brandt, FOS BOS Würzburg (erstellt mit KI-Unterstützung)",
  "einheiten": [
   {
@@ -2062,7 +2062,7 @@
    "lehrplan": "11S LB 5 / 11T LB 6 · Säure-Base-Reaktionen",
    "thema": "Säure-Base-Reaktionen",
    "art": "Unterricht",
-   "titel": "Säure-Base-Reaktionen (Arbeitsblätter; AB 7 und 9 nur 11T)",
+   "titel": "Säure-Base-Reaktionen (Arbeitsblätter; AB 7 und 9 nur 11T; Übung)",
    "module": [
     {
      "nr": 1,
@@ -2436,6 +2436,55 @@
        "art": "★",
        "titel": "Schwefelsaure Lösung titrieren",
        "anker": "a5"
+      }
+     ]
+    },
+    {
+     "nr": 10,
+     "titel": "Übung: Säuren, Basen und saure Lösungen (11S 4.9 · 11T 4.10)",
+     "url": "saeure-base-uebung-11/hilfen-saeure-base-uebung-11.html",
+     "aufgaben": [
+      {
+       "code": "1",
+       "art": "★",
+       "titel": "Fehler im Steckbrief",
+       "anker": "a1"
+      },
+      {
+       "code": "2",
+       "art": "★",
+       "titel": "Stoff oder Teilchen?",
+       "anker": "a2"
+      },
+      {
+       "code": "3",
+       "art": "★★",
+       "titel": "Modelle unter der Lupe",
+       "anker": "a3"
+      },
+      {
+       "code": "4",
+       "art": "★★",
+       "titel": "Satzmuster",
+       "anker": "a4"
+      },
+      {
+       "code": "5",
+       "art": "★★",
+       "titel": "Strom aus der Säure?",
+       "anker": "a5"
+      },
+      {
+       "code": "6",
+       "art": "★★",
+       "titel": "Wer gibt, wer nimmt?",
+       "anker": "a6"
+      },
+      {
+       "code": "7",
+       "art": "★★★",
+       "titel": "Neutral – oder nicht?",
+       "anker": "a7"
       }
      ]
     }
