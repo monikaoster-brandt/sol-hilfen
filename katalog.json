@@ -12519,6 +12519,385 @@
      ]
     }
    ]
+  },
+  {
+   "id": "chemie-vk-1",
+   "fach": "Chemie",
+   "schulart": "FOS",
+   "jgst": "10",
+   "zweig": "Vorklasse",
+   "klasse": "FOS Vorklasse",
+   "schuljahr": "2026/27",
+   "lehrplan": "LB 1 Wie Chemiker denken und arbeiten · LB 2 Reinstoffe und Stoffgemische",
+   "thema": "Stoffe und Laborarbeit",
+   "art": "Unterricht",
+   "titel": "Chemie Vorklasse, Kapitel 1: Stoffe und Laborarbeit",
+   "module": [
+    {
+     "nr": 1,
+     "titel": "Sicherheit im Chemieraum",
+     "url": "chemie-vk-1/hilfen-chemie-vk-1.html",
+     "aufgaben": [
+      {
+       "code": "1",
+       "art": "★",
+       "titel": "Gefahrenpiktogramme",
+       "anker": "a1"
+      },
+      {
+       "code": "2",
+       "art": "★★",
+       "titel": "Gefahrstoffe im Haushalt",
+       "anker": "a2"
+      },
+      {
+       "code": "3",
+       "art": "★★",
+       "titel": "Was macht Lisa falsch?",
+       "anker": "a3"
+      },
+      {
+       "code": "4",
+       "art": "★",
+       "titel": "Notruf",
+       "anker": "a4"
+      },
+      {
+       "code": "5",
+       "art": "★★★",
+       "titel": "Wohin mit den Resten?",
+       "anker": "a5"
+      }
+     ]
+    },
+    {
+     "nr": 2,
+     "titel": "Laborgeräte und Bunsenbrenner",
+     "url": "chemie-vk-1/hilfen-chemie-vk-1.html",
+     "aufgaben": [
+      {
+       "code": "6",
+       "art": "★",
+       "titel": "Geräte erkennen",
+       "anker": "a6"
+      },
+      {
+       "code": "7",
+       "art": "★",
+       "titel": "Wofür braucht man was?",
+       "anker": "a7"
+      },
+      {
+       "code": "8",
+       "art": "★★",
+       "titel": "Den Brenner richtig entzünden",
+       "anker": "a8"
+      },
+      {
+       "code": "9",
+       "art": "★★",
+       "titel": "Zwei Flammen",
+       "anker": "a9"
+      },
+      {
+       "code": "10",
+       "art": "★★★",
+       "titel": "Reagenzglas erhitzen",
+       "anker": "a10"
+      }
+     ]
+    },
+    {
+     "nr": 3,
+     "titel": "Physikalischer Vorgang oder chemische Reaktion?",
+     "url": "chemie-vk-1/hilfen-chemie-vk-1.html",
+     "aufgaben": [
+      {
+       "code": "11",
+       "art": "★",
+       "titel": "Aggregatzustände",
+       "anker": "a11"
+      },
+      {
+       "code": "12",
+       "art": "★★",
+       "titel": "Physik oder Chemie?",
+       "anker": "a12"
+      },
+      {
+       "code": "13",
+       "art": "★★",
+       "titel": "Versuch: Kupfer in der Flamme",
+       "anker": "a13"
+      },
+      {
+       "code": "14",
+       "art": "★★",
+       "titel": "Analyse oder Synthese?",
+       "anker": "a14"
+      },
+      {
+       "code": "15",
+       "art": "★★★",
+       "titel": "Wird Eisenwolle schwerer?",
+       "anker": "a15"
+      }
+     ]
+    },
+    {
+     "nr": 4,
+     "titel": "Aggregatzustände und Teilchenmodell",
+     "url": "chemie-vk-1/hilfen-chemie-vk-1.html",
+     "aufgaben": [
+      {
+       "code": "16",
+       "art": "★",
+       "titel": "Übergänge benennen",
+       "anker": "a16"
+      },
+      {
+       "code": "17",
+       "art": "★★",
+       "titel": "Teilchen in drei Zuständen",
+       "anker": "a17"
+      },
+      {
+       "code": "18",
+       "art": "★★",
+       "titel": "Nachgehakt",
+       "anker": "a18"
+      },
+      {
+       "code": "19",
+       "art": "★★",
+       "titel": "Eis wird erhitzt",
+       "anker": "a19"
+      },
+      {
+       "code": "20",
+       "art": "★★★",
+       "titel": "Wäsche im Frost",
+       "anker": "a20"
+      }
+     ]
+    },
+    {
+     "nr": 5,
+     "titel": "Stoffeigenschaften und Kenngrößen",
+     "url": "chemie-vk-1/hilfen-chemie-vk-1.html",
+     "aufgaben": [
+      {
+       "code": "21",
+       "art": "★",
+       "titel": "Sinne oder Messgerät?",
+       "anker": "a21"
+      },
+      {
+       "code": "22",
+       "art": "★★",
+       "titel": "Echtes Gold?",
+       "anker": "a22"
+      },
+      {
+       "code": "23",
+       "art": "★★",
+       "titel": "Eine unbekannte Flüssigkeit",
+       "anker": "a23"
+      },
+      {
+       "code": "24",
+       "art": "★★",
+       "titel": "Fest, flüssig oder gasförmig?",
+       "anker": "a24"
+      },
+      {
+       "code": "25",
+       "art": "★★★",
+       "titel": "Warum schmilzt nicht alles gleich?",
+       "anker": "a25"
+      }
+     ]
+    },
+    {
+     "nr": 6,
+     "titel": "Reinstoffe und Stoffgemische",
+     "url": "chemie-vk-1/hilfen-chemie-vk-1.html",
+     "aufgaben": [
+      {
+       "code": "26",
+       "art": "★",
+       "titel": "Gemische im Alltag",
+       "anker": "a26"
+      },
+      {
+       "code": "27",
+       "art": "★★",
+       "titel": "Was ist in den Kästen?",
+       "anker": "a27"
+      },
+      {
+       "code": "28",
+       "art": "★★",
+       "titel": "Wo bleibt der Zucker?",
+       "anker": "a28"
+      },
+      {
+       "code": "29",
+       "art": "★★",
+       "titel": "Saft und Schnaps",
+       "anker": "a29"
+      },
+      {
+       "code": "30",
+       "art": "★★★",
+       "titel": "„100 % reiner Saft“",
+       "anker": "a30"
+      }
+     ]
+    },
+    {
+     "nr": 7,
+     "titel": "Trennverfahren: Sedimentieren, Filtrieren, Eindampfen",
+     "url": "chemie-vk-1/hilfen-chemie-vk-1.html",
+     "aufgaben": [
+      {
+       "code": "31",
+       "art": "★",
+       "titel": "Welche Eigenschaft wird genutzt?",
+       "anker": "a31"
+      },
+      {
+       "code": "32",
+       "art": "★★",
+       "titel": "Dekantieren oder Filtrieren?",
+       "anker": "a32"
+      },
+      {
+       "code": "33",
+       "art": "★★",
+       "titel": "Speisesalz aus Steinsalz",
+       "anker": "a33"
+      },
+      {
+       "code": "34",
+       "art": "★★",
+       "titel": "Mit dem Magneten?",
+       "anker": "a34"
+      },
+      {
+       "code": "35",
+       "art": "★★★",
+       "titel": "Schlammiges Wasser",
+       "anker": "a35"
+      }
+     ]
+    },
+    {
+     "nr": 8,
+     "titel": "Destillation und Chromatografie",
+     "url": "chemie-vk-1/hilfen-chemie-vk-1.html",
+     "aufgaben": [
+      {
+       "code": "36",
+       "art": "★",
+       "titel": "Die Destillationsapparatur",
+       "anker": "a36"
+      },
+      {
+       "code": "37",
+       "art": "★★",
+       "titel": "Alkohol aus Wein",
+       "anker": "a37"
+      },
+      {
+       "code": "38",
+       "art": "★★",
+       "titel": "Harrys Fehler",
+       "anker": "a38"
+      },
+      {
+       "code": "39",
+       "art": "★★",
+       "titel": "Farben im Filzstift",
+       "anker": "a39"
+      },
+      {
+       "code": "40",
+       "art": "★★★",
+       "titel": "Brennspiritus",
+       "anker": "a40"
+      }
+     ]
+    },
+    {
+     "nr": 9,
+     "titel": "Trinkwasser aus Meerwasser",
+     "url": "chemie-vk-1/hilfen-chemie-vk-1.html",
+     "aufgaben": [
+      {
+       "code": "41",
+       "art": "★",
+       "titel": "Die Solardestille",
+       "anker": "a41"
+      },
+      {
+       "code": "42",
+       "art": "★★",
+       "titel": "Warum nicht filtrieren?",
+       "anker": "a42"
+      },
+      {
+       "code": "43",
+       "art": "★★",
+       "titel": "Zwei Verfahren im Vergleich",
+       "anker": "a43"
+      },
+      {
+       "code": "44",
+       "art": "★★★",
+       "titel": "Eine Anlage für die Stadt?",
+       "anker": "a44"
+      }
+     ]
+    },
+    {
+     "nr": 10,
+     "titel": "Übung: Stoffe und Laborarbeit",
+     "url": "chemie-vk-1/hilfen-chemie-vk-1.html",
+     "aufgaben": [
+      {
+       "code": "45",
+       "art": "★★",
+       "titel": "Wachsgießen",
+       "anker": "a45"
+      },
+      {
+       "code": "46",
+       "art": "★",
+       "titel": "Richtig oder falsch?",
+       "anker": "a46"
+      },
+      {
+       "code": "47",
+       "art": "★",
+       "titel": "Brennspiritus-Etikett",
+       "anker": "a47"
+      },
+      {
+       "code": "48",
+       "art": "★★",
+       "titel": "Gemische ergänzen",
+       "anker": "a48"
+      },
+      {
+       "code": "49",
+       "art": "★★★",
+       "titel": "Drei in einem",
+       "anker": "a49"
+      }
+     ]
+    }
+   ]
   }
  ]
 }
