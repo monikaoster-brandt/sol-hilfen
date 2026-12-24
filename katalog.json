@@ -11564,6 +11564,357 @@
      ]
     }
    ]
+  },
+  {
+   "id": "cytologie-fpv11",
+   "fach": "Biologie",
+   "schulart": "FOS",
+   "jgst": "11",
+   "zweig": "Gesundheit",
+   "klasse": "FOS 11 Gesundheit (fpV)",
+   "schuljahr": "2026/27",
+   "lehrplan": "Fachpraktische Vertiefung · LB 1 Cytologie",
+   "thema": "Cytologie",
+   "art": "Unterricht",
+   "titel": "Cytologie (fachpraktische Vertiefung)",
+   "module": [
+    {
+     "nr": 1,
+     "titel": "Das Lichtmikroskop",
+     "url": "cytologie-fpv11/hilfen-cytologie-fpv11.html",
+     "aufgaben": [
+      {
+       "code": "1",
+       "art": "Aufgabe",
+       "titel": "Was ist das?",
+       "anker": "a1"
+      },
+      {
+       "code": "2",
+       "art": "Aufgabe",
+       "titel": "Bau des Lichtmikroskops",
+       "anker": "a2"
+      },
+      {
+       "code": "3",
+       "art": "Aufgabe",
+       "titel": "Wie stark wird vergrößert?",
+       "anker": "a3"
+      },
+      {
+       "code": "4",
+       "art": "Aufgabe",
+       "titel": "Was kann man sehen?",
+       "anker": "a4"
+      },
+      {
+       "code": "5",
+       "art": "Aufgabe",
+       "titel": "Nichts zu sehen!",
+       "anker": "a5"
+      }
+     ]
+    },
+    {
+     "nr": 2,
+     "titel": "Präparate herstellen, färben und zeichnen",
+     "url": "cytologie-fpv11/hilfen-cytologie-fpv11.html",
+     "aufgaben": [
+      {
+       "code": "6",
+       "art": "Aufgabe",
+       "titel": "Ein Präparat der Zwiebelhaut",
+       "anker": "a6"
+      },
+      {
+       "code": "7",
+       "art": "Aufgabe",
+       "titel": "Mikroskopisch zeichnen",
+       "anker": "a7"
+      },
+      {
+       "code": "8",
+       "art": "Aufgabe",
+       "titel": "Zellen aus dem eigenen Mund",
+       "anker": "a8"
+      }
+     ]
+    },
+    {
+     "nr": 3,
+     "titel": "Kennzeichen des Lebens",
+     "url": "cytologie-fpv11/hilfen-cytologie-fpv11.html",
+     "aufgaben": [
+      {
+       "code": "9",
+       "art": "Aufgabe",
+       "titel": "Leben auf Briegel 9?",
+       "anker": "a9"
+      },
+      {
+       "code": "10",
+       "art": "Aufgabe",
+       "titel": "Ein Merkmal reicht nicht",
+       "anker": "a10"
+      },
+      {
+       "code": "11",
+       "art": "Aufgabe",
+       "titel": "Lebt ein Virus?",
+       "anker": "a11"
+      }
+     ]
+    },
+    {
+     "nr": 4,
+     "titel": "Procyte und Eucyte",
+     "url": "cytologie-fpv11/hilfen-cytologie-fpv11.html",
+     "aufgaben": [
+      {
+       "code": "12",
+       "art": "Aufgabe",
+       "titel": "Procyte und Eucyte im Vergleich",
+       "anker": "a12"
+      },
+      {
+       "code": "13",
+       "art": "Aufgabe",
+       "titel": "Wie klein ist ein Bakterium?",
+       "anker": "a13"
+      },
+      {
+       "code": "14",
+       "art": "Aufgabe",
+       "titel": "Warum Antibiotika nicht gegen Viren helfen",
+       "anker": "a14"
+      }
+     ]
+    },
+    {
+     "nr": 5,
+     "titel": "Zellorganellen – die Zelle als Fabrik",
+     "url": "cytologie-fpv11/hilfen-cytologie-fpv11.html",
+     "aufgaben": [
+      {
+       "code": "15",
+       "art": "Aufgabe",
+       "titel": "Organellen und ihre Aufgaben",
+       "anker": "a15"
+      },
+      {
+       "code": "16",
+       "art": "Aufgabe",
+       "titel": "Die Zelle als Fabrik",
+       "anker": "a16"
+      },
+      {
+       "code": "17",
+       "art": "Aufgabe",
+       "titel": "Tier oder Pflanze?",
+       "anker": "a17"
+      }
+     ]
+    },
+    {
+     "nr": 6,
+     "titel": "Zellkern, Mitochondrium und Chloroplast",
+     "url": "cytologie-fpv11/hilfen-cytologie-fpv11.html",
+     "aufgaben": [
+      {
+       "code": "18",
+       "art": "Aufgabe",
+       "titel": "Der Zellkern steuert",
+       "anker": "a18"
+      },
+      {
+       "code": "19",
+       "art": "Aufgabe",
+       "titel": "Das Mitochondrium",
+       "anker": "a19"
+      },
+      {
+       "code": "20",
+       "art": "Aufgabe",
+       "titel": "Kompartimente im Vergleich",
+       "anker": "a20"
+      }
+     ]
+    },
+    {
+     "nr": 7,
+     "titel": "Pflanzen-, Tier- und Bakterienzellen im Mikroskop",
+     "url": "cytologie-fpv11/hilfen-cytologie-fpv11.html",
+     "aufgaben": [
+      {
+       "code": "21",
+       "art": "Aufgabe",
+       "titel": "Die Wasserpest",
+       "anker": "a21"
+      },
+      {
+       "code": "22",
+       "art": "Aufgabe",
+       "titel": "Die Gleichung der Fotosynthese",
+       "anker": "a22"
+      },
+      {
+       "code": "23",
+       "art": "Aufgabe",
+       "titel": "Bakterien im Joghurt",
+       "anker": "a23"
+      },
+      {
+       "code": "24",
+       "art": "Aufgabe",
+       "titel": "Drei Zelltypen im Vergleich",
+       "anker": "a24"
+      }
+     ]
+    },
+    {
+     "nr": 8,
+     "titel": "Biomembran und Stofftransport",
+     "url": "cytologie-fpv11/hilfen-cytologie-fpv11.html",
+     "aufgaben": [
+      {
+       "code": "25",
+       "art": "Aufgabe",
+       "titel": "Aufbau der Biomembran",
+       "anker": "a25"
+      },
+      {
+       "code": "26",
+       "art": "Aufgabe",
+       "titel": "Passiv oder aktiv?",
+       "anker": "a26"
+      },
+      {
+       "code": "27",
+       "art": "Aufgabe",
+       "titel": "Infusion im Krankenhaus",
+       "anker": "a27"
+      },
+      {
+       "code": "28",
+       "art": "Aufgabe",
+       "titel": "Osmose in der Küche",
+       "anker": "a28"
+      }
+     ]
+    },
+    {
+     "nr": 9,
+     "titel": "Plasmolyse und Deplasmolyse",
+     "url": "cytologie-fpv11/hilfen-cytologie-fpv11.html",
+     "aufgaben": [
+      {
+       "code": "29",
+       "art": "Aufgabe",
+       "titel": "Hypothese",
+       "anker": "a29"
+      },
+      {
+       "code": "30",
+       "art": "Aufgabe",
+       "titel": "Versuch: Plasmolyse und Deplasmolyse",
+       "anker": "a30"
+      },
+      {
+       "code": "31",
+       "art": "Aufgabe",
+       "titel": "Erklärung auf Teilchenebene",
+       "anker": "a31"
+      },
+      {
+       "code": "32",
+       "art": "Aufgabe",
+       "titel": "Osmose im Alltag",
+       "anker": "a32"
+      }
+     ]
+    },
+    {
+     "nr": 10,
+     "titel": "Zellzyklus und Mitose",
+     "url": "cytologie-fpv11/hilfen-cytologie-fpv11.html",
+     "aufgaben": [
+      {
+       "code": "33",
+       "art": "Aufgabe",
+       "titel": "Der Zellzyklus",
+       "anker": "a33"
+      },
+      {
+       "code": "34",
+       "art": "Aufgabe",
+       "titel": "Die Phasen der Mitose",
+       "anker": "a34"
+      },
+      {
+       "code": "35",
+       "art": "Aufgabe",
+       "titel": "Mitose in der Wurzelspitze",
+       "anker": "a35"
+      }
+     ]
+    },
+    {
+     "nr": 11,
+     "titel": "Meiose und Befruchtung",
+     "url": "cytologie-fpv11/hilfen-cytologie-fpv11.html",
+     "aufgaben": [
+      {
+       "code": "36",
+       "art": "Aufgabe",
+       "titel": "Warum eine zweite Teilungsart?",
+       "anker": "a36"
+      },
+      {
+       "code": "37",
+       "art": "Aufgabe",
+       "titel": "Die Phasen der Meiose",
+       "anker": "a37"
+      },
+      {
+       "code": "38",
+       "art": "Aufgabe",
+       "titel": "Zufall und Vielfalt",
+       "anker": "a38"
+      }
+     ]
+    },
+    {
+     "nr": 12,
+     "titel": "Vom Einzeller zum Organismus",
+     "url": "cytologie-fpv11/hilfen-cytologie-fpv11.html",
+     "aufgaben": [
+      {
+       "code": "39",
+       "art": "Aufgabe",
+       "titel": "Leben im Heuaufguss",
+       "anker": "a39"
+      },
+      {
+       "code": "40",
+       "art": "Aufgabe",
+       "titel": "Einzeller, Kolonie, Vielzeller",
+       "anker": "a40"
+      },
+      {
+       "code": "41",
+       "art": "Aufgabe",
+       "titel": "Gewebe im Mikroskop",
+       "anker": "a41"
+      },
+      {
+       "code": "42",
+       "art": "Aufgabe",
+       "titel": "Vom Atom zum Organismus",
+       "anker": "a42"
+      }
+     ]
+    }
+   ]
   }
  ]
 }
