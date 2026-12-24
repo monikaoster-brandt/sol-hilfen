@@ -13204,6 +13204,342 @@
      ]
     }
    ]
+  },
+  {
+   "id": "chemie-vk-3",
+   "fach": "Chemie",
+   "schulart": "FOS",
+   "jgst": "10",
+   "zweig": "Vorklasse",
+   "klasse": "FOS Vorklasse",
+   "schuljahr": "2026/27",
+   "lehrplan": "LB 4 Formeln und Reaktionsgleichungen",
+   "thema": "Formeln und Reaktionsgleichungen",
+   "art": "Unterricht",
+   "titel": "Chemie Vorklasse, Kapitel 3: Formeln und Reaktionsgleichungen",
+   "module": [
+    {
+     "nr": 1,
+     "titel": "Die chemische Formel",
+     "url": "chemie-vk-3/hilfen-chemie-vk-3.html",
+     "aufgaben": [
+      {
+       "code": "1",
+       "art": "★",
+       "titel": "Ein kleiner Unterschied",
+       "anker": "a1"
+      },
+      {
+       "code": "2",
+       "art": "★",
+       "titel": "Formeln lesen",
+       "anker": "a2"
+      },
+      {
+       "code": "3",
+       "art": "★",
+       "titel": "Zeichnen mit Kugeln",
+       "anker": "a3"
+      },
+      {
+       "code": "4",
+       "art": "★★",
+       "titel": "Element oder Verbindung?",
+       "anker": "a4"
+      },
+      {
+       "code": "5",
+       "art": "★★★",
+       "titel": "Wo steckt der Fehler?",
+       "anker": "a5"
+      }
+     ]
+    },
+    {
+     "nr": 2,
+     "titel": "Benennung von Molekülverbindungen",
+     "url": "chemie-vk-3/hilfen-chemie-vk-3.html",
+     "aufgaben": [
+      {
+       "code": "6",
+       "art": "★",
+       "titel": "Gefährliches Dihydrogenmonoxid?",
+       "anker": "a6"
+      },
+      {
+       "code": "7",
+       "art": "★",
+       "titel": "Vom Namen zur Formel",
+       "anker": "a7"
+      },
+      {
+       "code": "8",
+       "art": "★★",
+       "titel": "Von der Formel zum Namen",
+       "anker": "a8"
+      },
+      {
+       "code": "9",
+       "art": "★★",
+       "titel": "Trivialnamen",
+       "anker": "a9"
+      },
+      {
+       "code": "10",
+       "art": "★★★",
+       "titel": "Ein Name – zwei Stoffe?",
+       "anker": "a10"
+      }
+     ]
+    },
+    {
+     "nr": 3,
+     "titel": "Ionen und Verhältnisformeln",
+     "url": "chemie-vk-3/hilfen-chemie-vk-3.html",
+     "aufgaben": [
+      {
+       "code": "11",
+       "art": "★★",
+       "titel": "Warum geben Metalle Elektronen ab?",
+       "anker": "a11"
+      },
+      {
+       "code": "12",
+       "art": "★",
+       "titel": "Ionenladungen aus dem PSE",
+       "anker": "a12"
+      },
+      {
+       "code": "13",
+       "art": "★★",
+       "titel": "Verhältnisformeln aufstellen",
+       "anker": "a13"
+      },
+      {
+       "code": "14",
+       "art": "★★",
+       "titel": "Salze mit Nebengruppenmetallen",
+       "anker": "a14"
+      },
+      {
+       "code": "15",
+       "art": "★★★",
+       "titel": "Molekülformel oder Verhältnisformel?",
+       "anker": "a15"
+      }
+     ]
+    },
+    {
+     "nr": 4,
+     "titel": "Molekül-Ionen",
+     "url": "chemie-vk-3/hilfen-chemie-vk-3.html",
+     "aufgaben": [
+      {
+       "code": "16",
+       "art": "★",
+       "titel": "Was steht auf dem Etikett?",
+       "anker": "a16"
+      },
+      {
+       "code": "17",
+       "art": "★★",
+       "titel": "Formeln mit Molekül-Ionen",
+       "anker": "a17"
+      },
+      {
+       "code": "18",
+       "art": "★★",
+       "titel": "Namen zu Formeln",
+       "anker": "a18"
+      },
+      {
+       "code": "19",
+       "art": "★★★",
+       "titel": "Atome zählen",
+       "anker": "a19"
+      }
+     ]
+    },
+    {
+     "nr": 5,
+     "titel": "Kohlenwasserstoffe und Alkohole benennen",
+     "url": "chemie-vk-3/hilfen-chemie-vk-3.html",
+     "aufgaben": [
+      {
+       "code": "20",
+       "art": "★",
+       "titel": "Gas in der Kartusche",
+       "anker": "a20"
+      },
+      {
+       "code": "21",
+       "art": "★",
+       "titel": "Die Reihe der Alkane",
+       "anker": "a21"
+      },
+      {
+       "code": "22",
+       "art": "★★",
+       "titel": "Alkan, Alken oder Alkin?",
+       "anker": "a22"
+      },
+      {
+       "code": "23",
+       "art": "★★",
+       "titel": "Alkohole",
+       "anker": "a23"
+      },
+      {
+       "code": "24",
+       "art": "★★★",
+       "titel": "Trivialnamen im Alltag",
+       "anker": "a24"
+      }
+     ]
+    },
+    {
+     "nr": 6,
+     "titel": "Reaktionsgleichungen aufstellen",
+     "url": "chemie-vk-3/hilfen-chemie-vk-3.html",
+     "aufgaben": [
+      {
+       "code": "25",
+       "art": "★★",
+       "titel": "Knallgas im Teilchenmodell",
+       "anker": "a25"
+      },
+      {
+       "code": "26",
+       "art": "★★",
+       "titel": "Ausgleichen üben",
+       "anker": "a26"
+      },
+      {
+       "code": "27",
+       "art": "★★",
+       "titel": "Eisenwolle verbrennt",
+       "anker": "a27"
+      },
+      {
+       "code": "28",
+       "art": "★★",
+       "titel": "Von der Wortgleichung zur Reaktionsgleichung",
+       "anker": "a28"
+      },
+      {
+       "code": "29",
+       "art": "★★★",
+       "titel": "Fehlersuche",
+       "anker": "a29"
+      }
+     ]
+    },
+    {
+     "nr": 7,
+     "titel": "Reaktionstypen: Synthese, Analyse, Umsetzung",
+     "url": "chemie-vk-3/hilfen-chemie-vk-3.html",
+     "aufgaben": [
+      {
+       "code": "30",
+       "art": "★★",
+       "titel": "Woher kommt der Wasserstoff?",
+       "anker": "a30"
+      },
+      {
+       "code": "31",
+       "art": "★",
+       "titel": "Synthese, Analyse oder Umsetzung?",
+       "anker": "a31"
+      },
+      {
+       "code": "32",
+       "art": "★★",
+       "titel": "Synthese und Analyse von Wasser",
+       "anker": "a32"
+      },
+      {
+       "code": "33",
+       "art": "★★★",
+       "titel": "Aluminium schweißt Schienen",
+       "anker": "a33"
+      }
+     ]
+    },
+    {
+     "nr": 8,
+     "titel": "Teilchenzahl und Stoffmenge",
+     "url": "chemie-vk-3/hilfen-chemie-vk-3.html",
+     "aufgaben": [
+      {
+       "code": "34",
+       "art": "★",
+       "titel": "Gleich viele Teilchen",
+       "anker": "a34"
+      },
+      {
+       "code": "35",
+       "art": "★★",
+       "titel": "Teilchenzahlen berechnen",
+       "anker": "a35"
+      },
+      {
+       "code": "36",
+       "art": "★★",
+       "titel": "Koeffizienten lesen",
+       "anker": "a36"
+      },
+      {
+       "code": "37",
+       "art": "★★",
+       "titel": "Wie viel wird gebraucht?",
+       "anker": "a37"
+      },
+      {
+       "code": "38",
+       "art": "★★★",
+       "titel": "Gase im Hofmann-Apparat",
+       "anker": "a38"
+      }
+     ]
+    },
+    {
+     "nr": 9,
+     "titel": "Übung: Formeln und Reaktionsgleichungen",
+     "url": "chemie-vk-3/hilfen-chemie-vk-3.html",
+     "aufgaben": [
+      {
+       "code": "39",
+       "art": "★★",
+       "titel": "Formeln und Namen",
+       "anker": "a39"
+      },
+      {
+       "code": "40",
+       "art": "★★",
+       "titel": "Tabelle ergänzen",
+       "anker": "a40"
+      },
+      {
+       "code": "41",
+       "art": "★★",
+       "titel": "Reaktionsgleichungen",
+       "anker": "a41"
+      },
+      {
+       "code": "42",
+       "art": "★★",
+       "titel": "Stoffmengen",
+       "anker": "a42"
+      },
+      {
+       "code": "43",
+       "art": "★★★",
+       "titel": "Formeln kritisch prüfen",
+       "anker": "a43"
+      }
+     ]
+    }
+   ]
   }
  ]
 }
