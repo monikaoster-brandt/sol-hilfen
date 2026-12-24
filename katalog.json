@@ -11915,6 +11915,336 @@
      ]
     }
    ]
+  },
+  {
+   "id": "gleichgewicht-12t",
+   "fach": "Chemie",
+   "schulart": "FOS",
+   "jgst": "12",
+   "zweig": "Technik",
+   "klasse": "FOS 12 Technik",
+   "schuljahr": "2026/27",
+   "lehrplan": "LB 3 Reaktionsgeschwindigkeit und chemisches Gleichgewicht",
+   "thema": "Reaktionsgeschwindigkeit und Gleichgewicht",
+   "art": "Unterricht",
+   "titel": "Reaktionsgeschwindigkeit und chemisches Gleichgewicht",
+   "module": [
+    {
+     "nr": 1,
+     "titel": "Die Reaktionsgeschwindigkeit",
+     "url": "gleichgewicht-12t/hilfen-gleichgewicht-12t.html",
+     "aufgaben": [
+      {
+       "code": "1",
+       "art": "Aufgabe",
+       "titel": "Schnell oder langsam?",
+       "anker": "a1"
+      },
+      {
+       "code": "2",
+       "art": "Aufgabe",
+       "titel": "Ein Volumen-Zeit-Diagramm auswerten",
+       "anker": "a2"
+      },
+      {
+       "code": "3",
+       "art": "Aufgabe",
+       "titel": "Mittlere und momentane Geschwindigkeit",
+       "anker": "a3"
+      }
+     ]
+    },
+    {
+     "nr": 2,
+     "titel": "Wovon hängt die Reaktionsgeschwindigkeit ab?",
+     "url": "gleichgewicht-12t/hilfen-gleichgewicht-12t.html",
+     "aufgaben": [
+      {
+       "code": "4",
+       "art": "Aufgabe",
+       "titel": "Versuche zur Reaktionsgeschwindigkeit",
+       "anker": "a4"
+      },
+      {
+       "code": "5",
+       "art": "Aufgabe",
+       "titel": "Reaktionsgleichungen",
+       "anker": "a5"
+      },
+      {
+       "code": "6",
+       "art": "Aufgabe",
+       "titel": "Mehl explodiert?",
+       "anker": "a6"
+      },
+      {
+       "code": "7",
+       "art": "Aufgabe",
+       "titel": "Die RGT-Regel",
+       "anker": "a7"
+      }
+     ]
+    },
+    {
+     "nr": 3,
+     "titel": "Stoßtheorie und Aktivierungsenergie",
+     "url": "gleichgewicht-12t/hilfen-gleichgewicht-12t.html",
+     "aufgaben": [
+      {
+       "code": "8",
+       "art": "Aufgabe",
+       "titel": "Wann reagieren Teilchen?",
+       "anker": "a8"
+      },
+      {
+       "code": "9",
+       "art": "Aufgabe",
+       "titel": "Die Einflussfaktoren auf Teilchenebene",
+       "anker": "a9"
+      },
+      {
+       "code": "10",
+       "art": "Aufgabe",
+       "titel": "Das Energiediagramm",
+       "anker": "a10"
+      }
+     ]
+    },
+    {
+     "nr": 4,
+     "titel": "Katalyse",
+     "url": "gleichgewicht-12t/hilfen-gleichgewicht-12t.html",
+     "aufgaben": [
+      {
+       "code": "11",
+       "art": "Aufgabe",
+       "titel": "Wie wirkt ein Katalysator?",
+       "anker": "a11"
+      },
+      {
+       "code": "12",
+       "art": "Aufgabe",
+       "titel": "Der Autoabgaskatalysator",
+       "anker": "a12"
+      },
+      {
+       "code": "13",
+       "art": "Aufgabe",
+       "titel": "Katalysator und Umwelt",
+       "anker": "a13"
+      }
+     ]
+    },
+    {
+     "nr": 5,
+     "titel": "Das chemische Gleichgewicht",
+     "url": "gleichgewicht-12t/hilfen-gleichgewicht-12t.html",
+     "aufgaben": [
+      {
+       "code": "14",
+       "art": "Aufgabe",
+       "titel": "Der Stechheber-Modellversuch",
+       "anker": "a14"
+      },
+      {
+       "code": "15",
+       "art": "Aufgabe",
+       "titel": "Die Estersynthese im Gleichgewicht",
+       "anker": "a15"
+      }
+     ]
+    },
+    {
+     "nr": 6,
+     "titel": "Das Massenwirkungsgesetz",
+     "url": "gleichgewicht-12t/hilfen-gleichgewicht-12t.html",
+     "aufgaben": [
+      {
+       "code": "16",
+       "art": "Aufgabe",
+       "titel": "Das MWG aufstellen",
+       "anker": "a16"
+      },
+      {
+       "code": "17",
+       "art": "Aufgabe",
+       "titel": "Die Gleichgewichtskonstante berechnen",
+       "anker": "a17"
+      },
+      {
+       "code": "18",
+       "art": "Aufgabe",
+       "titel": "Mehr Ester gewinnen",
+       "anker": "a18"
+      }
+     ]
+    },
+    {
+     "nr": 7,
+     "titel": "Ionenprodukt des Wassers, pH und pOH",
+     "url": "gleichgewicht-12t/hilfen-gleichgewicht-12t.html",
+     "aufgaben": [
+      {
+       "code": "19",
+       "art": "Aufgabe",
+       "titel": "Warum leitet reines Wasser?",
+       "anker": "a19"
+      },
+      {
+       "code": "20",
+       "art": "Aufgabe",
+       "titel": "pH und pOH berechnen",
+       "anker": "a20"
+      },
+      {
+       "code": "21",
+       "art": "Aufgabe",
+       "titel": "Verdünnen",
+       "anker": "a21"
+      }
+     ]
+    },
+    {
+     "nr": 8,
+     "titel": "Säure- und Basenkonstanten",
+     "url": "gleichgewicht-12t/hilfen-gleichgewicht-12t.html",
+     "aufgaben": [
+      {
+       "code": "22",
+       "art": "Aufgabe",
+       "titel": "Die Säurekonstante herleiten",
+       "anker": "a22"
+      },
+      {
+       "code": "23",
+       "art": "Aufgabe",
+       "titel": "Stark oder schwach?",
+       "anker": "a23"
+      },
+      {
+       "code": "24",
+       "art": "Aufgabe",
+       "titel": "Vorsicht, ätzend!",
+       "anker": "a24"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "elektrochemie-12t",
+   "fach": "Chemie",
+   "schulart": "FOS",
+   "jgst": "12",
+   "zweig": "Technik",
+   "klasse": "FOS 12 Technik",
+   "schuljahr": "2026/27",
+   "lehrplan": "LB 4 Redoxreaktionen und Elektrochemie",
+   "thema": "Elektrochemie",
+   "art": "Unterricht",
+   "titel": "Elektrochemie – Strom aus chemischen Reaktionen",
+   "module": [
+    {
+     "nr": 1,
+     "titel": "Die galvanische Zelle",
+     "url": "elektrochemie-12t/hilfen-elektrochemie-12t.html",
+     "aufgaben": [
+      {
+       "code": "1",
+       "art": "Aufgabe",
+       "titel": "Strom aus Zink und Kupfer?",
+       "anker": "a1"
+      },
+      {
+       "code": "2",
+       "art": "Aufgabe",
+       "titel": "Versuch: Das Daniell-Element",
+       "anker": "a2"
+      },
+      {
+       "code": "3",
+       "art": "Aufgabe",
+       "titel": "Die Vorgänge im Daniell-Element",
+       "anker": "a3"
+      }
+     ]
+    },
+    {
+     "nr": 2,
+     "titel": "Die elektrochemische Spannungsreihe",
+     "url": "elektrochemie-12t/hilfen-elektrochemie-12t.html",
+     "aufgaben": [
+      {
+       "code": "4",
+       "art": "Aufgabe",
+       "titel": "Spannungen vorhersagen",
+       "anker": "a4"
+      },
+      {
+       "code": "5",
+       "art": "Aufgabe",
+       "titel": "Läuft die Reaktion ab?",
+       "anker": "a5"
+      },
+      {
+       "code": "6",
+       "art": "Aufgabe",
+       "titel": "Opferanode",
+       "anker": "a6"
+      }
+     ]
+    },
+    {
+     "nr": 3,
+     "titel": "Der Blei-Akkumulator",
+     "url": "elektrochemie-12t/hilfen-elektrochemie-12t.html",
+     "aufgaben": [
+      {
+       "code": "7",
+       "art": "Aufgabe",
+       "titel": "Entladen des Bleiakkus",
+       "anker": "a7"
+      },
+      {
+       "code": "8",
+       "art": "Aufgabe",
+       "titel": "Laden",
+       "anker": "a8"
+      },
+      {
+       "code": "9",
+       "art": "Aufgabe",
+       "titel": "Eine 12-V-Autobatterie",
+       "anker": "a9"
+      }
+     ]
+    },
+    {
+     "nr": 4,
+     "titel": "Lithium-Ionen-Akku und Brennstoffzelle",
+     "url": "elektrochemie-12t/hilfen-elektrochemie-12t.html",
+     "aufgaben": [
+      {
+       "code": "10",
+       "art": "Aufgabe",
+       "titel": "Der Lithium-Ionen-Akku",
+       "anker": "a10"
+      },
+      {
+       "code": "11",
+       "art": "Aufgabe",
+       "titel": "Modellversuch Brennstoffzelle",
+       "anker": "a11"
+      },
+      {
+       "code": "12",
+       "art": "Aufgabe",
+       "titel": "Die Brennstoffzelle",
+       "anker": "a12"
+      }
+     ]
+    }
+   ]
   }
  ]
 }
