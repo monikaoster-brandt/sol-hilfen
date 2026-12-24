@@ -14103,6 +14103,393 @@
      ]
     }
    ]
+  },
+  {
+   "id": "chemie-13t-1",
+   "fach": "Chemie",
+   "schulart": "FOS",
+   "jgst": "13",
+   "zweig": "Technik",
+   "klasse": "FOS 13T",
+   "schuljahr": "2026/27",
+   "lehrplan": "LB 2 Biomoleküle",
+   "thema": "Biomoleküle",
+   "art": "Unterricht",
+   "titel": "Chemie 13T, Kapitel 1: Biomoleküle",
+   "module": [
+    {
+     "nr": 1,
+     "titel": "Der Bau der Fette",
+     "url": "biomolekuele-13t/hilfen-biomolekuele-13t.html",
+     "aufgaben": [
+      {
+       "code": "1",
+       "art": "★",
+       "titel": "Fette sind Ester",
+       "anker": "a1"
+      },
+      {
+       "code": "2",
+       "art": "★★",
+       "titel": "Bildung eines Fett-Moleküls",
+       "anker": "a2"
+      },
+      {
+       "code": "3",
+       "art": "★★",
+       "titel": "Gesättigt oder ungesättigt?",
+       "anker": "a3"
+      },
+      {
+       "code": "4",
+       "art": "★★★",
+       "titel": "Fettverdauung",
+       "anker": "a4"
+      }
+     ]
+    },
+    {
+     "nr": 2,
+     "titel": "Eigenschaften der Fette",
+     "url": "biomolekuele-13t/hilfen-biomolekuele-13t.html",
+     "aufgaben": [
+      {
+       "code": "5",
+       "art": "★★",
+       "titel": "Fest oder flüssig?",
+       "anker": "a5"
+      },
+      {
+       "code": "6",
+       "art": "★★",
+       "titel": "Schmelztemperaturen deuten",
+       "anker": "a6"
+      },
+      {
+       "code": "7",
+       "art": "★★",
+       "titel": "Fett und Wasser",
+       "anker": "a7"
+      },
+      {
+       "code": "8",
+       "art": "★★★",
+       "titel": "Gesunde Fette?",
+       "anker": "a8"
+      }
+     ]
+    },
+    {
+     "nr": 3,
+     "titel": "Chiralität und Fischer-Projektion",
+     "url": "biomolekuele-13t/hilfen-biomolekuele-13t.html",
+     "aufgaben": [
+      {
+       "code": "9",
+       "art": "★",
+       "titel": "Hand und Spiegelbild",
+       "anker": "a9"
+      },
+      {
+       "code": "10",
+       "art": "★★",
+       "titel": "Asymmetrische C-Atome finden",
+       "anker": "a10"
+      },
+      {
+       "code": "11",
+       "art": "★★",
+       "titel": "Fischer-Projektion zeichnen",
+       "anker": "a11"
+      },
+      {
+       "code": "12",
+       "art": "★★★",
+       "titel": "Gefährliche Enantiomere",
+       "anker": "a12"
+      }
+     ]
+    },
+    {
+     "nr": 4,
+     "titel": "Aminosäuren",
+     "url": "biomolekuele-13t/hilfen-biomolekuele-13t.html",
+     "aufgaben": [
+      {
+       "code": "13",
+       "art": "★",
+       "titel": "Bauplan der Aminosäuren",
+       "anker": "a13"
+      },
+      {
+       "code": "14",
+       "art": "★★",
+       "titel": "L-Aminosäuren",
+       "anker": "a14"
+      },
+      {
+       "code": "15",
+       "art": "★★",
+       "titel": "Aminosäuren einteilen",
+       "anker": "a15"
+      },
+      {
+       "code": "16",
+       "art": "★★★",
+       "titel": "Essenzielle Aminosäuren",
+       "anker": "a16"
+      }
+     ]
+    },
+    {
+     "nr": 5,
+     "titel": "Peptidbindung und Proteinnachweis",
+     "url": "biomolekuele-13t/hilfen-biomolekuele-13t.html",
+     "aufgaben": [
+      {
+       "code": "17",
+       "art": "★",
+       "titel": "Die Peptidbindung",
+       "anker": "a17"
+      },
+      {
+       "code": "18",
+       "art": "★★",
+       "titel": "Zwei Dipeptide",
+       "anker": "a18"
+      },
+      {
+       "code": "19",
+       "art": "★★",
+       "titel": "Biuret-Reaktion",
+       "anker": "a19"
+      },
+      {
+       "code": "20",
+       "art": "★★★",
+       "titel": "Hydrolyse eines Peptids",
+       "anker": "a20"
+      }
+     ]
+    },
+    {
+     "nr": 6,
+     "titel": "Die Struktur der Proteine",
+     "url": "biomolekuele-13t/hilfen-biomolekuele-13t.html",
+     "aufgaben": [
+      {
+       "code": "21",
+       "art": "★",
+       "titel": "Vier Strukturebenen",
+       "anker": "a21"
+      },
+      {
+       "code": "22",
+       "art": "★★",
+       "titel": "Wechselwirkungen zwischen Resten",
+       "anker": "a22"
+      },
+      {
+       "code": "23",
+       "art": "★★★",
+       "titel": "Dauerwelle",
+       "anker": "a23"
+      },
+      {
+       "code": "24",
+       "art": "★★",
+       "titel": "Struktur und Funktion",
+       "anker": "a24"
+      }
+     ]
+    },
+    {
+     "nr": 7,
+     "titel": "Denaturierung von Proteinen",
+     "url": "biomolekuele-13t/hilfen-biomolekuele-13t.html",
+     "aufgaben": [
+      {
+       "code": "25",
+       "art": "★★",
+       "titel": "Versuch: Denaturierung",
+       "anker": "a25"
+      },
+      {
+       "code": "26",
+       "art": "★★★",
+       "titel": "Wirkung der Denaturierungsmittel",
+       "anker": "a26"
+      },
+      {
+       "code": "27",
+       "art": "★★",
+       "titel": "Fieber",
+       "anker": "a27"
+      },
+      {
+       "code": "28",
+       "art": "★★",
+       "titel": "Reversibel oder irreversibel?",
+       "anker": "a28"
+      }
+     ]
+    },
+    {
+     "nr": 8,
+     "titel": "Enzyme",
+     "url": "biomolekuele-13t/hilfen-biomolekuele-13t.html",
+     "aufgaben": [
+      {
+       "code": "29",
+       "art": "★",
+       "titel": "Der katalytische Zyklus",
+       "anker": "a29"
+      },
+      {
+       "code": "30",
+       "art": "★★",
+       "titel": "Schlüssel-Schloss-Prinzip",
+       "anker": "a30"
+      },
+      {
+       "code": "31",
+       "art": "★★★",
+       "titel": "Substrat- und Wirkungsspezifität",
+       "anker": "a31"
+      },
+      {
+       "code": "32",
+       "art": "★★",
+       "titel": "Enzyme im Waschmittel",
+       "anker": "a32"
+      }
+     ]
+    },
+    {
+     "nr": 9,
+     "titel": "Glucose: Kette und Ring",
+     "url": "biomolekuele-13t/hilfen-biomolekuele-13t.html",
+     "aufgaben": [
+      {
+       "code": "33",
+       "art": "★★",
+       "titel": "D-Glucose in der Fischer-Projektion",
+       "anker": "a33"
+      },
+      {
+       "code": "34",
+       "art": "★★",
+       "titel": "L-Glucose",
+       "anker": "a34"
+      },
+      {
+       "code": "35",
+       "art": "★★★",
+       "titel": "Ring-Ketten-Umlagerung",
+       "anker": "a35"
+      },
+      {
+       "code": "36",
+       "art": "★",
+       "titel": "α oder β?",
+       "anker": "a36"
+      }
+     ]
+    },
+    {
+     "nr": 10,
+     "titel": "Stärke und Cellulose",
+     "url": "biomolekuele-13t/hilfen-biomolekuele-13t.html",
+     "aufgaben": [
+      {
+       "code": "37",
+       "art": "★",
+       "titel": "Amylose und Amylopektin",
+       "anker": "a37"
+      },
+      {
+       "code": "38",
+       "art": "★★",
+       "titel": "Cellulose",
+       "anker": "a38"
+      },
+      {
+       "code": "39",
+       "art": "★★",
+       "titel": "Iod-Stärke-Nachweis",
+       "anker": "a39"
+      },
+      {
+       "code": "40",
+       "art": "★★★",
+       "titel": "Eigenschaften vergleichen",
+       "anker": "a40"
+      }
+     ]
+    },
+    {
+     "nr": 11,
+     "titel": "Ernährung und nachwachsende Rohstoffe",
+     "url": "biomolekuele-13t/hilfen-biomolekuele-13t.html",
+     "aufgaben": [
+      {
+       "code": "41",
+       "art": "★★",
+       "titel": "Energie aus der Nahrung",
+       "anker": "a41"
+      },
+      {
+       "code": "42",
+       "art": "★★",
+       "titel": "Bioethanol",
+       "anker": "a42"
+      },
+      {
+       "code": "43",
+       "art": "★★★",
+       "titel": "Tank oder Teller?",
+       "anker": "a43"
+      },
+      {
+       "code": "44",
+       "art": "★★★",
+       "titel": "Folie aus Stärke",
+       "anker": "a44"
+      }
+     ]
+    },
+    {
+     "nr": 12,
+     "titel": "Übung: Biomoleküle",
+     "url": "biomolekuele-13t/hilfen-biomolekuele-13t.html",
+     "aufgaben": [
+      {
+       "code": "45",
+       "art": "★",
+       "titel": "Biomoleküle im Überblick",
+       "anker": "a45"
+      },
+      {
+       "code": "46",
+       "art": "★★",
+       "titel": "Strukturformeln",
+       "anker": "a46"
+      },
+      {
+       "code": "47",
+       "art": "★★",
+       "titel": "Fischer-Projektion",
+       "anker": "a47"
+      },
+      {
+       "code": "48",
+       "art": "★★★",
+       "titel": "Kombinieren und erklären",
+       "anker": "a48"
+      }
+     ]
+    }
+   ]
   }
  ]
 }
