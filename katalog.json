@@ -16296,6 +16296,207 @@
      ]
     }
    ]
+  },
+  {
+   "id": "bio-13u-sehen",
+   "fach": "Biologie",
+   "schulart": "FOS/BOS",
+   "jgst": "13",
+   "zweig": "Gesundheit",
+   "klasse": "13U",
+   "schuljahr": "2026/27",
+   "lehrplan": "LB 2 Informations- und Steuerungssysteme",
+   "thema": "Auge und Sehstörungen",
+   "art": "Unterricht",
+   "titel": "Biologie 13U: Auge und Sehstörungen",
+   "module": [
+    {
+     "nr": 1,
+     "titel": "Bau und Funktion des Auges",
+     "url": "seh13u/hilfen-seh13u.html",
+     "aufgaben": [
+      {
+       "code": "1",
+       "art": "★",
+       "titel": "Bau des Auges",
+       "anker": "a1"
+      },
+      {
+       "code": "2",
+       "art": "★",
+       "titel": "Bestandteile und Funktionen",
+       "anker": "a2"
+      },
+      {
+       "code": "3",
+       "art": "★★",
+       "titel": "Die Pupille regelt den Lichteinfall",
+       "anker": "a3"
+      },
+      {
+       "code": "4",
+       "art": "★★★",
+       "titel": "Rote Augen auf dem Foto",
+       "anker": "a4"
+      }
+     ]
+    },
+    {
+     "nr": 2,
+     "titel": "Die Netzhaut – Stäbchen und Zapfen",
+     "url": "seh13u/hilfen-seh13u.html",
+     "aufgaben": [
+      {
+       "code": "5",
+       "art": "★",
+       "titel": "Der Weg des Lichts durch die Netzhaut",
+       "anker": "a5"
+      },
+      {
+       "code": "6",
+       "art": "★★",
+       "titel": "Stäbchen und Zapfen",
+       "anker": "a6"
+      },
+      {
+       "code": "7",
+       "art": "★★",
+       "titel": "Der verschwindende Stern",
+       "anker": "a7"
+      },
+      {
+       "code": "8",
+       "art": "★★",
+       "titel": "Selbstversuch: Der blinde Fleck",
+       "anker": "a8"
+      },
+      {
+       "code": "9",
+       "art": "★★★",
+       "titel": "Rot-Grün-Sehschwäche",
+       "anker": "a9"
+      }
+     ]
+    },
+    {
+     "nr": 3,
+     "titel": "Präparation eines Schweineauges",
+     "url": "seh13u/hilfen-seh13u.html",
+     "aufgaben": [
+      {
+       "code": "10",
+       "art": "★",
+       "titel": "Präparation durchführen",
+       "anker": "a10"
+      },
+      {
+       "code": "11",
+       "art": "★★",
+       "titel": "Die Netzhaut löst sich",
+       "anker": "a11"
+      },
+      {
+       "code": "12",
+       "art": "★★",
+       "titel": "Die Linse als Lupe",
+       "anker": "a12"
+      },
+      {
+       "code": "13",
+       "art": "★★",
+       "titel": "Warum ist das Auge innen schwarz?",
+       "anker": "a13"
+      }
+     ]
+    },
+    {
+     "nr": 4,
+     "titel": "Scharf sehen – Akkommodation und Fehlsichtigkeiten",
+     "url": "seh13u/hilfen-seh13u.html",
+     "aufgaben": [
+      {
+       "code": "14",
+       "art": "★",
+       "titel": "Akkommodation",
+       "anker": "a14"
+      },
+      {
+       "code": "15",
+       "art": "★★",
+       "titel": "Strahlengang bei Fehlsichtigkeit",
+       "anker": "a15"
+      },
+      {
+       "code": "16",
+       "art": "★★",
+       "titel": "Fehlsichtigkeiten im Vergleich",
+       "anker": "a16"
+      },
+      {
+       "code": "17",
+       "art": "★★★",
+       "titel": "Der Brillenpass",
+       "anker": "a17"
+      }
+     ]
+    },
+    {
+     "nr": 5,
+     "titel": "Augenerkrankungen – wenn eine Brille nicht mehr hilft",
+     "url": "seh13u/hilfen-seh13u.html",
+     "aufgaben": [
+      {
+       "code": "18",
+       "art": "★",
+       "titel": "Wie sehen Betroffene?",
+       "anker": "a18"
+      },
+      {
+       "code": "19",
+       "art": "★★",
+       "titel": "Steckbriefe",
+       "anker": "a19"
+      },
+      {
+       "code": "20",
+       "art": "★★",
+       "titel": "Glaukom",
+       "anker": "a20"
+      },
+      {
+       "code": "21",
+       "art": "★★",
+       "titel": "Perspektivwechsel",
+       "anker": "a21"
+      }
+     ]
+    },
+    {
+     "nr": 6,
+     "titel": "Kurzsichtigkeit – eine Epidemie? Medizinische Studien auswerten",
+     "url": "seh13u/hilfen-seh13u.html",
+     "aufgaben": [
+      {
+       "code": "22",
+       "art": "★",
+       "titel": "Kurzsichtigkeit weltweit",
+       "anker": "a22"
+      },
+      {
+       "code": "23",
+       "art": "★★",
+       "titel": "Die Studie aus Guangzhou",
+       "anker": "a23"
+      },
+      {
+       "code": "24",
+       "art": "★★★",
+       "titel": "Aussagekraft der Studie",
+       "anker": "a24"
+      }
+     ]
+    }
+   ]
   }
  ]
 }
