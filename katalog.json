@@ -13540,6 +13540,306 @@
      ]
     }
    ]
+  },
+  {
+   "id": "chemie-vk-4",
+   "fach": "Chemie",
+   "schulart": "FOS",
+   "jgst": "10",
+   "zweig": "Vorklasse",
+   "klasse": "FOS Vorklasse",
+   "schuljahr": "2026/27",
+   "lehrplan": "LB 5 Chemische Bindungen",
+   "thema": "Chemische Bindungen",
+   "art": "Unterricht",
+   "titel": "Chemie Vorklasse, Kapitel 4: Chemische Bindungen",
+   "module": [
+    {
+     "nr": 1,
+     "titel": "Salze, molekulare Stoffe, Metalle",
+     "url": "chemie-vk-4/hilfen-chemie-vk-4.html",
+     "aufgaben": [
+      {
+       "code": "1",
+       "art": "★",
+       "titel": "Leitet es oder leitet es nicht?",
+       "anker": "a1"
+      },
+      {
+       "code": "2",
+       "art": "★★",
+       "titel": "Stoffsteckbriefe auswerten",
+       "anker": "a2"
+      },
+      {
+       "code": "3",
+       "art": "★",
+       "titel": "Hammer-Test",
+       "anker": "a3"
+      },
+      {
+       "code": "4",
+       "art": "★★",
+       "titel": "Ein unbekannter Stoff",
+       "anker": "a4"
+      }
+     ]
+    },
+    {
+     "nr": 2,
+     "titel": "Ionenbindung und Ionengitter",
+     "url": "chemie-vk-4/hilfen-chemie-vk-4.html",
+     "aufgaben": [
+      {
+       "code": "5",
+       "art": "★★",
+       "titel": "Vom Atom zum Ion",
+       "anker": "a5"
+      },
+      {
+       "code": "6",
+       "art": "★★",
+       "titel": "Energiestufenmodelle zeichnen",
+       "anker": "a6"
+      },
+      {
+       "code": "7",
+       "art": "★",
+       "titel": "Das Ionengitter",
+       "anker": "a7"
+      },
+      {
+       "code": "8",
+       "art": "★★★",
+       "titel": "Eigenschaften erklären",
+       "anker": "a8"
+      }
+     ]
+    },
+    {
+     "nr": 3,
+     "titel": "Die Atombindung",
+     "url": "chemie-vk-4/hilfen-chemie-vk-4.html",
+     "aufgaben": [
+      {
+       "code": "9",
+       "art": "★★",
+       "titel": "Teilen statt abgeben",
+       "anker": "a9"
+      },
+      {
+       "code": "10",
+       "art": "★★",
+       "titel": "Bindungen zählen",
+       "anker": "a10"
+      },
+      {
+       "code": "11",
+       "art": "★★",
+       "titel": "Strukturformeln lesen",
+       "anker": "a11"
+      },
+      {
+       "code": "12",
+       "art": "★★",
+       "titel": "Strukturformeln zeichnen",
+       "anker": "a12"
+      }
+     ]
+    },
+    {
+     "nr": 4,
+     "titel": "Mehrfachbindungen und molekulare Stoffe",
+     "url": "chemie-vk-4/hilfen-chemie-vk-4.html",
+     "aufgaben": [
+      {
+       "code": "13",
+       "art": "★★",
+       "titel": "Zwei oder drei Paare",
+       "anker": "a13"
+      },
+      {
+       "code": "14",
+       "art": "★★",
+       "titel": "Kohlenstoffdioxid, Ethen und Ethin",
+       "anker": "a14"
+      },
+      {
+       "code": "15",
+       "art": "★★★",
+       "titel": "Strukturformeln mit Mehrfachbindungen",
+       "anker": "a15"
+      },
+      {
+       "code": "16",
+       "art": "★★",
+       "titel": "Warum ist Wachs weich?",
+       "anker": "a16"
+      }
+     ]
+    },
+    {
+     "nr": 5,
+     "titel": "Die Metallbindung",
+     "url": "chemie-vk-4/hilfen-chemie-vk-4.html",
+     "aufgaben": [
+      {
+       "code": "17",
+       "art": "★",
+       "titel": "Das Elektronengasmodell",
+       "anker": "a17"
+      },
+      {
+       "code": "18",
+       "art": "★★",
+       "titel": "Metalle leiten",
+       "anker": "a18"
+      },
+      {
+       "code": "19",
+       "art": "★★★",
+       "titel": "Blattgold",
+       "anker": "a19"
+      },
+      {
+       "code": "20",
+       "art": "★",
+       "titel": "Steckbrief Metallbindung",
+       "anker": "a20"
+      }
+     ]
+    },
+    {
+     "nr": 6,
+     "titel": "Bindungsarten im Vergleich",
+     "url": "chemie-vk-4/hilfen-chemie-vk-4.html",
+     "aufgaben": [
+      {
+       "code": "21",
+       "art": "★",
+       "titel": "Bindungsart erkennen",
+       "anker": "a21"
+      },
+      {
+       "code": "22",
+       "art": "★★",
+       "titel": "Übersicht",
+       "anker": "a22"
+      },
+      {
+       "code": "23",
+       "art": "★★★",
+       "titel": "Streusalz im Winter",
+       "anker": "a23"
+      },
+      {
+       "code": "24",
+       "art": "★★",
+       "titel": "Das richtige Material",
+       "anker": "a24"
+      }
+     ]
+    },
+    {
+     "nr": 7,
+     "titel": "Nachweis von Halogenid-Ionen",
+     "url": "chemie-vk-4/hilfen-chemie-vk-4.html",
+     "aufgaben": [
+      {
+       "code": "25",
+       "art": "★",
+       "titel": "Halogenid-Ionen nachweisen",
+       "anker": "a25"
+      },
+      {
+       "code": "26",
+       "art": "★★",
+       "titel": "Ionengleichungen",
+       "anker": "a26"
+      },
+      {
+       "code": "27",
+       "art": "★★",
+       "titel": "Versuchsprotokoll",
+       "anker": "a27"
+      },
+      {
+       "code": "28",
+       "art": "★★★",
+       "titel": "Leitungswasser untersuchen",
+       "anker": "a28"
+      }
+     ]
+    },
+    {
+     "nr": 8,
+     "titel": "Nachweis von Sulfat- und Carbonat-Ionen",
+     "url": "chemie-vk-4/hilfen-chemie-vk-4.html",
+     "aufgaben": [
+      {
+       "code": "29",
+       "art": "★",
+       "titel": "Sulfat-Ionen",
+       "anker": "a29"
+      },
+      {
+       "code": "30",
+       "art": "★★",
+       "titel": "Carbonat-Ionen",
+       "anker": "a30"
+      },
+      {
+       "code": "31",
+       "art": "★",
+       "titel": "Kationen nachweisen",
+       "anker": "a31"
+      },
+      {
+       "code": "32",
+       "art": "★★★",
+       "titel": "Ein unbekanntes Salz",
+       "anker": "a32"
+      }
+     ]
+    },
+    {
+     "nr": 9,
+     "titel": "Übung: Chemische Bindungen",
+     "url": "chemie-vk-4/hilfen-chemie-vk-4.html",
+     "aufgaben": [
+      {
+       "code": "33",
+       "art": "★",
+       "titel": "Bindungsart und Eigenschaften",
+       "anker": "a33"
+      },
+      {
+       "code": "34",
+       "art": "★★",
+       "titel": "Strukturformeln",
+       "anker": "a34"
+      },
+      {
+       "code": "35",
+       "art": "★★",
+       "titel": "Energiestufenmodelle",
+       "anker": "a35"
+      },
+      {
+       "code": "36",
+       "art": "★★",
+       "titel": "Spröde oder duktil?",
+       "anker": "a36"
+      },
+      {
+       "code": "37",
+       "art": "★★★",
+       "titel": "Detektivarbeit",
+       "anker": "a37"
+      }
+     ]
+    }
+   ]
   }
  ]
 }
