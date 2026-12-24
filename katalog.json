@@ -12245,6 +12245,120 @@
      ]
     }
    ]
+  },
+  {
+   "id": "mechanismen-12t",
+   "fach": "Chemie",
+   "schulart": "FOS",
+   "jgst": "12",
+   "zweig": "Technik",
+   "klasse": "FOS 12 Technik",
+   "schuljahr": "2026/27",
+   "lehrplan": "LB 2 Funktionelle Gruppen und Reaktionsmechanismen",
+   "thema": "Reaktionsmechanismen",
+   "art": "Unterricht",
+   "titel": "Nucleophile Substitution, Halbacetal und Esterhydrolyse",
+   "module": [
+    {
+     "nr": 1,
+     "titel": "Die nucleophile Substitution",
+     "url": "mechanismen-12t/hilfen-mechanismen-12t.html",
+     "aufgaben": [
+      {
+       "code": "1",
+       "art": "Aufgabe",
+       "titel": "Woher kommen die Chlorid-Ionen?",
+       "anker": "a1"
+      },
+      {
+       "code": "2",
+       "art": "Aufgabe",
+       "titel": "Der Mechanismus",
+       "anker": "a2"
+      },
+      {
+       "code": "3",
+       "art": "Aufgabe",
+       "titel": "Übertragen",
+       "anker": "a3"
+      },
+      {
+       "code": "4",
+       "art": "Aufgabe",
+       "titel": "Reaktionstypen vergleichen",
+       "anker": "a4"
+      }
+     ]
+    },
+    {
+     "nr": 2,
+     "titel": "Halbacetal und Acetal – die nucleophile Addition",
+     "url": "mechanismen-12t/hilfen-mechanismen-12t.html",
+     "aufgaben": [
+      {
+       "code": "5",
+       "art": "Aufgabe",
+       "titel": "Ketten- oder Ringform?",
+       "anker": "a5"
+      },
+      {
+       "code": "6",
+       "art": "Aufgabe",
+       "titel": "Elektrophil und Nucleophil",
+       "anker": "a6"
+      },
+      {
+       "code": "7",
+       "art": "Aufgabe",
+       "titel": "Der Mechanismus der Halbacetalbildung",
+       "anker": "a7"
+      },
+      {
+       "code": "8",
+       "art": "Aufgabe",
+       "titel": "Vom Halbacetal zum Acetal",
+       "anker": "a8"
+      },
+      {
+       "code": "9",
+       "art": "Aufgabe",
+       "titel": "Übertragen",
+       "anker": "a9"
+      }
+     ]
+    },
+    {
+     "nr": 3,
+     "titel": "Die Esterhydrolyse",
+     "url": "mechanismen-12t/hilfen-mechanismen-12t.html",
+     "aufgaben": [
+      {
+       "code": "10",
+       "art": "Aufgabe",
+       "titel": "Die Farbe verschwindet",
+       "anker": "a10"
+      },
+      {
+       "code": "11",
+       "art": "Aufgabe",
+       "titel": "Der Mechanismus der basischen Esterhydrolyse",
+       "anker": "a11"
+      },
+      {
+       "code": "12",
+       "art": "Aufgabe",
+       "titel": "Sauer oder basisch?",
+       "anker": "a12"
+      },
+      {
+       "code": "13",
+       "art": "Aufgabe",
+       "titel": "Verseifung",
+       "anker": "a13"
+      }
+     ]
+    }
+   ]
   }
  ]
 }
