@@ -12898,6 +12898,312 @@
      ]
     }
    ]
+  },
+  {
+   "id": "chemie-vk-2",
+   "fach": "Chemie",
+   "schulart": "FOS",
+   "jgst": "10",
+   "zweig": "Vorklasse",
+   "klasse": "FOS Vorklasse",
+   "schuljahr": "2026/27",
+   "lehrplan": "LB 3 Atombau und Periodensystem",
+   "thema": "Atombau und Periodensystem",
+   "art": "Unterricht",
+   "titel": "Chemie Vorklasse, Kapitel 2: Atombau und Periodensystem",
+   "module": [
+    {
+     "nr": 1,
+     "titel": "Atome nach Dalton",
+     "url": "chemie-vk-2/hilfen-chemie-vk-2.html",
+     "aufgaben": [
+      {
+       "code": "1",
+       "art": "★★",
+       "titel": "Weniger als 100 mL?",
+       "anker": "a1"
+      },
+      {
+       "code": "2",
+       "art": "★",
+       "titel": "Daltons Atome",
+       "anker": "a2"
+      },
+      {
+       "code": "3",
+       "art": "★★",
+       "titel": "Atom, Molekül, Element",
+       "anker": "a3"
+      },
+      {
+       "code": "4",
+       "art": "★★",
+       "titel": "Dalton erklärt die Massenerhaltung",
+       "anker": "a4"
+      },
+      {
+       "code": "5",
+       "art": "★★★",
+       "titel": "Grenzen des Modells",
+       "anker": "a5"
+      }
+     ]
+    },
+    {
+     "nr": 2,
+     "titel": "Rutherfords Streuversuch und Kern-Hülle-Modell",
+     "url": "chemie-vk-2/hilfen-chemie-vk-2.html",
+     "aufgaben": [
+      {
+       "code": "6",
+       "art": "★",
+       "titel": "Was erwartete Rutherford?",
+       "anker": "a6"
+      },
+      {
+       "code": "7",
+       "art": "★★",
+       "titel": "Was wirklich geschah",
+       "anker": "a7"
+      },
+      {
+       "code": "8",
+       "art": "★",
+       "titel": "Das Kern-Hülle-Modell",
+       "anker": "a8"
+      },
+      {
+       "code": "9",
+       "art": "★★★",
+       "titel": "Stecknadel im Stadion",
+       "anker": "a9"
+      }
+     ]
+    },
+    {
+     "nr": 3,
+     "titel": "Elementarteilchen und Symbolschreibweise",
+     "url": "chemie-vk-2/hilfen-chemie-vk-2.html",
+     "aufgaben": [
+      {
+       "code": "10",
+       "art": "★",
+       "titel": "Steckbriefe der Elementarteilchen",
+       "anker": "a10"
+      },
+      {
+       "code": "11",
+       "art": "★★",
+       "titel": "Lesen im Symbol",
+       "anker": "a11"
+      },
+      {
+       "code": "12",
+       "art": "★★",
+       "titel": "Warum fliegt der Kern nicht auseinander?",
+       "anker": "a12"
+      },
+      {
+       "code": "13",
+       "art": "★★",
+       "titel": "Uran",
+       "anker": "a13"
+      }
+     ]
+    },
+    {
+     "nr": 4,
+     "titel": "Isotope",
+     "url": "chemie-vk-2/hilfen-chemie-vk-2.html",
+     "aufgaben": [
+      {
+       "code": "14",
+       "art": "★",
+       "titel": "Gleich und doch verschieden",
+       "anker": "a14"
+      },
+      {
+       "code": "15",
+       "art": "★★",
+       "titel": "Krumme Atommassen",
+       "anker": "a15"
+      },
+      {
+       "code": "16",
+       "art": "★★",
+       "titel": "Wie alt ist Ötzi?",
+       "anker": "a16"
+      },
+      {
+       "code": "17",
+       "art": "★★★",
+       "titel": "Halbwertszeit",
+       "anker": "a17"
+      }
+     ]
+    },
+    {
+     "nr": 5,
+     "titel": "Das Energiestufenmodell",
+     "url": "chemie-vk-2/hilfen-chemie-vk-2.html",
+     "aufgaben": [
+      {
+       "code": "18",
+       "art": "★",
+       "titel": "Ordnung in der Hülle",
+       "anker": "a18"
+      },
+      {
+       "code": "19",
+       "art": "★★",
+       "titel": "Selbst zeichnen",
+       "anker": "a19"
+      },
+      {
+       "code": "20",
+       "art": "★★",
+       "titel": "Valenzelektronen",
+       "anker": "a20"
+      },
+      {
+       "code": "21",
+       "art": "★★★",
+       "titel": "Neon und Natrium",
+       "anker": "a21"
+      }
+     ]
+    },
+    {
+     "nr": 6,
+     "titel": "Das Periodensystem der Elemente",
+     "url": "chemie-vk-2/hilfen-chemie-vk-2.html",
+     "aufgaben": [
+      {
+       "code": "22",
+       "art": "★",
+       "titel": "Orientierung im PSE",
+       "anker": "a22"
+      },
+      {
+       "code": "23",
+       "art": "★★",
+       "titel": "Elementfamilien",
+       "anker": "a23"
+      },
+      {
+       "code": "24",
+       "art": "★★",
+       "titel": "Metalle, Halbmetalle, Nichtmetalle",
+       "anker": "a24"
+      },
+      {
+       "code": "25",
+       "art": "★★★",
+       "titel": "Rätsel-Elemente",
+       "anker": "a25"
+      }
+     ]
+    },
+    {
+     "nr": 7,
+     "titel": "Gesetzmäßigkeiten im Periodensystem",
+     "url": "chemie-vk-2/hilfen-chemie-vk-2.html",
+     "aufgaben": [
+      {
+       "code": "26",
+       "art": "★★",
+       "titel": "Wie groß sind Atome?",
+       "anker": "a26"
+      },
+      {
+       "code": "27",
+       "art": "★★",
+       "titel": "Wie fest sitzt das Elektron?",
+       "anker": "a27"
+      },
+      {
+       "code": "28",
+       "art": "★★",
+       "titel": "Alkalimetalle im Wasser",
+       "anker": "a28"
+      },
+      {
+       "code": "29",
+       "art": "★★★",
+       "titel": "Vorhersage",
+       "anker": "a29"
+      }
+     ]
+    },
+    {
+     "nr": 8,
+     "titel": "Flammenfärbung",
+     "url": "chemie-vk-2/hilfen-chemie-vk-2.html",
+     "aufgaben": [
+      {
+       "code": "30",
+       "art": "★",
+       "titel": "Farben erkennen",
+       "anker": "a30"
+      },
+      {
+       "code": "31",
+       "art": "★★",
+       "titel": "Woher kommt das Licht?",
+       "anker": "a31"
+      },
+      {
+       "code": "32",
+       "art": "★★",
+       "titel": "Feuerwerk",
+       "anker": "a32"
+      },
+      {
+       "code": "33",
+       "art": "★★★",
+       "titel": "Gelb überstrahlt alles",
+       "anker": "a33"
+      }
+     ]
+    },
+    {
+     "nr": 9,
+     "titel": "Übung: Atombau und Periodensystem",
+     "url": "chemie-vk-2/hilfen-chemie-vk-2.html",
+     "aufgaben": [
+      {
+       "code": "34",
+       "art": "★",
+       "titel": "Atombau kompakt",
+       "anker": "a34"
+      },
+      {
+       "code": "35",
+       "art": "★★",
+       "titel": "Modelle im Vergleich",
+       "anker": "a35"
+      },
+      {
+       "code": "36",
+       "art": "★★",
+       "titel": "Energiestufenmodell",
+       "anker": "a36"
+      },
+      {
+       "code": "37",
+       "art": "★",
+       "titel": "Richtig oder falsch?",
+       "anker": "a37"
+      },
+      {
+       "code": "38",
+       "art": "★★★",
+       "titel": "Steckbrief eines Elements",
+       "anker": "a38"
+      }
+     ]
+    }
+   ]
   }
  ]
 }
