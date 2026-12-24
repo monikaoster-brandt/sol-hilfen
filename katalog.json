@@ -13840,6 +13840,269 @@
      ]
     }
    ]
+  },
+  {
+   "id": "chemie-vk-5",
+   "fach": "Chemie",
+   "schulart": "FOS",
+   "jgst": "10",
+   "zweig": "Vorklasse",
+   "klasse": "FOS Vorklasse",
+   "schuljahr": "2026/27",
+   "lehrplan": "LB 6 Energetik",
+   "thema": "Energetik",
+   "art": "Unterricht",
+   "titel": "Chemie Vorklasse, Kapitel 5: Energetik",
+   "module": [
+    {
+     "nr": 1,
+     "titel": "Energie bei chemischen Reaktionen",
+     "url": "chemie-vk-5/hilfen-chemie-vk-5.html",
+     "aufgaben": [
+      {
+       "code": "1",
+       "art": "★",
+       "titel": "Warm oder kalt?",
+       "anker": "a1"
+      },
+      {
+       "code": "2",
+       "art": "★★★",
+       "titel": "Wärmekissen und Kühlpack",
+       "anker": "a2"
+      },
+      {
+       "code": "3",
+       "art": "★★",
+       "titel": "Reaktionsenergie",
+       "anker": "a3"
+      },
+      {
+       "code": "4",
+       "art": "★★",
+       "titel": "Gleichungen mit Energieumsatz",
+       "anker": "a4"
+      }
+     ]
+    },
+    {
+     "nr": 2,
+     "titel": "Systeme und Energieerhaltung",
+     "url": "chemie-vk-5/hilfen-chemie-vk-5.html",
+     "aufgaben": [
+      {
+       "code": "5",
+       "art": "★",
+       "titel": "Drei Teegefäße",
+       "anker": "a5"
+      },
+      {
+       "code": "6",
+       "art": "★★",
+       "titel": "Systeme im Labor",
+       "anker": "a6"
+      },
+      {
+       "code": "7",
+       "art": "★★",
+       "titel": "Energie geht nicht verloren",
+       "anker": "a7"
+      },
+      {
+       "code": "8",
+       "art": "★★★",
+       "titel": "Gibt es ein perfektes isoliertes System?",
+       "anker": "a8"
+      }
+     ]
+    },
+    {
+     "nr": 3,
+     "titel": "Energiediagramme und Aktivierungsenergie",
+     "url": "chemie-vk-5/hilfen-chemie-vk-5.html",
+     "aufgaben": [
+      {
+       "code": "9",
+       "art": "★★",
+       "titel": "Warum brennt das Streichholz nicht von selbst?",
+       "anker": "a9"
+      },
+      {
+       "code": "10",
+       "art": "★",
+       "titel": "Energiediagramme beschriften",
+       "anker": "a10"
+      },
+      {
+       "code": "11",
+       "art": "★★",
+       "titel": "Ein endothermes Energiediagramm",
+       "anker": "a11"
+      },
+      {
+       "code": "12",
+       "art": "★★★",
+       "titel": "Wunderkerze",
+       "anker": "a12"
+      }
+     ]
+    },
+    {
+     "nr": 4,
+     "titel": "Die Reaktionsgeschwindigkeit",
+     "url": "chemie-vk-5/hilfen-chemie-vk-5.html",
+     "aufgaben": [
+      {
+       "code": "13",
+       "art": "★★",
+       "titel": "Mehlstaub explodiert",
+       "anker": "a13"
+      },
+      {
+       "code": "14",
+       "art": "★",
+       "titel": "Einflüsse auf die Reaktionsgeschwindigkeit",
+       "anker": "a14"
+      },
+      {
+       "code": "15",
+       "art": "★",
+       "titel": "Stille Oxidation, Verbrennung, Explosion",
+       "anker": "a15"
+      },
+      {
+       "code": "16",
+       "art": "★★★",
+       "titel": "Sicherheit im Mühlenbetrieb",
+       "anker": "a16"
+      }
+     ]
+    },
+    {
+     "nr": 5,
+     "titel": "Bindungen lösen und knüpfen",
+     "url": "chemie-vk-5/hilfen-chemie-vk-5.html",
+     "aufgaben": [
+      {
+       "code": "17",
+       "art": "★★",
+       "titel": "Woher kommt die Energie?",
+       "anker": "a17"
+      },
+      {
+       "code": "18",
+       "art": "★★",
+       "titel": "Knallgas berechnen",
+       "anker": "a18"
+      },
+      {
+       "code": "19",
+       "art": "★★★",
+       "titel": "Methan verbrennt",
+       "anker": "a19"
+      },
+      {
+       "code": "20",
+       "art": "★",
+       "titel": "Lösen oder knüpfen?",
+       "anker": "a20"
+      }
+     ]
+    },
+    {
+     "nr": 6,
+     "titel": "Reaktionsenergie aus Bildungsenergien",
+     "url": "chemie-vk-5/hilfen-chemie-vk-5.html",
+     "aufgaben": [
+      {
+       "code": "21",
+       "art": "★★",
+       "titel": "Wie viel Energie steckt im Erdgas?",
+       "anker": "a21"
+      },
+      {
+       "code": "22",
+       "art": "★★",
+       "titel": "Gas für den Campingkocher",
+       "anker": "a22"
+      },
+      {
+       "code": "23",
+       "art": "★★★",
+       "titel": "Thermitverfahren",
+       "anker": "a23"
+      },
+      {
+       "code": "24",
+       "art": "★★",
+       "titel": "Wasser zerlegen",
+       "anker": "a24"
+      }
+     ]
+    },
+    {
+     "nr": 7,
+     "titel": "Katalyse",
+     "url": "chemie-vk-5/hilfen-chemie-vk-5.html",
+     "aufgaben": [
+      {
+       "code": "25",
+       "art": "★",
+       "titel": "Braunstein und Wasserstoffperoxid",
+       "anker": "a25"
+      },
+      {
+       "code": "26",
+       "art": "★★",
+       "titel": "Reaktionsgleichung",
+       "anker": "a26"
+      },
+      {
+       "code": "27",
+       "art": "★★",
+       "titel": "Katalysator im Energiediagramm",
+       "anker": "a27"
+      },
+      {
+       "code": "28",
+       "art": "★★★",
+       "titel": "Katalyse in Natur und Technik",
+       "anker": "a28"
+      }
+     ]
+    },
+    {
+     "nr": 8,
+     "titel": "Übung: Energetik",
+     "url": "chemie-vk-5/hilfen-chemie-vk-5.html",
+     "aufgaben": [
+      {
+       "code": "29",
+       "art": "★",
+       "titel": "Begriffe zuordnen",
+       "anker": "a29"
+      },
+      {
+       "code": "30",
+       "art": "★★",
+       "titel": "Energiediagramm zeichnen",
+       "anker": "a30"
+      },
+      {
+       "code": "31",
+       "art": "★★",
+       "titel": "Rechnen mit Bildungsenergien",
+       "anker": "a31"
+      },
+      {
+       "code": "32",
+       "art": "★★★",
+       "titel": "Alltag erklärt",
+       "anker": "a32"
+      }
+     ]
+    }
+   ]
   }
  ]
 }
