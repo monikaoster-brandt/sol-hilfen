@@ -12128,6 +12128,43 @@
        "anker": "a24"
       }
      ]
+    },
+    {
+     "nr": 9,
+     "titel": "Übung: Reaktionsgeschwindigkeit und chemisches Gleichgewicht",
+     "url": "gleichgewicht-12t/hilfen-gleichgewicht-12t.html",
+     "aufgaben": [
+      {
+       "code": "25",
+       "art": "Aufgabe",
+       "titel": "Reaktionsgeschwindigkeit berechnen",
+       "anker": "a25"
+      },
+      {
+       "code": "26",
+       "art": "Aufgabe",
+       "titel": "Alltag erklären",
+       "anker": "a26"
+      },
+      {
+       "code": "27",
+       "art": "Aufgabe",
+       "titel": "Massenwirkungsgesetz aufstellen",
+       "anker": "a27"
+      },
+      {
+       "code": "28",
+       "art": "Aufgabe",
+       "titel": "Gleichgewichtskonstante berechnen",
+       "anker": "a28"
+      },
+      {
+       "code": "29",
+       "art": "Aufgabe",
+       "titel": "pH-Werte",
+       "anker": "a29"
+      }
+     ]
     }
    ]
   },
@@ -12243,6 +12280,43 @@
        "anker": "a12"
       }
      ]
+    },
+    {
+     "nr": 5,
+     "titel": "Übung: Redoxreaktionen und Elektrochemie",
+     "url": "elektrochemie-12t/hilfen-elektrochemie-12t.html",
+     "aufgaben": [
+      {
+       "code": "13",
+       "art": "Aufgabe",
+       "titel": "Oxidationszahlen",
+       "anker": "a13"
+      },
+      {
+       "code": "14",
+       "art": "Aufgabe",
+       "titel": "Redoxgleichungen",
+       "anker": "a14"
+      },
+      {
+       "code": "15",
+       "art": "Aufgabe",
+       "titel": "Eine galvanische Zelle planen",
+       "anker": "a15"
+      },
+      {
+       "code": "16",
+       "art": "Aufgabe",
+       "titel": "Metalle und Säuren",
+       "anker": "a16"
+      },
+      {
+       "code": "17",
+       "art": "Aufgabe",
+       "titel": "Akku für ein E-Bike",
+       "anker": "a17"
+      }
+     ]
     }
    ]
   },
@@ -12355,6 +12429,43 @@
        "art": "Aufgabe",
        "titel": "Verseifung",
        "anker": "a13"
+      }
+     ]
+    },
+    {
+     "nr": 4,
+     "titel": "Übung: Funktionelle Gruppen und Reaktionsmechanismen",
+     "url": "mechanismen-12t/hilfen-mechanismen-12t.html",
+     "aufgaben": [
+      {
+       "code": "14",
+       "art": "Aufgabe",
+       "titel": "Benennen und Isomere",
+       "anker": "a14"
+      },
+      {
+       "code": "15",
+       "art": "Aufgabe",
+       "titel": "Reaktionstypen erkennen",
+       "anker": "a15"
+      },
+      {
+       "code": "16",
+       "art": "Aufgabe",
+       "titel": "Siedetemperaturen",
+       "anker": "a16"
+      },
+      {
+       "code": "17",
+       "art": "Aufgabe",
+       "titel": "Mechanismus formulieren",
+       "anker": "a17"
+      },
+      {
+       "code": "18",
+       "art": "Aufgabe",
+       "titel": "Vom Alken zum Ester",
+       "anker": "a18"
       }
      ]
     }
