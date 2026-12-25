@@ -16497,6 +16497,201 @@
      ]
     }
    ]
+  },
+  {
+   "id": "chem-wpk13-tenside",
+   "fach": "Chemie",
+   "schulart": "FOS",
+   "jgst": "13",
+   "zweig": "Wahlpflichtfach",
+   "klasse": "WPK 13",
+   "schuljahr": "2026/27",
+   "lehrplan": "Aspekte der Chemie 13 · LB 4 Tenside",
+   "thema": "Tenside",
+   "art": "Unterricht",
+   "titel": "Aspekte der Chemie 13: Tenside",
+   "module": [
+    {
+     "nr": 1,
+     "titel": "Von Fett zu Seife – die Verseifung",
+     "url": "tenside-wpk13/hilfen-tenside-wpk13.html",
+     "aufgaben": [
+      {
+       "code": "1",
+       "art": "★",
+       "titel": "Seife herstellen",
+       "anker": "a1"
+      },
+      {
+       "code": "2",
+       "art": "★★",
+       "titel": "Die Verseifung",
+       "anker": "a2"
+      },
+      {
+       "code": "3",
+       "art": "★★★",
+       "titel": "Warum „alkalische Esterspaltung“?",
+       "anker": "a3"
+      },
+      {
+       "code": "4",
+       "art": "★★",
+       "titel": "Kernseife oder Schmierseife?",
+       "anker": "a4"
+      }
+     ]
+    },
+    {
+     "nr": 2,
+     "titel": "Wie Tenside waschen",
+     "url": "tenside-wpk13/hilfen-tenside-wpk13.html",
+     "aufgaben": [
+      {
+       "code": "5",
+       "art": "★",
+       "titel": "Ein Teilchen mit zwei Gesichtern",
+       "anker": "a5"
+      },
+      {
+       "code": "6",
+       "art": "★★",
+       "titel": "Die schwimmende Büroklammer",
+       "anker": "a6"
+      },
+      {
+       "code": "7",
+       "art": "★★",
+       "titel": "Micellen",
+       "anker": "a7"
+      },
+      {
+       "code": "8",
+       "art": "★★",
+       "titel": "Der Waschvorgang",
+       "anker": "a8"
+      }
+     ]
+    },
+    {
+     "nr": 3,
+     "titel": "Grenzen der Seife – synthetische Tenside",
+     "url": "tenside-wpk13/hilfen-tenside-wpk13.html",
+     "aufgaben": [
+      {
+       "code": "9",
+       "art": "★★",
+       "titel": "Seife im harten Wasser",
+       "anker": "a9"
+      },
+      {
+       "code": "10",
+       "art": "★★",
+       "titel": "Seifenlösung ist alkalisch",
+       "anker": "a10"
+      },
+      {
+       "code": "11",
+       "art": "★",
+       "titel": "Tensid-Typen",
+       "anker": "a11"
+      },
+      {
+       "code": "12",
+       "art": "★★",
+       "titel": "Bessere Tenside?",
+       "anker": "a12"
+      }
+     ]
+    },
+    {
+     "nr": 4,
+     "titel": "Waschmittel und Umwelt",
+     "url": "tenside-wpk13/hilfen-tenside-wpk13.html",
+     "aufgaben": [
+      {
+       "code": "13",
+       "art": "★",
+       "titel": "Was steckt im Waschmittel?",
+       "anker": "a13"
+      },
+      {
+       "code": "14",
+       "art": "★★",
+       "titel": "Enzyme im Waschmittel",
+       "anker": "a14"
+      },
+      {
+       "code": "15",
+       "art": "★★",
+       "titel": "Tenside in der Umwelt",
+       "anker": "a15"
+      },
+      {
+       "code": "16",
+       "art": "★★★",
+       "titel": "Richtig dosieren",
+       "anker": "a16"
+      }
+     ]
+    },
+    {
+     "nr": 5,
+     "titel": "Emulgatoren",
+     "url": "tenside-wpk13/hilfen-tenside-wpk13.html",
+     "aufgaben": [
+      {
+       "code": "17",
+       "art": "★",
+       "titel": "Versuch: Öl und Wasser",
+       "anker": "a17"
+      },
+      {
+       "code": "18",
+       "art": "★★",
+       "titel": "Wie Emulgatoren wirken",
+       "anker": "a18"
+      },
+      {
+       "code": "19",
+       "art": "★",
+       "titel": "Emulgatoren im Alltag",
+       "anker": "a19"
+      }
+     ]
+    },
+    {
+     "nr": 6,
+     "titel": "Übung: Tenside",
+     "url": "tenside-wpk13/hilfen-tenside-wpk13.html",
+     "aufgaben": [
+      {
+       "code": "20",
+       "art": "★",
+       "titel": "Fachbegriffe",
+       "anker": "a20"
+      },
+      {
+       "code": "21",
+       "art": "★★",
+       "titel": "Olivenölseife",
+       "anker": "a21"
+      },
+      {
+       "code": "22",
+       "art": "★★★",
+       "titel": "Weichspüler",
+       "anker": "a22"
+      },
+      {
+       "code": "23",
+       "art": "★★",
+       "titel": "Duschgel oder Seife?",
+       "anker": "a23"
+      }
+     ]
+    }
+   ]
   }
  ]
 }
