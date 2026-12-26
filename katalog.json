@@ -12237,19 +12237,19 @@
      "aufgaben": [
       {
        "code": "1",
-       "art": "Aufgabe",
+       "art": "★",
        "titel": "Strom aus Zink und Kupfer?",
        "anker": "a1"
       },
       {
        "code": "2",
-       "art": "Aufgabe",
+       "art": "★",
        "titel": "Versuch: Das Daniell-Element",
        "anker": "a2"
       },
       {
        "code": "3",
-       "art": "Aufgabe",
+       "art": "★★",
        "titel": "Die Vorgänge im Daniell-Element",
        "anker": "a3"
       }
@@ -12262,21 +12262,27 @@
      "aufgaben": [
       {
        "code": "4",
-       "art": "Aufgabe",
-       "titel": "Spannungen vorhersagen",
+       "art": "★",
+       "titel": "Zink in Kupfersulfat-Lösung",
        "anker": "a4"
       },
       {
        "code": "5",
-       "art": "Aufgabe",
-       "titel": "Läuft die Reaktion ab?",
+       "art": "★",
+       "titel": "Spannungen vorhersagen",
        "anker": "a5"
       },
       {
        "code": "6",
-       "art": "Aufgabe",
-       "titel": "Opferanode",
+       "art": "★★",
+       "titel": "Läuft die Reaktion ab?",
        "anker": "a6"
+      },
+      {
+       "code": "7",
+       "art": "★★★",
+       "titel": "Opferanode",
+       "anker": "a7"
       }
      ]
     },
@@ -12286,22 +12292,22 @@
      "url": "elektrochemie-12t/hilfen-elektrochemie-12t.html",
      "aufgaben": [
       {
-       "code": "7",
-       "art": "Aufgabe",
-       "titel": "Entladen des Bleiakkus",
-       "anker": "a7"
-      },
-      {
        "code": "8",
-       "art": "Aufgabe",
-       "titel": "Laden",
+       "art": "★★",
+       "titel": "Entladen des Bleiakkus",
        "anker": "a8"
       },
       {
        "code": "9",
-       "art": "Aufgabe",
-       "titel": "Eine 12-V-Autobatterie",
+       "art": "★★",
+       "titel": "Laden",
        "anker": "a9"
+      },
+      {
+       "code": "10",
+       "art": "★★",
+       "titel": "Eine 12-V-Autobatterie",
+       "anker": "a10"
       }
      ]
     },
@@ -12311,22 +12317,22 @@
      "url": "elektrochemie-12t/hilfen-elektrochemie-12t.html",
      "aufgaben": [
       {
-       "code": "10",
-       "art": "Aufgabe",
-       "titel": "Der Lithium-Ionen-Akku",
-       "anker": "a10"
-      },
-      {
        "code": "11",
-       "art": "Aufgabe",
-       "titel": "Modellversuch Brennstoffzelle",
+       "art": "★★",
+       "titel": "Der Lithium-Ionen-Akku",
        "anker": "a11"
       },
       {
        "code": "12",
-       "art": "Aufgabe",
-       "titel": "Die Brennstoffzelle",
+       "art": "★★",
+       "titel": "Modellversuch Brennstoffzelle",
        "anker": "a12"
+      },
+      {
+       "code": "13",
+       "art": "★★★",
+       "titel": "Die Brennstoffzelle",
+       "anker": "a13"
       }
      ]
     },
@@ -12336,34 +12342,34 @@
      "url": "elektrochemie-12t/hilfen-elektrochemie-12t.html",
      "aufgaben": [
       {
-       "code": "13",
-       "art": "Aufgabe",
-       "titel": "Oxidationszahlen",
-       "anker": "a13"
-      },
-      {
        "code": "14",
-       "art": "Aufgabe",
-       "titel": "Redoxgleichungen",
+       "art": "★",
+       "titel": "Oxidationszahlen",
        "anker": "a14"
       },
       {
        "code": "15",
-       "art": "Aufgabe",
-       "titel": "Eine galvanische Zelle planen",
+       "art": "★",
+       "titel": "Redoxgleichungen",
        "anker": "a15"
       },
       {
        "code": "16",
-       "art": "Aufgabe",
-       "titel": "Metalle und Säuren",
+       "art": "★★",
+       "titel": "Eine galvanische Zelle planen",
        "anker": "a16"
       },
       {
        "code": "17",
-       "art": "Aufgabe",
-       "titel": "Akku für ein E-Bike",
+       "art": "★★",
+       "titel": "Metalle und Säuren",
        "anker": "a17"
+      },
+      {
+       "code": "18",
+       "art": "★★★",
+       "titel": "Akku für ein E-Bike",
+       "anker": "a18"
       }
      ]
     }
@@ -16580,27 +16586,33 @@
      "aufgaben": [
       {
        "code": "9",
-       "art": "★★",
-       "titel": "Seife im harten Wasser",
+       "art": "★",
+       "titel": "Versuch: Seife in hartem Wasser",
        "anker": "a9"
       },
       {
        "code": "10",
        "art": "★★",
-       "titel": "Seifenlösung ist alkalisch",
+       "titel": "Seife im harten Wasser",
        "anker": "a10"
       },
       {
        "code": "11",
-       "art": "★",
-       "titel": "Tensid-Typen",
+       "art": "★★",
+       "titel": "Seifenlösung ist alkalisch",
        "anker": "a11"
       },
       {
        "code": "12",
+       "art": "★",
+       "titel": "Tensid-Typen",
+       "anker": "a12"
+      },
+      {
+       "code": "13",
        "art": "★★",
        "titel": "Bessere Tenside?",
-       "anker": "a12"
+       "anker": "a13"
       }
      ]
     },
@@ -16610,28 +16622,28 @@
      "url": "tenside-wpk13/hilfen-tenside-wpk13.html",
      "aufgaben": [
       {
-       "code": "13",
+       "code": "14",
        "art": "★",
        "titel": "Was steckt im Waschmittel?",
-       "anker": "a13"
-      },
-      {
-       "code": "14",
-       "art": "★★",
-       "titel": "Enzyme im Waschmittel",
        "anker": "a14"
       },
       {
        "code": "15",
        "art": "★★",
-       "titel": "Tenside in der Umwelt",
+       "titel": "Enzyme im Waschmittel",
        "anker": "a15"
       },
       {
        "code": "16",
+       "art": "★★",
+       "titel": "Tenside in der Umwelt",
+       "anker": "a16"
+      },
+      {
+       "code": "17",
        "art": "★★★",
        "titel": "Richtig dosieren",
-       "anker": "a16"
+       "anker": "a17"
       }
      ]
     },
@@ -16641,22 +16653,22 @@
      "url": "tenside-wpk13/hilfen-tenside-wpk13.html",
      "aufgaben": [
       {
-       "code": "17",
+       "code": "18",
        "art": "★",
        "titel": "Versuch: Öl und Wasser",
-       "anker": "a17"
-      },
-      {
-       "code": "18",
-       "art": "★★",
-       "titel": "Wie Emulgatoren wirken",
        "anker": "a18"
       },
       {
        "code": "19",
+       "art": "★★",
+       "titel": "Wie Emulgatoren wirken",
+       "anker": "a19"
+      },
+      {
+       "code": "20",
        "art": "★",
        "titel": "Emulgatoren im Alltag",
-       "anker": "a19"
+       "anker": "a20"
       }
      ]
     },
@@ -16666,28 +16678,28 @@
      "url": "tenside-wpk13/hilfen-tenside-wpk13.html",
      "aufgaben": [
       {
-       "code": "20",
+       "code": "21",
        "art": "★",
        "titel": "Fachbegriffe",
-       "anker": "a20"
-      },
-      {
-       "code": "21",
-       "art": "★★",
-       "titel": "Olivenölseife",
        "anker": "a21"
       },
       {
        "code": "22",
-       "art": "★★★",
-       "titel": "Weichspüler",
+       "art": "★★",
+       "titel": "Olivenölseife",
        "anker": "a22"
       },
       {
        "code": "23",
+       "art": "★★★",
+       "titel": "Weichspüler",
+       "anker": "a23"
+      },
+      {
+       "code": "24",
        "art": "★★",
        "titel": "Duschgel oder Seife?",
-       "anker": "a23"
+       "anker": "a24"
       }
      ]
     }
