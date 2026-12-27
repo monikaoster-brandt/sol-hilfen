@@ -11625,6 +11625,12 @@
        "art": "Aufgabe",
        "titel": "Gift gegen Gift",
        "anker": "a5"
+      },
+      {
+       "code": "Fall",
+       "art": "Aufgabe",
+       "titel": "Abschluss: Giftnotruf",
+       "anker": "giftnotruf"
       }
      ]
     },
@@ -11652,6 +11658,11 @@
        "anker": "a8"
       }
      ]
+    },
+    {
+     "titel": "Giftnotruf – interaktiver Fall: Ein unbekanntes Gift (zu Stunde 25)",
+     "url": "neurobiologie-13/giftnotruf.html",
+     "aufgaben": []
     }
    ]
   },
