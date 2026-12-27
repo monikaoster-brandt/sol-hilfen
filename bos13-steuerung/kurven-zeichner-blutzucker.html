@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Kurven-Zeichner: Blutzucker</title>
+<style>
+:root{--bg:#eef2f3;--paper:#fff;--ink:#16323c;--soft:#50656e;--line:#c5d1d5;--act:#1b5e73;--mine:#1f6fd0;--sol:#c4501c;--ok:#1d6b45;--no:#8a4a00}
+*{box-sizing:border-box}
+html,body{margin:0;height:100%}
+body{background:var(--bg);color:var(--ink);font-family:"Segoe UI",Calibri,"Helvetica Neue",Arial,sans-serif;font-size:clamp(16px,1.3vw,26px);line-height:1.42;hyphens:none}
+#app{display:grid;grid-template-columns:minmax(0,1.55fr) minmax(0,1fr);grid-template-rows:auto 1fr;height:100vh;height:100dvh}
+#tabs{grid-column:1/3;display:flex;gap:.35em;padding:.5em .8em;background:var(--ink);overflow-x:auto}
+#tabs button{font:inherit;font-size:.9em;white-space:nowrap;color:#fff;background:transparent;border:2px solid transparent;border-radius:6px;padding:.35em .8em;cursor:pointer}
+#tabs button:hover{border-color:#7fa3af}
+#tabs [aria-current=true]{background:#fff;color:var(--ink);font-weight:600}
+#board{display:flex;flex-direction:column;min-height:0;min-width:0;padding:.8em}
+#g{flex:1;min-height:0;width:100%;background:var(--paper);border-radius:8px;touch-action:none;cursor:crosshair;user-select:none;-webkit-user-select:none}
+#bar{display:flex;gap:.5em;padding-top:.6em;flex-wrap:wrap;align-items:center}
+button.b{font:inherit;border-radius:6px;padding:.45em 1em;border:2px solid var(--act);background:#fff;color:var(--act);cursor:pointer}
+button.b:disabled{border-color:var(--line);color:#8a989e;cursor:default}
+button.p:not(:disabled){background:var(--act);color:#fff;font-weight:600}
+#side{overflow:auto;padding:1em 1.3em 1.4em .5em;min-width:0}
+h1{font-size:1.45em;line-height:1.15;margin:0 0 .5em;text-wrap:balance}
+h2{font-size:1.05em;margin:1.1em 0 .4em}
+p{margin:0 0 .7em}ul{margin:0 0 .7em;padding-left:1.1em}
+.fb{list-style:none;padding:0;margin:0 0 .8em}
+.fb li{display:grid;grid-template-columns:5.6em 1fr;gap:.6em;padding:.45em 0;border-top:1px solid var(--line)}
+.fb b{color:var(--ok)}.fb .n b{color:var(--no)}
+.lob{background:#dcece2;color:#123f29;border-radius:6px;padding:.6em .8em}
+details{margin:.4em 0}summary{cursor:pointer;font-weight:600;color:var(--act);padding:.2em 0}
+.src{font-size:.72em;color:var(--soft);margin-top:1.6em}
+:focus-visible{outline:3px solid #e09a1f;outline-offset:2px}
+[hidden]{display:none!important}
+@media(max-width:820px){#app{display:block;height:auto}#tabs{position:sticky;top:0;z-index:2}#board{padding:.5em}#g{height:auto;aspect-ratio:1000/680;display:block}button.b{font-size:.92em}#side{padding:.6em 1em 2em;overflow:visible}}
+</style>
+</head>
+<body>
+<div id="app">
+<nav id="tabs" aria-label="Aufgaben"></nav>
+<section id="board">
+<svg id="g" viewBox="0 0 1000 680" preserveAspectRatio="xMidYMid meet" role="img"></svg>
+<div id="bar"><button class="b p" id="chk">Prüfen</button><button class="b" id="sol">Lösung einblenden</button><button class="b" id="new">Neu zeichnen</button><button class="b" id="keep">Zweite Vorhersage</button></div>
+</section>
+<main id="side" aria-live="polite"></main>
+</div>
+<script>
+"use strict";
+const $=i=>document.getElementById(i),op=t=>`<strong>${t}</strong>`;
+/* Zeichenfläche: x 95–965, y 40–590; Kurven als 201 Werte von 0 bis 1 */
+const N=200,X0=95,X1=965,Y0=590,Y1=60,px=i=>X0+(X1-X0)*i/N,py=v=>Y0-(Y0-Y1)*v;
+const arr=f=>Array.from({length:N+1},(_,i)=>f(i/N));
+const mm=(v,k)=>arr(x=>v*x*100/(k+x*100));
+const tRaw=arr(x=>{const T=x*80;return Math.pow(2.2,(T-37)/10)/(1+Math.exp((T-44)/2.1))}),tMax=Math.max(...tRaw);
+const gauss=(m,s)=>arr(x=>.88*Math.exp(-((x*12-m)**2)/(2*s*s)));
+/* ---------- Auswertung nach Merkmalen ---------- */
+const sm=y=>y.map((_,i)=>{let s=0,n=0;for(let k=-4;k<=4;k++)if(y[i+k]!==undefined){s+=y[i+k];n++}return s/n});
+const at=(y,f)=>y[Math.round(f*N)],mx=y=>Math.max(...y),am=y=>{const m=mx(y);let a=0,b=0;y.forEach((v,i)=>{if(v>=m*.985){if(!a)a=i;b=i}});return (a+b)/2/N};
+const steigt=(y,a,b)=>{let m=0,d=0;for(let i=Math.round(a*N);i<=Math.round(b*N);i++){m=Math.max(m,y[i]);d=Math.max(d,m-y[i])}return d<.05};
+const drunter=(y,g)=>{let o=0;for(let i=8;i<=N;i++)if(y[i]>g[i]+.025)o++;return o<8};
+const flach=y=>Math.abs(at(y,1)-at(y,.75))<.07*Math.max(mx(y),.3)+.012;
+let anf=0;/* erster gezeichneter Wert, ungeglättet */const null0=()=>anf<.09;
+const Q=(ok,gut,tipp)=>({ok,t:ok?gut:tipp});
+const start=y=>Q(null0(y),"Die Kurve beginnt im Ursprung.","Überlegen Sie: Wie schnell läuft die Reaktion ganz ohne Substrat ab?");
+const inter=P=>arr(x=>{const t=x*180;let i=0;while(i<P.length-2&&t>P[i+1][0])i++;const [a,b]=[P[i],P[i+1]],m=k=>{const p=P[Math.max(0,k-1)],q=P[Math.min(P.length-1,k+1)];return (k==0||k==P.length-1||(P[k][1]-p[1])*(q[1]-P[k][1])<=0)?0:(q[1]-p[1])/(q[0]-p[0])},h=b[0]-a[0],u=(t-a[0])/h;
+ return a[1]*(1+2*u)*(1-u)**2+h*m(i)*u*(1-u)**2+b[1]*u*u*(3-2*u)+h*m(i+1)*u*u*(u-1)});
+const GES=[[0,85],[35,140],[75,112],[120,90],[180,84]],DIA=[[0,135],[75,265],[120,230],[180,185]];
+const TB=[0,30,60,90,120,150,180].map(v=>[v/180,v]);
+const A=[
+{id:"gesund",n:"Gesunde Person",h:"Blutzucker nach einer Tüte Gummibärchen",x:"Zeit nach dem Essen in min",y:"Blutzucker in mg/100 ml",t:TB,yt:[0,50,100,150,200].map(v=>[v/200,v]),hb:[.35,.5,"nüchtern: 70 bis 100"],
+ a:`Lena ist gesund und nüchtern. Sie isst eine Tüte Gummibärchen (etwa 75 g Zucker). ${op("Zeichnen Sie")}, wie sich ihr Blutzucker in den nächsten drei Stunden verändert!`,s:inter(GES).map(v=>v/200),
+ c:y=>{const v=y.map(a=>a*200),m=mx(v),p=v.indexOf(m)*180/N;return [
+  Q(v[0]>=60&&v[0]<=112,"Die Kurve beginnt im Nüchternbereich.","Lena hat noch nichts gegessen. In welchem Bereich liegt ihr Blutzucker dann?"),
+  Q(m-v[0]>=18&&p>=12&&p<=80,"Nach dem Essen steigt der Blutzucker innerhalb der ersten Stunde an.","Der Zucker gelangt aus dem Darm ins Blut. Wann müsste der höchste Wert ungefähr erreicht sein?"),
+  Q(at(v,130/180)<v[0]+28&&at(v,1)<v[0]+22,"Nach etwa zwei Stunden ist der Ausgangswert fast wieder erreicht.","Die Bauchspeicheldrüse reagiert auf den Anstieg. Was bewirkt das Hormon, das sie ausschüttet?"),
+  Q(Math.min(...v)>=55,"Der Blutzucker sinkt nicht auf null.","Nervenzellen brauchen ständig Glucose. Darf der Blutzucker so weit absinken?")]},
+ w:`${op("Erklären Sie")}, warum der Blutzucker wieder sinkt, obwohl Lena nichts dagegen unternimmt!`,
+ e:"Die β-Zellen der Langerhans-Inseln messen den Anstieg und geben Insulin ins Blut ab. Insulin bewirkt, dass Körperzellen Glucose aufnehmen und dass Leber- und Muskelzellen Glykogen aufbauen. Der Blutzucker sinkt. Dadurch wird auch weniger Insulin ausgeschüttet (negative Rückkopplung).",
+ f:["Steigt der Blutzucker, …","Insulin bewirkt, dass …","Sinkt der Blutzucker wieder, …"]},
+{id:"diabetes",n:"Diabetes mellitus",h:"Derselbe Test bei Diabetes mellitus",x:"Zeit nach dem Trinken in min",y:"Blutzucker in mg/100 ml",t:TB,yt:[0,50,100,150,200,250,300].map(v=>[v/300,v]),g:inter(GES).map(v=>v/300),gn:"gesunde Person",gp:[.3,.2],
+ a:`Beim Glucose-Toleranztest trinkt man eine Lösung mit 75 g Glucose. Vorgegeben ist die Kurve einer gesunden Person. ${op("Zeichnen Sie")} die Kurve einer Person mit unbehandeltem Diabetes mellitus!`,s:inter(DIA).map(v=>v/300),sn:"",
+ c(y){const v=y.map(a=>a*300),g=this.g.map(a=>a*300),m=mx(v);let u=0;v.forEach((a,i)=>{if(a<g[i]-4)u++});return [
+  Q(v[0]>=112,"Schon der Nüchternwert ist erhöht.","Vergleichen Sie den Startwert: Wie hoch ist der Blutzucker, wenn Insulin schon vor dem Test zu wenig wirkt?"),
+  Q(m>=185&&m-v[0]>=25,"Der Blutzucker steigt stärker an als bei der gesunden Person.","Was geschieht mit der Glucose im Blut, wenn die Körperzellen kaum Glucose aufnehmen?"),
+  Q(at(v,120/180)>=165&&u<8,"Nach zwei Stunden ist der Wert noch deutlich erhöht.","Wie schnell kann der Blutzucker sinken, wenn Insulin fehlt oder kaum wirkt? Prüfen Sie den Wert nach 120 Minuten.")]},
+ w:`${op("Stellen Sie")} zwei Hypothesen ${op("auf")}, warum der Blutzucker bei dieser Person so langsam sinkt!`,
+ e:"Hypothese 1: Die β-Zellen bilden zu wenig oder kein Insulin (Typ-1-Diabetes). Hypothese 2: Es ist Insulin vorhanden, aber die Zielzellen reagieren kaum darauf (Insulinresistenz, typisch für Typ-2-Diabetes). In beiden Fällen nehmen die Körperzellen zu wenig Glucose auf.",
+ f:["Die β-Zellen könnten …","Die Rezeptoren der Zielzellen könnten …","Deshalb bleibt die Glucose …"]}
+];
+/* ---------- Zustand und Darstellung ---------- */
+let k=0,Y=[],alt=[],res=null,offen=false,last=null,msg="";
+const leer=()=>Array(N+1).fill(null);
+const pfad=(a,c,w,x="")=>{let d="",z=0;a.forEach((v,i)=>{if(v===null){z=0;return}d+=(z?"L":"M")+px(i).toFixed(1)+" "+py(v).toFixed(1);z=1});return d?`<path d="${d}" fill="none" stroke="${c}" stroke-width="${w}" stroke-linejoin="round" stroke-linecap="round" ${x}/>`:""};
+const tx=(x,y,t,c,z=24,w=400,a="middle")=>`<text x="${x}" y="${y}" fill="${c}" font-size="${z}" font-weight="${w}" text-anchor="${a}">${t}</text>`;
+function bild(){const q=A[k];let s="";
+ const nx=q.t.length?q.t.length-1:10;for(let i=1;i<=nx;i++)s+=`<path d="M${X0+(X1-X0)*i/nx} ${Y1-10}V${Y0}" stroke="#e3eaec" stroke-width="1.5"/>`;for(let i=1;i<=10;i++)s+=`<path d="M${X0} ${Y0-(Y0-Y1)*i/10}H${X1}" stroke="#e3eaec" stroke-width="1.5"/>`;
+ q.t.forEach(([f,l])=>{const x=X0+(X1-X0)*f;s+=`<path d="M${x} ${Y0}v9" stroke="#16323c" stroke-width="3"/>`+tx(x,Y0+34,l,"#16323c")});
+ s+=`<path d="M${X0} ${Y0}V22m-9 14l9-14l9 14M${X0} ${Y0}H988m-14-9l14 9l-14 9" fill="none" stroke="#16323c" stroke-width="3.5"/>`+tx(975,664,q.x,"#16323c",26,600,"end")+`<text transform="translate(${q.yt?26:q.t.length?46:52} 320) rotate(-90)" fill="#16323c" font-size="26" font-weight="600" text-anchor="middle">${q.y}</text>`;
+ (q.yt||[]).forEach(([f,l])=>{s+=`<path d="M${X0} ${py(f)}h-9" stroke="#16323c" stroke-width="3"/>`+tx(X0-14,py(f)+8,l,"#16323c",22,400,"end")});
+ if(q.hb)s+=`<rect x="${X0}" y="${py(q.hb[1])}" width="${X1-X0}" height="${py(q.hb[0])-py(q.hb[1])}" fill="#1d6b45" opacity=".14"/>`+tx(X1-6,py(q.hb[0])+27,q.hb[2],"#1d6b45",22,600,"end");
+ if(q.hl)s+=`<path d="M${X0} ${py(q.hl[0])}H${X1}" stroke="#1d6b45" stroke-width="3" stroke-dasharray="14 9"/>`+tx(X1-6,py(q.hl[0])-12,q.hl[1],"#1d6b45",22,600,"end");
+ if(q.g)s+=pfad(q.g,"#16323c",5)+tx(X0+(X1-X0)*q.gp[0],py(q.gp[1])-10,q.gn,"#16323c",24,600,"start");
+ alt.forEach((a,i)=>s+=pfad(a,"#7a8b93",5,'stroke-dasharray="4 11"'));
+ if(offen)s+=pfad(q.s,"#c4501c",14,'opacity=".28"')+pfad(q.s,"#c4501c",4);
+ s+=pfad(Y,"#1f6fd0",7);
+ if(!Y.some(v=>v!==null)&&!offen)s+=tx(560,q.yt&&q.g?200:350,alt.length?"Zeichnen Sie eine zweite Vorhersage":"Zeichnen Sie hier mit Finger, Stift oder Maus","#50656e",28);
+ let L=[];if(Y.some(v=>v!==null))L.push(["Ihre Kurve","#1f6fd0"]);if(alt.length)L.push(["frühere Vorhersage","#7a8b93"]);if(offen)L.push(["Lösung","#c4501c"]);
+ let lx=X0+28;L.forEach(([t,c])=>{s+=`<path d="M${lx} 30h34" stroke="${c}" stroke-width="7" stroke-linecap="round" ${c=="#7a8b93"?'stroke-dasharray="3 10"':""}/>`+tx(lx+46,38,t,c,22,600,"start");lx+=70+t.length*11.6});
+ $("g").innerHTML=`<g font-family="Segoe UI,Calibri,Arial,sans-serif">${s}</g>`;$("g").setAttribute("aria-label",`Koordinatensystem: ${q.y} in Abhängigkeit von: ${q.x}`);
+ const da=Y.some(v=>v!==null);$("chk").disabled=!da;$("new").disabled=!da&&!alt.length&&!offen;$("keep").disabled=!da||alt.length>1;$("sol").disabled=!res&&!offen;$("sol").textContent=offen?"Lösung ausblenden":"Lösung einblenden"}
+function text(){const q=A[k];const auf=`<p>${q.a}</p>`;let s=`<h1>${q.h}</h1>`+(res||msg?"":auf);
+ if(msg)s+=`<p class="lob" style="background:#f7ead6;color:#5c3500">${msg}</p>`;
+ if(res){const all=res.every(r=>r.ok);s+=`<h2>Rückmeldung zu Ihrer Kurve</h2><ul class="fb">${res.map(r=>`<li class="${r.ok?"":"n"}"><b>${r.ok?"✓ passt":"→ prüfen"}</b><span>${r.t}</span></li>`).join("")}</ul>`+(all?`<p class="lob">Alle wichtigen Merkmale stimmen. ${offen?"Vergleichen Sie Ihre Kurve mit der Lösung!":"Blenden Sie jetzt die Lösung ein und vergleichen Sie!"}</p>`:`<p>Verbessern Sie Ihre Kurve: Zeichnen Sie einfach über die Stelle, die Sie ändern möchten.</p>`)}
+ else if(!msg)s+=`<ul><li>Zeichnen Sie von links nach rechts über die ganze Breite.</li><li>Wichtig ist der Verlauf, nicht der genaue Wert.</li><li>Fehler sind erlaubt. Sie können beliebig oft neu ansetzen.</li></ul>`;
+ if(offen)s+=`<h2>Jetzt sind Sie dran</h2><p>${q.w}</p><details><summary>Satzbausteine</summary><ul>${q.f.map(f=>`<li>${f}</li>`).join("")}</ul></details><details><summary>Erklärung (erst selbst formulieren!)</summary><p>${q.e}</p></details>`;
+ if(res||msg)s+=`<h2>Aufgabe</h2>`+auf;s+=`<p class="src">Die Kurven sind vereinfacht. Sie eignen sich nicht, um eigene Messwerte zu beurteilen. Monika Oster-Brandt (mit KI erstellt)</p>`;$("side").innerHTML=s}
+function draw(){$("tabs").innerHTML=A.map((q,i)=>`<button data-i="${i}" aria-current="${i==k}">${i+1} ${q.n}</button>`).join("");$("tabs").querySelectorAll("button").forEach(b=>b.onclick=()=>wahl(+b.dataset.i));bild();text()}
+function wahl(i){k=i;Y=leer();alt=[];res=null;offen=false;msg="";try{history.replaceState(null,"","#"+A[k].id)}catch(e){}draw();$("side").scrollTop=0;const c=$("tabs").children[i];c.scrollIntoView({block:"nearest",inline:"center"})}
+/* ---------- Zeichnen ---------- */
+const pos=e=>{const p=new DOMPoint(e.clientX,e.clientY).matrixTransform($("g").getScreenCTM().inverse());return [Math.max(0,Math.min(N,Math.round((p.x-X0)/(X1-X0)*N))),Math.max(0,Math.min(1.04,(Y0-p.y)/(Y0-Y1)))]};
+const setz=(a,b)=>{const [i,v]=a,[j,w]=b,n=Math.abs(j-i);if(!n)Y[j]=w;for(let t=0;t<=n&&n;t++){const x=i+Math.sign(j-i)*t;Y[x]=v+(w-v)*t/n}};
+$("g").addEventListener("pointerdown",e=>{if(e.button)return;$("g").setPointerCapture(e.pointerId);last=pos(e);setz(last,last);const war=res||msg;res=null;msg="";if(war)text();bild();e.preventDefault()});
+$("g").addEventListener("pointermove",e=>{if(!last)return;const E=e.getCoalescedEvents?e.getCoalescedEvents():[];(E.length?E:[e]).forEach(v=>{const p=pos(v);setz(last,p);last=p});bild()});
+["pointerup","pointercancel"].forEach(n=>$("g").addEventListener(n,()=>{if(last){last=null;fuell();bild()}}));
+/* kleine Lücken zwischen zwei Strichen schließen */
+function fuell(){let a=-1;for(let i=0;i<=N;i++)if(Y[i]!==null){if(a>=0&&i-a>1&&i-a<=12)setz([a,Y[a]],[i,Y[i]]);a=i}}
+function pruef(){const i0=Y.findIndex(v=>v!==null),i1=N-[...Y].reverse().findIndex(v=>v!==null),luecke=Y.slice(i0,i1+1).includes(null);res=null;msg="";
+ if(i0>12||i1<N-14)msg="Ihre Kurve ist noch nicht vollständig. Zeichnen Sie sie über die ganze Breite des Diagramms, von ganz links bis ganz rechts.";
+ else if(luecke)msg="In Ihrer Kurve ist noch eine Lücke. Schließen Sie sie, bevor Sie prüfen.";
+ else{anf=Math.max(0,Y[i0]-i0*.03);const y=Y.map((v,i)=>i<i0?Y[i0]:i>i1?Y[i1]:v),z=sm(y);if(mx(z)<.15)msg="Ihre Kurve ist sehr flach. Nutzen Sie die Höhe des Diagramms stärker aus.";else res=A[k].c(z)}
+ draw()}
+$("chk").onclick=pruef;
+$("sol").onclick=()=>{offen=!offen;draw()};
+$("new").onclick=()=>{Y=leer();alt=[];res=null;offen=false;msg="";draw()};
+$("keep").onclick=()=>{alt.push(Y);Y=leer();res=null;msg="";draw()};
+wahl(Math.max(0,A.findIndex(q=>"#"+q.id==location.hash)));
+addEventListener("hashchange",()=>{const i=A.findIndex(q=>"#"+q.id==location.hash);if(i>=0&&i!=k)wahl(i)});
+</script>
+</body>
+</html>

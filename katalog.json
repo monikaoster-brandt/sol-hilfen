@@ -1349,6 +1349,11 @@
      "aufgaben": []
     },
     {
+     "titel": "Kurven-Zeichner: Toleranzkurve und Populationswachstum",
+     "url": "oekologie/kurven-zeichner.html",
+     "aufgaben": []
+    },
+    {
      "nr": null,
      "titel": "Glossar",
      "url": "oekologie/glossar.html",
@@ -1711,6 +1716,11 @@
        "anker": "a16"
       }
      ]
+    },
+    {
+     "titel": "Hormonsystem · Kurven-Zeichner: Blutzucker (zu AB 3 und 4)",
+     "url": "bos13-steuerung/kurven-zeichner-blutzucker.html",
+     "aufgaben": []
     },
     {
      "nr": 6,
@@ -2401,6 +2411,11 @@
        "anker": "a5"
       }
      ]
+    },
+    {
+     "titel": "Simulation: Neutralisation auf Teilchenebene (zu AB 8)",
+     "url": "saeure-base/neutralisation-simulation.html",
+     "aufgaben": []
     },
     {
      "nr": 9,
@@ -8571,6 +8586,11 @@
      "nr": 2,
      "titel": "Biotische Umweltfaktoren und Populationen",
      "url": "oekologie-13gh/hilfen-oekologie13-h2.html"
+    },
+    {
+     "titel": "Kurven-Zeichner: Toleranzkurve und Populationswachstum",
+     "url": "oekologie/kurven-zeichner.html",
+     "aufgaben": []
     },
     {
      "aufgaben": [

@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex, nofollow">
+<title>Neutralisation auf Teilchenebene</title>
+<style>
+:root{--bg:#eef2f3;--ink:#16323c;--soft:#50656e;--line:#c5d1d5;--act:#1b5e73}
+*{box-sizing:border-box}html,body{margin:0;height:100%}
+body{background:var(--bg);color:var(--ink);font-family:"Segoe UI",Calibri,"Helvetica Neue",Arial,sans-serif;font-size:clamp(16px,1.3vw,26px);line-height:1.42;hyphens:none}
+#app{display:grid;grid-template-columns:minmax(0,1.45fr) minmax(0,1fr);grid-template-rows:auto 1fr;height:100vh;height:100dvh}
+#tabs{grid-column:1/3;display:flex;gap:.35em;padding:.5em .8em;background:var(--ink);overflow-x:auto}
+#tabs button{font:inherit;font-size:.9em;white-space:nowrap;color:#fff;background:transparent;border:2px solid transparent;border-radius:6px;padding:.35em .8em;cursor:pointer}
+#tabs button:hover{border-color:#7fa3af}#tabs [aria-current=true]{background:#fff;color:var(--ink);font-weight:600}
+#board{display:flex;flex-direction:column;min-height:0;min-width:0;padding:.8em}
+#g{flex:1;min-height:0;width:100%;background:#fff;border-radius:8px}
+#bar{display:flex;gap:.5em;padding-top:.6em;flex-wrap:wrap}
+button.b{font:inherit;border-radius:6px;padding:.45em .8em;border:2px solid var(--act);background:#fff;color:var(--act);cursor:pointer}
+button.b:disabled{border-color:var(--line);color:#6f7f86;cursor:default}
+button.b[aria-pressed=true]{background:#d5e6ec}
+button.p:not(:disabled){background:var(--act);color:#fff;font-weight:600}
+#side{overflow:auto;padding:1em 1.3em 1.4em .5em;min-width:0}
+h1{font-size:1.4em;line-height:1.15;margin:0 0 .5em;text-wrap:balance}h2{font-size:1.05em;margin:1.1em 0 .4em}p{margin:0 0 .7em}
+table{border-collapse:collapse;width:100%;font-variant-numeric:tabular-nums}td,th{text-align:left;padding:.28em .4em;border-top:1px solid var(--line);font-weight:400}th{font-weight:600}td:last-child,th:last-child{text-align:right;font-weight:700}
+thead th{border:0;color:var(--soft);font-weight:400;font-size:.86em}
+#q{background:#fff;border-radius:8px;padding:.8em 1em;margin-top:1em}#q h2{margin-top:0}
+details{margin:.4em 0}summary{cursor:pointer;font-weight:600;color:var(--act);padding:.2em 0}
+.eq{white-space:nowrap}.src{font-size:.72em;color:var(--soft);margin-top:1.4em}
+sub,sup{line-height:0}:focus-visible{outline:3px solid #e09a1f;outline-offset:2px}
+@media(max-width:820px){#app{display:block;height:auto}#tabs{position:sticky;top:0;z-index:2}#board{padding:.5em}#g{height:auto;aspect-ratio:1000/724;display:block}#side{padding:.4em 1em 2em;overflow:visible}button.b{font-size:.92em}}
+</style></head><body><div id="app">
+<nav id="tabs" aria-label="Lösungen"></nav>
+<section id="board"><svg id="g" viewBox="0 0 1000 724" preserveAspectRatio="xMidYMid meet" role="img" aria-label="Becherglas mit Teilchen, darüber eine Bürette mit Natronlauge, rechts ein Thermometer"></svg>
+<div id="bar"><button class="b p" id="tr">Natronlauge zutropfen</button><button class="b" id="zu" aria-pressed="false">Zuschauer-Ionen</button><button class="b" id="ei">Eindampfen</button><button class="b" id="ne">Neu beginnen</button></div></section>
+<main id="side"><h1 id="h"></h1><table><thead><tr><th>Teilchen im Becherglas</th><th>Anzahl</th></tr></thead><tbody id="z"></tbody></table><div id="q" aria-live="polite"></div>
+<p class="src">Vereinfachtes Teilchenmodell: O-Atome blau, H-Atome weiß. Die Wasser-Moleküle des Lösungsmittels sind nicht gezeichnet, nur die neu gebildeten. Monika Oster-Brandt (mit KI erstellt)</p></main></div>
+<script>
+"use strict";
+const $=i=>document.getElementById(i),op=t=>`<strong>${t}</strong>`,NS="http://www.w3.org/2000/svg";
+const S=[{id:"salzsauer",n:"Salzsaure Lösung",r:"Cl",nr:6,rn:"Chlorid-Ionen Cl⁻",salz:"Natriumchlorid, NaCl",eq:"H₃O⁺ + Cl⁻ + Na⁺ + OH⁻ → 2 H₂O + Na⁺ + Cl⁻",rt:"Natrium- und Chlorid-Ionen"},
+{id:"schwefelsauer",n:"Schwefelsaure Lösung",r:"SO",nr:3,rn:"Sulfat-Ionen SO₄²⁻",salz:"Natriumsulfat, Na₂SO₄",eq:"2 H₃O⁺ + SO₄²⁻ + 2 Na⁺ + 2 OH⁻ → 4 H₂O + 2 Na⁺ + SO₄²⁻",rt:"Natrium- und Sulfat-Ionen"}];
+const H0=6,MAX=9,L=170,R=720,T=235,B=655;/* Innenraum der Lösung */
+const FARBE=["#f2a09a","#f4ada0","#f6bfa0","#f8cf9d","#f7dc98","#f3e79c","#b5dfa6","#a6d3dc","#9cc0e4","#93aee4"];
+let k=0,n=0,P=[],busy=false,zus=false,trocken=false,temp=0,id=0,raf=0,lauf=0;
+const rad={H3O:33,OH:28,W:30,Na:19,Cl:34,SO:44};
+const kreis=(x,y,r,f,s="#16323c",w=2)=>`<circle cx="${x}" cy="${y}" r="${r}" fill="${f}" stroke="${s}" stroke-width="${w}"/>`;
+const lad=(x,y,z)=>`<circle cx="${x}" cy="${y}" r="10" fill="#fff" stroke="#16323c" stroke-width="1.8"/><path d="M${x-5.5} ${y}h11${z>0?`M${x} ${y-5.5}v11`:""}" stroke="#16323c" stroke-width="2.2"/>`;
+const hH=(a,d=21)=>kreis((Math.cos(a)*d).toFixed(1),(Math.sin(a)*d).toFixed(1),10.5,"#fff");
+const wi=[Math.PI*.21,Math.PI*.79,-Math.PI/2];
+const FORM={H3O:()=>hH(wi[0])+hH(wi[1])+`<g class="hp">${hH(wi[2])}</g>`+kreis(0,0,17,"#5b8fe0")+lad(25,-20,1),
+OH:()=>hH(wi[0])+kreis(0,0,17,"#5b8fe0")+lad(24,-20,-1),W:()=>hH(wi[0])+hH(wi[1])+kreis(0,0,17,"#5b8fe0"),
+Na:()=>kreis(0,0,18,"#f2c14b")+`<text y="6" text-anchor="middle" font-size="16" font-weight="600" fill="#16323c">Na⁺</text>`,
+Cl:()=>kreis(0,0,33,"#79c27c")+`<text y="8" text-anchor="middle" font-size="23" font-weight="600" fill="#16323c">Cl⁻</text>`,
+SO:()=>[[0,-1],[.95,.31],[-.95,.31],[0,1]].map(([a,b])=>kreis(a*24,b*24,16,"#5b8fe0")).join("")+kreis(0,0,17,"#efe06a")+`<text y="6" text-anchor="middle" font-size="17" font-weight="600" fill="#16323c">S</text><circle cx="35" cy="-29" r="13" fill="#fff" stroke="#16323c" stroke-width="1.8"/><text x="35" y="-23" text-anchor="middle" font-size="17" font-weight="700" fill="#16323c">2−</text>`};
+const zahl=t=>P.filter(p=>p.t==t).length;
+function el(t,x,y){const e=document.createElementNS(NS,"g");e.innerHTML=FORM[t]();$("teil").appendChild(e);const a=Math.random()*6.28;const p={id:id++,t,x,y,vx:Math.cos(a)*.35,vy:Math.sin(a)*.35,e,fest:false};P.push(p);stell(p);return p}
+const stell=p=>p.e.setAttribute("transform",`translate(${p.x.toFixed(1)} ${p.y.toFixed(1)})`);
+const typ=(p,t)=>{p.t=t;p.e.innerHTML=FORM[t]()};
+function grund(){$("g").innerHTML=`<g font-family="Segoe UI,Calibri,Arial,sans-serif">
+<rect id="los" x="${L-12}" y="${T-12}" width="${R-L+24}" height="${B-T+24}" rx="14" fill="${FARBE[0]}" style="transition:fill .8s"/>
+<path d="M${L-20} 170V${B+6}q0 16 16 16H${R+4}q16 0 16-16V170" fill="none" stroke="#16323c" stroke-width="5" stroke-linecap="round"/>
+<rect x="418" y="8" width="54" height="86" fill="#dfeaf6" stroke="#16323c" stroke-width="4"/><path d="M432 94l7 34h12l7-34" fill="#dfeaf6" stroke="#16323c" stroke-width="4" stroke-linejoin="round"/>
+<text x="490" y="42" font-size="24" font-weight="600" fill="#16323c">Natronlauge</text><text x="490" y="70" font-size="19" fill="#50656e">1 Tropfen: 1 Na⁺ und 1 OH⁻</text>
+<text x="872" y="196" text-anchor="middle" font-size="23" font-weight="600" fill="#16323c">Temperatur</text>
+<rect x="858" y="220" width="28" height="350" rx="14" fill="#fff" stroke="#16323c" stroke-width="4"/><rect id="tm" x="865" y="500" width="14" height="80" fill="#c4392c" style="transition:all .8s"/><circle cx="872" cy="596" r="30" fill="#c4392c" stroke="#16323c" stroke-width="4"/>
+<text id="ind" x="${(L+R)/2}" y="708" text-anchor="middle" font-size="22" font-weight="600" fill="#16323c"></text><g id="teil"></g></g>`}
+function start(){lauf++;P=[];n=0;busy=false;zus=false;trocken=false;temp=0;id=0;grund();const plaetze=[];
+ for(let r=0;r<4;r++)for(let c=0;c<5;c++)plaetze.push([L+60+c*106,T+55+r*100]);
+ const nimm=()=>plaetze.splice(Math.floor(Math.random()*plaetze.length),1)[0];
+ for(let i=0;i<H0;i++)el("H3O",...nimm());for(let i=0;i<S[k].nr;i++)el(S[k].r,...nimm());zeig()}
+function tick(){for(const p of P){if(p.fest)continue;p.vx+=(Math.random()-.5)*.09;p.vy+=(Math.random()-.5)*.09;
+  for(const q of P){if(q===p)continue;const dx=p.x-q.x,dy=p.y-q.y,d=Math.hypot(dx,dy)||1,m=rad[p.t]+rad[q.t]+9;if(d<m){const f=(m-d)*.045;p.vx+=dx/d*f;p.vy+=dy/d*f}}
+  const s=Math.hypot(p.vx,p.vy),g=1.1;if(s>g){p.vx*=g/s;p.vy*=g/s}
+  const r=rad[p.t]+5;p.x+=p.vx;p.y+=p.vy;if(p.x<L+r){p.x=L+r;p.vx=Math.abs(p.vx)}if(p.x>R-r){p.x=R-r;p.vx=-Math.abs(p.vx)}if(p.y<T+r){p.y=T+r;p.vy=Math.abs(p.vy)}if(p.y>B-r){p.y=B-r;p.vy=-Math.abs(p.vy)}stell(p)}
+ raf=requestAnimationFrame(tick)}
+const ruhig=matchMedia("(prefers-reduced-motion:reduce)").matches;
+const anim=(ms,f)=>new Promise(o=>{const t0=performance.now(),g=lauf;(function s(t){if(g!=lauf)return;const u=Math.min(1,(t-t0)/(ruhig?1:ms));f(u<0?0:u*u*(3-2*u));u<1?requestAnimationFrame(s):o()})(t0)});
+async function tropf(){if(busy||n>=MAX||trocken)return;busy=true;zus=false;n++;zeig();
+ const na=el("Na",400,150),oh=el("OH",470,150);na.fest=oh.fest=true;
+ await anim(900,u=>{na.x=430-u*50;na.y=130+u*(T+20-130);oh.x=462+u*40;oh.y=130+u*(T+40-130);stell(na);stell(oh)});
+ na.fest=false;na.vy=.9;
+ const Z=P.filter(p=>p.t=="H3O");if(Z.length){const h=Z.sort((a,b)=>Math.hypot(a.x-oh.x,a.y-oh.y)-Math.hypot(b.x-oh.x,b.y-oh.y))[0];h.fest=true;$("teil").appendChild(h.e);$("teil").appendChild(oh.e);
+  const hx=h.x,hy=Math.max(h.y,T+105),h0=h.y,ox=oh.x,oy=oh.y;
+  await anim(1100,u=>{h.y=h0+(hy-h0)*u;oh.x=ox+(hx-ox)*u;oh.y=oy+(hy-68-oy)*u;stell(h);stell(oh)});
+  await anim(500,()=>{});
+  const hp=h.e.querySelector(".hp");h.e.parentNode.appendChild(h.e);
+  await anim(900,u=>hp.setAttribute("transform",`translate(0 ${-u*26})`));
+  typ(h,"W");typ(oh,"W");oh.e.innerHTML=`<g transform="rotate(0)">${FORM.W()}</g>`;temp++;
+  h.vy=.8;oh.vy=-.8;h.fest=oh.fest=false}
+ else oh.fest=false;
+ busy=false;zeig()}
+async function dampf(){if(busy||n!=H0||trocken)return;busy=true;zus=false;zeig();const w=P.filter(p=>p.t=="W"),na=P.filter(p=>p.t=="Na"),an=P.filter(p=>p.t==S[k].r);P.forEach(p=>p.fest=true);
+ const los=$("los");await anim(1900,u=>{w.forEach((p,i)=>{p.y-=1.6+(i%3)*.5;stell(p);p.e.setAttribute("opacity",1-u)});los.setAttribute("opacity",1-u*.96)});
+ w.forEach(p=>p.e.remove());P=P.filter(p=>p.t!="W");
+ const z=[],cx=(L+R)/2;if(k==0){const d=54;for(let r=0;r<3;r++)for(let c=0;c<4;c++)z.push([(r+c)%2?"Na":"Cl",cx-81+c*d,B-34-(2-r)*d])}else{const d=112;for(let i=0;i<3;i++){z.push(["SO",cx-d+i*d,B-86]);z.push(["Na",cx-d+i*d-28,B-20]);z.push(["Na",cx-d+i*d+28,B-20])}}
+ const A={Na:[...na],Cl:[...an],SO:[...an]};const w2=z.map(([t,x,y])=>{const p=A[t].shift();return [p,p.x,p.y,x,y]});
+ await anim(1500,u=>w2.forEach(([p,a,b,x,y])=>{p.x=a+(x-a)*u;p.y=b+(y-b)*u;stell(p)}));
+ trocken=true;busy=false;zeig()}
+function zeig(){const s=S[k];$("h").textContent=`${s.n} und Natronlauge`;
+ $("z").innerHTML=[["Oxonium-Ionen H₃O⁺",zahl("H3O")],[s.rn,zahl(s.r)],["Natrium-Ionen Na⁺",zahl("Na")],["Hydroxid-Ionen OH⁻",zahl("OH")],["neu gebildete Wasser-Moleküle H₂O",zahl("W")]].map(([a,b])=>`<tr><td>${a}</td><td>${busy?"…":b}</td></tr>`).join("");
+ if(!busy){$("los").setAttribute("fill",FARBE[n]);const h=80+temp*32;$("tm").setAttribute("y",580-h);$("tm").setAttribute("height",h)}
+ $("ind").textContent=trocken?"fester Rückstand":busy?"":"Universalindikator: "+(n<2?"rot":n<4?"orange":n<H0?"gelb":n==H0?"grün (neutral)":"blau");
+ $("tr").disabled=busy||n>=MAX||trocken;$("ei").disabled=busy||n!=H0||trocken;$("zu").disabled=busy||trocken||n<1;$("zu").setAttribute("aria-pressed",zus);
+ P.forEach(p=>p.e.setAttribute("opacity",zus&&!(p.t=="Na"||p.t==s.r)?.16:1));if(busy)return;
+ let t,a,l="Lösung (erst selbst formulieren!)";
+ if(trocken){t=`${op("Benennen Sie")} den Feststoff, der nach dem Eindampfen zurückbleibt!`;a=`${s.salz}. Das Wasser ist verdampft. Die ${s.rt} ziehen sich an und bilden ein Ionengitter.`}
+ else if(n==0){t=`${op("Stellen Sie")} eine Vermutung ${op("auf")}: Was geschieht mit dem Hydroxid-Ion, wenn ein Tropfen Natronlauge in das Becherglas fällt?`;a=`${op("Lassen Sie")} einen Tropfen fallen und ${op("vergleichen Sie")} mit Ihrer Vermutung!`;l="Vermutung prüfen"}
+ else if(n==1){t=`${op("Beschreiben Sie")}, was mit dem Oxonium-Ion und dem Hydroxid-Ion geschehen ist!`;a=`Das Oxonium-Ion gibt ein Proton an das Hydroxid-Ion ab. Es entstehen zwei Wasser-Moleküle.<br><span class="eq">H₃O⁺ + OH⁻ → 2 H₂O ; ΔE<sub>R</sub> &lt; 0</span>`}
+ else if(n<H0){t=`${op("Berechnen Sie")}, wie viele Tropfen noch fehlen, bis die Lösung neutral ist!`;a=`Es sind noch ${H0-n} Oxonium-Ionen vorhanden. Jeder Tropfen enthält in diesem Modell ein Hydroxid-Ion. Es ${H0-n==1?"fehlt noch 1 Tropfen":`fehlen noch ${H0-n} Tropfen`}.`}
+ else if(n==H0){t=`${op("Erklären Sie")}, warum die Lösung jetzt neutral ist, obwohl sie noch Ionen enthält!`;a=`Alle Oxonium-Ionen haben mit gleich vielen Hydroxid-Ionen reagiert. Übrig sind nur ${s.rt}. Sie nehmen nicht an der Reaktion teil (Zuschauer-Ionen).<br><span class="eq">${s.eq} ; exotherm</span>`}
+ else{t=`${op("Begründen Sie")}, warum die Temperatur jetzt nicht weiter steigt und der Indikator blau wird!`;a="Es sind keine Oxonium-Ionen mehr da. Die zusätzlichen Hydroxid-Ionen finden keinen Reaktionspartner. Es läuft keine Neutralisation mehr ab, und die Lösung wird basisch."}
+ $("q").innerHTML=`<h2>Aufgabe</h2><p>${t}</p><details><summary>${l}</summary><p>${a}</p></details>`}
+function wahl(i){k=i;try{history.replaceState(null,"","#"+S[i].id)}catch(e){}$("tabs").innerHTML=S.map((s,j)=>`<button aria-current="${j==i}">${s.n}</button>`).join("");[...$("tabs").children].forEach((b,j)=>b.onclick=()=>wahl(j));start()}
+$("tr").onclick=tropf;$("ei").onclick=dampf;$("ne").onclick=start;$("zu").onclick=()=>{zus=!zus;zeig()};
+wahl(Math.max(0,S.findIndex(s=>"#"+s.id==location.hash)));addEventListener("hashchange",()=>{const i=S.findIndex(s=>"#"+s.id==location.hash);if(i>=0&&i!=k)wahl(i)});
+tick();
+</script></body></html>
