@@ -10198,7 +10198,7 @@
     },
     {
      "nr": 2,
-     "titel": "Molare Masse",
+     "titel": "Molare Masse und molares Volumen",
      "url": "stoechiometrie-11t/hilfen-stoechiometrie-11t.html",
      "aufgaben": [
       {
@@ -10230,14 +10230,7 @@
        "art": "Aufgabe",
        "titel": "Eine Tasse Kaffee",
        "anker": "a9"
-      }
-     ]
-    },
-    {
-     "nr": 3,
-     "titel": "Molares Volumen",
-     "url": "stoechiometrie-11t/hilfen-stoechiometrie-11t.html",
-     "aufgaben": [
+      },
       {
        "code": "10",
        "art": "Aufgabe",
@@ -10265,7 +10258,7 @@
      ]
     },
     {
-     "nr": 4,
+     "nr": 3,
      "titel": "Aussagen einer Reaktionsgleichung",
      "url": "stoechiometrie-11t/hilfen-stoechiometrie-11t.html",
      "aufgaben": [
@@ -10296,7 +10289,7 @@
      ]
     },
     {
-     "nr": 5,
+     "nr": 4,
      "titel": "Berechnung von Stoffumsätzen",
      "url": "stoechiometrie-11t/hilfen-stoechiometrie-11t.html",
      "aufgaben": [
@@ -10327,7 +10320,7 @@
      ]
     },
     {
-     "nr": 6,
+     "nr": 5,
      "titel": "Übung Stöchiometrie",
      "url": "stoechiometrie-11t/hilfen-stoechiometrie-11t.html",
      "aufgaben": [
