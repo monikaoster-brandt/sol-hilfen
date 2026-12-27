@@ -2919,6 +2919,16 @@
        "anker": "a10"
       }
      ]
+    },
+    {
+     "titel": "Im Klostergarten – interaktive Geschichte, Teil 1 (Einstieg)",
+     "url": "vk-biologie/klostergarten.html",
+     "aufgaben": []
+    },
+    {
+     "titel": "Im Klostergarten – Teil 2 (Abschluss, nach Aufgabe 10)",
+     "url": "vk-biologie/klostergarten.html#teil2",
+     "aufgaben": []
     }
    ]
   },
@@ -5998,6 +6008,12 @@
        "art": "Aufgabe",
        "titel": "Medikamente hemmen Enzyme: Gicht",
        "anker": "a13"
+      },
+      {
+       "code": "Visite",
+       "art": "Aufgabe",
+       "titel": "Abschluss AB 5: Visite am Morgen",
+       "anker": "visite"
       }
      ]
     },
