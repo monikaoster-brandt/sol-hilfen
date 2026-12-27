@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-24",
+ "stand": "2026-12-27",
  "autorin": "M. Oster-Brandt, FOS BOS Würzburg (erstellt mit KI-Unterstützung)",
  "einheiten": [
   {
@@ -6188,12 +6188,21 @@
        "anker": "a12"
       }
      ]
+    },
+    {
+     "titel": "Nachtschicht – interaktive Geschichte zur Methanolvergiftung (zu AB 5)",
+     "url": "stoffwechsel-12/nachtschicht.html",
+     "aufgaben": []
     }
    ],
    "interaktiv": [
     {
      "titel": "Interaktives Enzymmodell (Schlüssel-Schloss-Modell, Hemmung)",
      "url": "stoffwechsel-12/enzymmodell.html"
+    },
+    {
+     "titel": "Nachtschicht – interaktive Geschichte zur Methanolvergiftung",
+     "url": "stoffwechsel-12/nachtschicht.html"
     }
    ]
   },
