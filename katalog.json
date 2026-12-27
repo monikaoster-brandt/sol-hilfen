@@ -5313,7 +5313,7 @@
     },
     {
      "nr": 5,
-     "titel": "Alkane – gesättigte Kohlenwasserstoffe",
+     "titel": "Alkane, Alkene und Alkine",
      "url": "molekulare-stoffe/hilfen-4.html",
      "aufgaben": [
       {
@@ -5357,60 +5357,53 @@
        "art": "★",
        "titel": "Verbrennung von Octan",
        "anker": "a7"
+      },
+      {
+       "code": "A8",
+       "art": "Pflicht",
+       "titel": "Allgemeine Summenformeln",
+       "anker": "a8"
+      },
+      {
+       "code": "A9",
+       "art": "Pflicht",
+       "titel": "gesättigt – ungesättigt",
+       "anker": "a9"
+      },
+      {
+       "code": "A10",
+       "art": "Pflicht",
+       "titel": "Strukturformeln zeichnen",
+       "anker": "a10"
+      },
+      {
+       "code": "A11",
+       "art": "Pflicht",
+       "titel": "Moleküle benennen",
+       "anker": "a11"
+      },
+      {
+       "code": "A12",
+       "art": "Pflicht",
+       "titel": "Namen überprüfen",
+       "anker": "a12"
+      },
+      {
+       "code": "A13",
+       "art": "Pflicht",
+       "titel": "Verbrennung von But-2-en",
+       "anker": "a13"
+      },
+      {
+       "code": "A14",
+       "art": "★",
+       "titel": "Verbrennung von Ethin",
+       "anker": "a14"
       }
      ]
     },
     {
      "nr": 6,
-     "titel": "Alkene und Alkine",
-     "url": "molekulare-stoffe/hilfen-5.html",
-     "aufgaben": [
-      {
-       "code": "A1",
-       "art": "Pflicht",
-       "titel": "Allgemeine Summenformeln",
-       "anker": "a1"
-      },
-      {
-       "code": "A2",
-       "art": "Pflicht",
-       "titel": "gesättigt – ungesättigt",
-       "anker": "a2"
-      },
-      {
-       "code": "A3",
-       "art": "Pflicht",
-       "titel": "Strukturformeln zeichnen",
-       "anker": "a3"
-      },
-      {
-       "code": "A4",
-       "art": "Pflicht",
-       "titel": "Moleküle benennen",
-       "anker": "a4"
-      },
-      {
-       "code": "A5",
-       "art": "Pflicht",
-       "titel": "Namen überprüfen",
-       "anker": "a5"
-      },
-      {
-       "code": "A6",
-       "art": "Pflicht",
-       "titel": "Verbrennung von But-2-en",
-       "anker": "a6"
-      },
-      {
-       "code": "A7",
-       "art": "★",
-       "titel": "Verbrennung von Ethin",
-       "anker": "a7"
-      }
-     ]
-    },
-    {
-     "nr": 7,
      "titel": "Alkohole (Alkanole)",
      "url": "molekulare-stoffe/hilfen-6.html",
      "aufgaben": [
@@ -5453,7 +5446,7 @@
      ]
     },
     {
-     "nr": 8,
+     "nr": 7,
      "titel": "Raumformel und EPA-Modell",
      "url": "molekulare-stoffe/hilfen-7.html",
      "aufgaben": [
@@ -5514,8 +5507,8 @@
      ]
     },
     {
-     "nr": 9,
-     "titel": "Elektronegativität und polare Atombindung",
+     "nr": 8,
+     "titel": "Polare Atombindung und Dipolmoleküle",
      "url": "molekulare-stoffe/hilfen-8.html",
      "aufgaben": [
       {
@@ -5571,42 +5564,35 @@
        "art": "★",
        "titel": "Ist HF ein Salz?",
        "anker": "a9"
-      }
-     ]
-    },
-    {
-     "nr": 10,
-     "titel": "Dipolmoleküle",
-     "url": "molekulare-stoffe/hilfen-9.html",
-     "aufgaben": [
+      },
       {
-       "code": "A1",
+       "code": "A10",
        "art": "Pflicht",
        "titel": "Prüfschema ordnen",
-       "anker": "a1"
+       "anker": "a10"
       },
       {
-       "code": "A2",
+       "code": "A11",
        "art": "Pflicht",
        "titel": "Dipol oder kein Dipol?",
-       "anker": "a2"
+       "anker": "a11"
       },
       {
-       "code": "A3",
+       "code": "A12",
        "art": "Pflicht",
        "titel": "Den Versuch erklären",
-       "anker": "a3"
+       "anker": "a12"
       },
       {
-       "code": "A4",
+       "code": "A13",
        "art": "★",
        "titel": "Ist CO₂ ein Dipol?",
-       "anker": "a4"
+       "anker": "a13"
       }
      ]
     },
     {
-     "nr": 11,
+     "nr": 9,
      "titel": "Zwischenmolekulare Wechselwirkungen",
      "url": "molekulare-stoffe/hilfen-10.html",
      "aufgaben": [
@@ -5649,8 +5635,8 @@
      ]
     },
     {
-     "nr": 12,
-     "titel": "Eigenschaften der Alkane",
+     "nr": 10,
+     "titel": "Eigenschaften der Alkane und Alkohole",
      "url": "molekulare-stoffe/hilfen-11.html",
      "aufgaben": [
       {
@@ -5694,49 +5680,42 @@
        "art": "★",
        "titel": "Öl in Wasser und Hexan",
        "anker": "a7"
-      }
-     ]
-    },
-    {
-     "nr": 13,
-     "titel": "Eigenschaften der Alkohole",
-     "url": "molekulare-stoffe/hilfen-12.html",
-     "aufgaben": [
+      },
       {
-       "code": "A1",
+       "code": "A8",
        "art": "Pflicht",
        "titel": "Ethanol löst sich in Wasser und Benzin",
-       "anker": "a1"
+       "anker": "a8"
       },
       {
-       "code": "A2",
+       "code": "A9",
        "art": "Pflicht",
        "titel": "Kettenlänge und Löslichkeit",
-       "anker": "a2"
+       "anker": "a9"
       },
       {
-       "code": "A3",
+       "code": "A10",
        "art": "Pflicht",
        "titel": "Petrischalen",
-       "anker": "a3"
+       "anker": "a10"
       },
       {
-       "code": "A4",
+       "code": "A11",
        "art": "Pflicht",
        "titel": "Siedetemperaturen im Vergleich",
-       "anker": "a4"
+       "anker": "a11"
       },
       {
-       "code": "A5",
+       "code": "A12",
        "art": "Pflicht",
        "titel": "Ethan-1,2-diol",
-       "anker": "a5"
+       "anker": "a12"
       },
       {
-       "code": "A6",
+       "code": "A13",
        "art": "★",
        "titel": "Glycerin",
-       "anker": "a6"
+       "anker": "a13"
       }
      ]
     }
