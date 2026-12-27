@@ -6207,12 +6207,23 @@
        "art": "Aufgabe",
        "titel": "Placemat: Wenn die Nahrung ausbleibt",
        "anker": "a12"
+      },
+      {
+       "code": "Führung",
+       "art": "Aufgabe",
+       "titel": "Abschluss AB 1: Die Kellerführung",
+       "anker": "fuehrung"
       }
      ]
     },
     {
      "titel": "Nachtschicht – interaktive Geschichte zur Methanolvergiftung (zu AB 5)",
      "url": "stoffwechsel-12/nachtschicht.html",
+     "aufgaben": []
+    },
+    {
+     "titel": "Im Weinkeller – interaktive Geschichte zur alkoholischen Gärung (zu AB 1)",
+     "url": "stoffwechsel-12/weinkeller.html",
      "aufgaben": []
     }
    ],
