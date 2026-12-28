@@ -7103,6 +7103,24 @@
        "art": "Pflicht",
        "titel": "Redoxgleichung Aluminiumoxid",
        "anker": "a12"
+      },
+      {
+       "code": "A13",
+       "art": "Pflicht",
+       "titel": "Aluminium und Fluor",
+       "anker": "a13"
+      },
+      {
+       "code": "A14",
+       "art": "Pflicht",
+       "titel": "Fehleranalyse Calciumoxid",
+       "anker": "a14"
+      },
+      {
+       "code": "A15",
+       "art": "Pflicht",
+       "titel": "Transfer Kupfer(II)-chlorid",
+       "anker": "a15"
       }
      ]
     },
@@ -7176,6 +7194,18 @@
        "art": "Pflicht",
        "titel": "Protonen und Neutronen im Gitter?",
        "anker": "a10"
+      },
+      {
+       "code": "A12",
+       "art": "Pflicht",
+       "titel": "NaCl und nicht NaCl₆?",
+       "anker": "a12"
+      },
+      {
+       "code": "A13",
+       "art": "Pflicht",
+       "titel": "Wann leiten Salze den Strom?",
+       "anker": "a13"
       }
      ]
     },
@@ -7229,7 +7259,7 @@
       {
        "code": "A8",
        "art": "Pflicht",
-       "titel": "Aluminium und Brom",
+       "titel": "Magnesium und Stickstoff",
        "anker": "a8"
       },
       {
@@ -7237,6 +7267,12 @@
        "art": "Pflicht",
        "titel": "FeO₃?",
        "anker": "a9"
+      },
+      {
+       "code": "A10",
+       "art": "Pflicht",
+       "titel": "Ladung des Metall-Ions bestimmen",
+       "anker": "a10"
       }
      ]
     },
@@ -7308,7 +7344,7 @@
       {
        "code": "A11",
        "art": "Pflicht",
-       "titel": "Natriumsulfid-Schmelze",
+       "titel": "Lithiumchlorid-Schmelze",
        "anker": "a11"
       },
       {
@@ -7375,7 +7411,7 @@
       {
        "code": "A9",
        "art": "Pflicht",
-       "titel": "Natriumsulfid-Schmelze",
+       "titel": "Lithiumchlorid-Schmelze",
        "anker": "a9"
       },
       {
